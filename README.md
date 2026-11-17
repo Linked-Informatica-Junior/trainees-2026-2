@@ -42,6 +42,29 @@ O design de referência das demos dos grupos 1 e 2 está em [`design/README.md`]
 
 **Regra: ninguém faz merge do próprio PR.**
 
+## Mensagens de commit (Conventional Commits)
+Toda vez que você salva uma alteração (commit), escreve uma mensagem curta dizendo o que mudou. Usamos um padrão para essas mensagens ficarem fáceis de ler:
+
+```
+tipo: descrição curta no presente
+```
+
+Os tipos que vamos usar:
+
+| Tipo | Quando usar | Exemplo |
+|------|-------------|---------|
+| `feat` | Algo novo (seção, página, funcionalidade) | `feat: adiciona seção "O que é" do dashboard` |
+| `fix` | Correção de erro | `fix: corrige botão que saía da tela no celular` |
+| `docs` | Só texto ou documentação (README, comentários) | `docs: atualiza instruções da demo` |
+| `style` | Visual, sem mudar o comportamento (cores, espaços) | `style: aumenta espaço entre os cards` |
+| `refactor` | Reorganizar o código sem mudar o resultado | `refactor: simplifica função do carrinho` |
+
+Regras simples:
+- Escreva em **minúsculas**, sem ponto final.
+- Descreva **uma coisa por commit**. Mudou duas coisas? Faça dois commits.
+- Seja específico: `feat: adiciona carrossel de depoimentos` é melhor que `feat: muda coisas`.
+- No github.dev, a mensagem vai na caixa "Mensagem" do menu de controle de código-fonte, antes de clicar em **Commit**.
+
 ## Como testar a responsividade
 1. Abra a página no navegador e aperte **F12**.
 2. Clique no ícone de celular/tablet (modo responsivo).
