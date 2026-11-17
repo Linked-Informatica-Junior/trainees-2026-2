@@ -7,7 +7,7 @@ Aqui o grupo coloca o script de automação, os prints e um GIF mostrando o resu
 2. **Prints** do antes e do depois (ou do passo a passo).
 3. **GIF** curto mostrando a automação rodando, usado na página do produto.
 
-> Dica: se quiser que o botão "Abrir demo" da página do produto abra algo no site, crie um `index.html` aqui.
+> `index.html` e `style.css` já existem, vazios, para vocês não começarem do zero. O `index.html` é a página que abre no botão "Abrir demo".
 
 ## Sobre a planilha
 

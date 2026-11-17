@@ -1,5 +1,7 @@
 # Vitrine Linked
 
+Site publicado: https://linked-informatica-junior.github.io/trainees-2026-2/
+
 Site-catálogo com os produtos que a **Linked** (empresa júnior de computação da UFSJ) vende.
 Cada grupo de trainees constrói a página de um produto.
 

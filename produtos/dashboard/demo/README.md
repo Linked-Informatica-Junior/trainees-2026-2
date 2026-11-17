@@ -7,7 +7,7 @@ Aqui o grupo coloca o dashboard que construiu (por exemplo, no Google Sheets, Lo
 2. **Filtros** que mudam o que os gráficos mostram (por exemplo, período ou categoria).
 3. **Prints** do dashboard funcionando, salvos nesta pasta e usados na página do produto.
 
-> Dica: se quiser que o botão "Abrir demo" da página do produto abra algo no site, crie um `index.html` aqui.
+> `index.html`, `style.css` e `script.js` já existem, vazios, para vocês não começarem do zero. O `index.html` é a página que abre no botão "Abrir demo".
 
 ## Sobre a planilha
 
