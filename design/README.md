@@ -2,6 +2,8 @@
 
 Arquivo no Figma: **[Vitrine Linked – Demos](https://www.figma.com/design/O5DmXlsq2RUEyWrOzZHpdh)**
 
+Site publicado: https://linked-informatica-junior.github.io/trainees-2026-2/
+
 Duas páginas, cada uma com um frame **Desktop (1280px)** e um **Mobile (375px)**:
 - **Grupo 1 – Landing page** (Padaria Grão Dourado)
 - **Grupo 2 – Sistema** (Barbearia Navalha)
