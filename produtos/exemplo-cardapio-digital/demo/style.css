@@ -1,0 +1,174 @@
+/* Estilos da demo do cardápio digital.
+   Mobile-first: o CSS base é do celular; o @media no final ajusta para telas maiores. */
+
+:root {
+  --vermelho: #B8321F;
+  --fundo: #FFF8F2;
+  --texto: #2B2B2B;
+  --cinza: #EADFD6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--fundo);
+  color: var(--texto);
+}
+
+.topo {
+  background: var(--vermelho);
+  color: white;
+  padding: 24px 16px;
+  text-align: center;
+}
+
+.topo h1 {
+  margin: 0 0 4px;
+  font-size: 1.6rem;
+}
+
+.topo p {
+  margin: 0;
+}
+
+/* No celular: uma coluna só (produtos em cima, carrinho embaixo) */
+.conteudo {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+/* ----- Filtros ----- */
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.filtros button {
+  border: 1px solid var(--vermelho);
+  background: white;
+  color: var(--vermelho);
+  padding: 8px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+/* Botão do filtro que está escolhido no momento */
+.filtros button.ativo {
+  background: var(--vermelho);
+  color: white;
+}
+
+/* ----- Produtos ----- */
+.produtos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.produto {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.produto h3 {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+}
+
+.produto p {
+  margin: 0;
+  color: #666;
+}
+
+.produto button {
+  background: var(--vermelho);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* ----- Carrinho ----- */
+.carrinho {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  padding: 16px;
+  align-self: start; /* o carrinho não estica até o fim da coluna */
+}
+
+.carrinho h2 {
+  margin-top: 0;
+}
+
+.carrinho ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.carrinho li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--cinza);
+}
+
+.quantidade button {
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--vermelho);
+  background: white;
+  color: var(--vermelho);
+  border-radius: 50%;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.quantidade span {
+  display: inline-block;
+  min-width: 24px;
+  text-align: center;
+}
+
+.total {
+  font-size: 1.2rem;
+  margin: 16px 0;
+}
+
+.botao-limpar {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--vermelho);
+  background: white;
+  color: var(--vermelho);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ----- Tablet e desktop (768px ou mais): produtos à esquerda, carrinho à direita ----- */
+@media (min-width: 768px) {
+  .conteudo {
+    grid-template-columns: 2fr 1fr;
+  }
+}

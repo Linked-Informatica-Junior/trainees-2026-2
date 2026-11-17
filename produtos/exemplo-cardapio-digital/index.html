@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cardápio digital (exemplo) · Vitrine Linked</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Está 2 pastas abaixo da raiz, por isso o "../../" -->
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a class="logo" href="../../index.html">Vitrine Linked</a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav class="menu">
+        <a href="../../index.html">Início</a>
+        <a href="../../index.html#produtos">Produtos</a>
+        <a href="../../equipe.html">Equipe</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="topo-produto">
+      <div class="container">
+        <!-- EXEMPLO PRONTO: serve de modelo para a página que o seu grupo vai preencher. -->
+        <span class="etiqueta">Exemplo pronto</span>
+        <h1>Cardápio digital</h1>
+        <p>Um cardápio online em que o cliente escolhe os pratos, monta o pedido e vê o total na hora, sem precisar de papel nem de aplicativo.</p>
+      </div>
+    </section>
+
+    <div class="container">
+
+      <!-- Dica: cada seção tem um título (h2) e 1 a 3 parágrafos curtos.
+           Escreva como se explicasse para um cliente que nunca ouviu falar do produto. -->
+
+      <!-- ===== O que é ===== -->
+      <section class="secao">
+        <h2>O que é</h2>
+        <p>O cardápio digital é uma página web com todos os itens de um restaurante, lanchonete ou pizzaria. Cada item mostra nome e preço, e o cliente adiciona ao pedido com um toque.</p>
+        <p>A página funciona em qualquer celular e é acessada por um link ou QR Code colocado na mesa ou nas redes sociais.</p>
+      </section>
+
+      <!-- ===== Para quem é ===== -->
+      <section class="secao">
+        <h2>Para quem é</h2>
+        <p>Para donos de restaurantes, pizzarias, lanchonetes e cafés que querem facilitar o pedido e deixar de reimprimir cardápio toda vez que o preço muda.</p>
+      </section>
+
+      <!-- ===== Problema que resolve ===== -->
+      <section class="secao">
+        <h2>Problema que resolve</h2>
+        <p>Cardápios de papel ficam velhos, gastam dinheiro para reimprimir e deixam o atendente anotando pedidos na mão, o que gera erros e fila.</p>
+        <p>Com o cardápio digital, o preço muda em um lugar só e o cliente já vê o total do pedido antes de pagar.</p>
+      </section>
+
+      <!-- ===== Como funciona o projeto ===== -->
+      <section class="secao">
+        <h2>Como funciona o projeto</h2>
+        <ol>
+          <li><strong>Conversa:</strong> entendemos o negócio e levantamos os itens e os preços.</li>
+          <li><strong>Layout:</strong> desenhamos a página e mostramos ao cliente.</li>
+          <li><strong>Desenvolvimento:</strong> construímos o cardápio com filtros e carrinho.</li>
+          <li><strong>Entrega:</strong> publicamos o site e ensinamos o cliente a atualizar os preços.</li>
+        </ol>
+      </section>
+
+      <!-- ===== Exemplo ===== -->
+      <section class="secao">
+        <h2>Exemplo</h2>
+        <p>A Pizzaria Forno Lenha tem 3 categorias (pizzas, bebidas e sobremesas). Quem abre o link filtra por categoria, adiciona itens ao carrinho e vê o valor total atualizado a cada clique.</p>
+      </section>
+
+      <!-- ===== Demo ===== -->
+      <section class="secao">
+        <h2>Demo</h2>
+        <p>Teste o cardápio da Pizzaria Forno Lenha logo abaixo, ou abra em tela cheia:</p>
+        <!-- Link relativo para a pasta demo deste produto -->
+        <a class="botao" href="demo/index.html">Abrir demo</a>
+        <!-- Em vez de uma imagem, aqui mostramos a própria demo dentro da página (iframe).
+             Vocês podem usar uma imagem ou GIF: <img src="demo/print.png" alt="descrição"> -->
+        <iframe class="demo-preview" src="demo/index.html" title="Demo do cardápio digital"></iframe>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    Linked · Empresa Júnior de Computação · UFSJ
+  </footer>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>

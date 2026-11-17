@@ -1,0 +1,320 @@
+/* ==========================================================
+   Vitrine Linked - estilos globais
+   Abordagem "mobile-first": o CSS base vale para o celular.
+   Depois, os blocos @media (min-width: ...) ajustam para
+   telas maiores (tablet 768px e desktop 1024px).
+   ========================================================== */
+
+/* ---------- 1. Variáveis (cores, espaços, raio) ---------- */
+/* Para mudar uma cor do site inteiro, altere só aqui. */
+:root {
+  --vermelho: #891F2A;
+  --vermelho-escuro: #5C1219;
+  --fundo-suave: #F6ECED;
+  --fundo-claro: #FAF7F7;
+  --texto: #222222;
+  --texto-suave: #5E5E5E;
+  --branco: #FFFFFF;
+
+  --raio: 12px;
+  --sombra: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --espaco: 16px;
+  --largura-max: 1100px;
+}
+
+/* ---------- 2. Base ---------- */
+* {
+  box-sizing: border-box; /* padding não aumenta a largura do elemento */
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  color: var(--texto);
+  background: var(--fundo-claro);
+  line-height: 1.6;
+
+  /* Footer no fundo: o body ocupa pelo menos a altura da tela inteira
+     e o <main> cresce para empurrar o footer para baixo. */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1; /* ocupa o espaço que sobrar */
+}
+
+img {
+  max-width: 100%; /* imagens nunca passam da largura da tela */
+  height: auto;
+}
+
+a {
+  color: var(--vermelho);
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+  color: var(--vermelho-escuro);
+}
+
+/* Container: centraliza o conteúdo e limita a largura */
+.container {
+  width: 100%;
+  max-width: var(--largura-max);
+  margin: 0 auto;
+  padding: 0 var(--espaco);
+}
+
+/* ---------- 3. Header e menu ---------- */
+.header {
+  background: var(--branco);
+  box-shadow: var(--sombra);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: var(--vermelho);
+  text-decoration: none;
+}
+
+/* No celular o menu fica escondido... */
+.menu {
+  display: none;
+  position: absolute;
+  top: 64px;
+  left: 0;
+  right: 0;
+  background: var(--branco);
+  box-shadow: var(--sombra);
+  padding: var(--espaco);
+}
+
+/* ...e aparece quando o JavaScript adiciona a classe "aberto" */
+.menu.aberto {
+  display: block;
+}
+
+.menu a {
+  display: block;
+  padding: 12px 0;
+  color: var(--texto);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.menu a:hover {
+  color: var(--vermelho);
+}
+
+/* Botão hambúrguer (as 3 linhas) */
+.menu-toggle {
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  line-height: 1;
+  cursor: pointer;
+  color: var(--vermelho);
+}
+
+/* ---------- 4. Faixa de apresentação (hero) ---------- */
+.hero {
+  background: var(--fundo-suave);
+  padding: 48px 0;
+}
+
+.hero h1 {
+  margin: 0 0 12px;
+  font-size: 1.9rem;
+}
+
+.hero p {
+  margin: 0;
+  color: var(--texto-suave);
+  max-width: 600px;
+}
+
+/* ---------- 5. Seções e grade de cards ---------- */
+.secao {
+  padding: 40px 0;
+}
+
+.secao h2 {
+  margin-top: 0;
+}
+
+/* Grade: 1 coluna no celular */
+.grade {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.card {
+  background: var(--branco);
+  border-radius: var(--raio);
+  box-shadow: var(--sombra);
+  padding: 24px;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.card p {
+  color: var(--texto-suave);
+}
+
+/* Cards dentro da grade: todos têm a mesma altura e o botão
+   fica sempre no fim do card, alinhado com os outros. */
+.grade .card {
+  display: flex;
+  flex-direction: column;
+}
+
+.grade .card .botao {
+  margin-top: auto;       /* empurra o botão para baixo */
+  align-self: flex-start; /* mantém o botão do tamanho do texto */
+}
+
+/* Espaço mínimo entre o texto e o botão quando o texto é longo */
+.grade .card p {
+  margin-bottom: 16px;
+}
+
+/* Botão / link com cara de botão */
+.botao {
+  display: inline-block;
+  background: var(--vermelho);
+  color: var(--branco);
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.botao:hover {
+  background: var(--vermelho-escuro);
+}
+
+/* ---------- 6. Páginas de produto ---------- */
+.topo-produto {
+  background: var(--fundo-suave);
+  padding: 40px 0;
+}
+
+.topo-produto h1 {
+  margin: 0 0 8px;
+}
+
+.etiqueta {
+  display: inline-block;
+  background: var(--vermelho);
+  color: var(--branco);
+  padding: 2px 12px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* Bloco tracejado que os trainees vão substituir pelo texto real */
+.placeholder {
+  border: 2px dashed var(--vermelho);
+  background: var(--fundo-suave);
+  border-radius: var(--raio);
+  padding: 24px;
+  color: var(--vermelho-escuro);
+  font-style: italic;
+}
+
+/* Espaço reservado para imagem ou GIF */
+.placeholder-imagem {
+  margin-top: 16px;
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed var(--vermelho);
+  background: var(--fundo-suave);
+  border-radius: var(--raio);
+  color: var(--vermelho-escuro);
+  text-align: center;
+  padding: 16px;
+}
+
+/* Demo mostrada dentro da página do produto (iframe) */
+.demo-preview {
+  display: block;
+  width: 100%;
+  height: 560px;
+  margin-top: 16px;
+  border: 1px solid var(--vermelho);
+  border-radius: var(--raio);
+  background: var(--branco);
+}
+
+/* ---------- 7. Footer ---------- */
+.footer {
+  background: var(--vermelho-escuro);
+  color: var(--branco);
+  text-align: center;
+  padding: 24px var(--espaco);
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+
+/* ==========================================================
+   Tablet: telas a partir de 768px
+   ========================================================== */
+@media (min-width: 768px) {
+  .hero h1 {
+    font-size: 2.6rem;
+  }
+
+  .grade {
+    grid-template-columns: repeat(2, 1fr); /* 2 colunas */
+  }
+}
+
+/* ==========================================================
+   Desktop: telas a partir de 1024px
+   ========================================================== */
+@media (min-width: 1024px) {
+  /* Esconde o hambúrguer e mostra o menu em linha */
+  .menu-toggle {
+    display: none;
+  }
+
+  .menu,
+  .menu.aberto {
+    display: flex;
+    gap: 24px;
+    position: static;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .menu a {
+    padding: 0;
+  }
+
+  .grade-4 {
+    grid-template-columns: repeat(4, 1fr); /* 4 colunas (catálogo) */
+  }
+
+  .grade-3 {
+    grid-template-columns: repeat(3, 1fr); /* 3 colunas (equipe) */
+  }
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pizzaria Forno Lenha · Cardápio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <h1>Pizzaria Forno Lenha</h1>
+    <p>Escolha seus itens e veja o total do pedido</p>
+  </header>
+
+  <main class="conteudo">
+
+    <!-- ÁREA 1: filtros + lista de produtos -->
+    <section>
+      <!-- Funcionalidade 1: filtro por categoria.
+           Os botões são criados pelo script.js -->
+      <div id="filtros" class="filtros"></div>
+
+      <!-- Os produtos também são criados pelo script.js -->
+      <div id="produtos" class="produtos"></div>
+    </section>
+
+    <!-- ÁREA 2: carrinho (funcionalidades 2 e 3) -->
+    <aside class="carrinho">
+      <h2>Seu pedido</h2>
+      <ul id="itens-carrinho"></ul>
+      <p id="carrinho-vazio">Nenhum item ainda.</p>
+      <p class="total">Total: <strong id="total">R$ 0,00</strong></p>
+      <button id="limpar" class="botao-limpar">Limpar pedido</button>
+    </aside>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
