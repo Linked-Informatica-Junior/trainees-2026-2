@@ -6,15 +6,16 @@ Site-catálogo com os produtos que a **Linked** (empresa júnior de computação
 Cada grupo de trainees constrói a página de um produto.
 
 O site é feito só com **HTML, CSS e JavaScript**. Não precisa instalar nada.
+A exceção são as demos dos grupos 3 e 4 (Dashboard e Automação): elas são feitas em **Python** e entram no site como prints, GIFs, HTML exportado ou link para o notebook.
 
 ## Quem mexe em qual pasta
 
-| Grupo | Produto | Pasta |
-|-------|---------|-------|
-| 1 | Site institucional / Landing page | `produtos/site-institucional/` |
-| 2 | Sistema web sob medida | `produtos/sistema-web/` |
-| 3 | Dashboard de dados | `produtos/dashboard/` |
-| 4 | Automação | `produtos/automacao/` |
+| Grupo | Produto | Pasta | Demo feita em |
+|-------|---------|-------|---------------|
+| 1 | Site institucional / Landing page | `produtos/site-institucional/` | HTML, CSS e JavaScript |
+| 2 | Sistema web sob medida | `produtos/sistema-web/` | HTML, CSS e JavaScript |
+| 3 | Dashboard de dados | `produtos/dashboard/` | **Python** |
+| 4 | Automação | `produtos/automacao/` | **Python** |
 
 **Trabalhe só dentro da pasta do seu grupo.** Assim não há conflito com os outros grupos.
 Cada pasta tem `index.html` (a página do produto) e `demo/` (o que o grupo constrói).
