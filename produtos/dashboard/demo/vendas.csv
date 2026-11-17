@@ -1,0 +1,801 @@
+﻿id_venda,data,produto,categoria,quantidade,preco_unitario,valor_total,forma_pagamento
+1,01/06/2026,Fubá mimoso (kg),Mercearia,1,7.90,7.90,Pix
+2,01/06/2026,Goiabada cascão (unid),Doces,1,9.90,9.90,Pix
+3,02/06/2026,doce de leite (pote),Doces,1,18.50,18.50,Dinheiro
+4,02/06/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Cartão de crédito
+5,03/06/2026,Doce de leite (pote),Doces,2,18.50,37.00,Cartão de crédito
+6,03/06/2026,Requeijão cremoso (pote),Laticínios,1,15.90,15.90,Pix
+7,03/06/2026,Manteiga artesanal (pote),Laticínios,2,19.90,39.80,Pix
+8,03/06/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+9,03/06/2026,Goiabada cascão (unid),Doces,1,9.90,9.90,Pix
+10,04/06/2026,Doce de leite (pote),Doces,2,18.50,37.00,Pix
+11,04/06/2026,Bolo de fubá (unid),Padaria,2,18.00,36.00,Pix
+12,04/06/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de débito
+13,04/06/2026,Pão de queijo (kg),Padaria,3,32.90,98.70,Cartão de débito
+14,04/06/2026,Cachaça artesanal (garrafa),Bebidas,3,69.90,209.70,Cartão de crédito
+15,05/06/2026,Cocada (unid),Doces,2,3.50,7.00,Pix
+16,05/06/2026,Requeijão cremoso (pote),Laticínios,1,15.90,15.90,Pix
+17,05/06/2026,Queijo minas frescal (kg),Laticínios,3,42.00,126.00,Cartão de crédito
+18,05/06/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de crédito
+19,05/06/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Cartão de crédito
+20,05/06/2026,Goiabada cascão (unid),Doces,1,9.90,9.90,Pix
+21,05/06/2026,Bra de fubá (unid),Padaria,1,4.50,4.50,Cartão de crédito
+22,05/06/2026,Cocada (unid),Doces,2,3.50,7.00,Pix
+23,06/06/2026,Manteiga artesanal (pote),Laticínios,5,19.90,99.50,Pix
+24,06/06/2026,Doce de abóbora (pote),Doces,2,14.00,28.00,Cartão de crédito
+25,06/06/2026,Broa de fubá (unid),Padaria,2,4.50,9.00,Dinheiro
+26,06/06/2026,Doce de leite (pote),Doces,2,18.50,37.00,Cartão de crédito
+27,06/06/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de crédito
+28,06/06/2026,Bolo de fubá (unid),Padaria,1,18.00,18.00,Pix
+29,06/06/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Pix
+30,07/06/2026,Goiabada cascão (unid),Doces,1,9.90,9.90,Cartão de crédito
+31,07/06/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Cartão de crédito
+32,07/06/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+33,2026-06-07,Cachaça artesanal (garrafa),Bebidas,2,69.90,139.80,Cartão de débito
+34,08/06/2026,Broa de fubá (unid),Padaria,2,4.50,9.00,Cartão de crédito
+35,08/06/2026,Bolo de fubá (unid),Padaria,1,18.00,18.00,Pix
+36,08/06/2026,Doce de leite (pote),Doces,1,18.50,18.50,Pix
+37,09-06-26,Cocada (unid),Doces,2,3.50,7.00,Cartão de débito
+38,09/06/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,
+39,10/06/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Pix
+40,11/06/2026,Doce de leite (pote),Doces,2,18.50,37.00,Pix
+41,11/06/2026,doce de leite (pote),Doces,1,18.50,18.50,Cartão de crédito
+42,11/06/2026,Fubá mimoso (kg),Mercearia,2,7.90,15.80,Pix
+43,12/06/2026,Licor de jabuticaba (garrafa),Bebidas,1,54.90,54.90,Cartão de crédito
+44,13/06/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Pix
+45,13/06/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Cartão de crédito
+46,13/06/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Cartão de crédito
+47,13/06/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+48,13/06/2026,Doce de leite (pote),Doces,1,18.50,18.50,Pix
+49,14/06/2026,Queijo minas frescal (kg),Laticínios,3,42.00,126.00,Cartão de crédito
+50,15/06/2026,Manteiga artesanal (pote),Laticínios,3,19.90,"R$ 59,70",Dinheiro
+51,15/06/2026,Bolo de fubá (unid),Padaria,2,18.00,36.00,Dinheiro
+52,16/06/2026,Requeijão cremoso (pote),Laticínios,3,15.90,47.70,Pix
+53,16/06/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de crédito
+54,16/06/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Dinheiro
+55,17/06/2026,Café torrado (500g),Bebidas,3,29.90,89.70,Cartão de crédito
+56,17/06/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Cartão de débito
+57,2026-06-17,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+58,17/06/2026,Doce de leite (pote),Doces,2,18.50,37.00,Cartão de débito
+59,17/06/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Pix
+60,17/06/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+61,18/06/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Cartão de crédito
+62,18/06/2026,Pimenta biquinho em conserva (pote),Mercearia,2,13.90,27.80,Cartão de crédito
+63,18/06/2026,Bolo de fubá (unid),Padaria,3,18.00,54.00,Pix
+64,18/06/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+65,19/06/2026,Goiabada cascão (unid),Doces,1,9.90,9.90,Pix
+66,19/06/2026,Café torrado (500g),Bebidas,3,29.90,89.70,Cartão de crédito
+67,19/06/2026,Requeijão cremoso (pote),Laticínios,2,15.90,31.80,Pix
+68,19/06/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de crédito
+69,19/06/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Dinheiro
+70,19/06/2026,Cachaça artesanal (garrafa),Bebidas,1,69.90,69.90,Dinheiro
+71,20/06/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Cartão de crédito
+72,20/06/2026,Pimenta biquinho em conserva (pote),Mercearia,1,13.90,13.90,Pix
+73,20/06/2026,requeijão cremoso (pote),Laticínios,2,15.90,31.80,Dinheiro
+74,20/06/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Pix
+75,20/06/2026,Bananada (unid),Doces,2,6.50,13.00,Cartão de crédito
+76,20/06/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de débito
+77,20/06/2026,Doce de leite (pote),Doces,3,18.50,55.50,Pix
+78,21/06/2026,Café torrado (500g),Bebidas,3,29.90,89.70,Cartão de crédito
+79,21/06/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Cartão de crédito
+80,21/06/2026,Goiabada cascão (unid),Doces,2,9.90,19.80,Cartão de crédito
+81,22/06/2026,Bolo de fubá (unid),Padaria,3,18.00,54.00,Cartão de débito
+82,22/06/2026,Bolo de fubá (unid),Padaria,2,18.00,36.00,Cartão de crédito
+83,23/06/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Pix
+84,23/06/2026,Doce de leite (pote),Doces,2,18.50,37.00,Pix
+85,23/06/2026,Doce de abóbora (pote),Doces,3,14.00,42.00,Pix
+86,23-06-26,Licor de jabuticaba (garrafa),Bebidas,2,54.90,109.80,Cartão de crédito
+87,24/06/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Dinheiro
+88,24/06/2026,Bolo de fubá (unid),Padaria,3,18.00,54.00,Pix
+89,24/06/2026,Licor de jabuticaba (garrafa),Bebidas,2,54.90,109.80,Pix
+90,24/06/2026,bolo de fubá (unid),Padaria,4,18.00,72.00,Cartão de crédito
+91,24/06/2026,Goiabada cascão (unid),Doces,1,9.90,9.90,Cartão de crédito
+92,24/06/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Pix
+93,24/06/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Cartão de crédito
+94,24/06/2026,Cocada (unid),Doces,2,3.50,7.00,Cartão de crédito
+95,24/06/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Pix
+96,25/06/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de crédito
+97,25/06/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de crédito
+98,25/06/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Dinheiro
+99,25/06/2026,Cachaça artesanal (garrafa),Bebidas,1,69.90,69.90,Pix
+100,25/06/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,Cartão de débito
+101,25/06/2026,Bananada (unid),Doces,1,6.50,6.50,Pix
+102,26/06/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de débito
+103,26/06/2026,Licor de jabuticaba (garrafa),Bebidas,4,54.90,219.60,Cartão de crédito
+104,26/06/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Cartão de crédito
+105,27/06/2026,Doce de leite (pote),Doces,1,18.50,18.50,Pix
+106,27/06/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Dinheiro
+107,27/06/2026,Café torrado (500g),Bebidas,3,29.90,"R$ 89,70",Pix
+108,28/06/2026,Doce de leite (pote),Doces,2,18.50,37.00,Pix
+109,28/06/2026,Biscoito de polvilho (pacote),Padaria,5,12.50,62.50,Cartão de crédito
+110,29/06/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Pix
+111,30/06/2026,Licor de jabuticaba (garrafa),Bebidas,2,54.90,109.80,Cartão de débito
+112,30/06/2026,Queijo minas curado (kg),Laticínios,3,58.90,176.70,Cartão de crédito
+113,30/06/2026,Biscoito de polvilho (pacote),Padaria,2,12.50,25.00,Dinheiro
+114,30/06/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Pix
+115,30/06/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Cartão de débito
+116,30/06/2026,Queijo minas curado (kg),Laticínios,2,58.90,117.80,Cartão de débito
+117,2026-06-30,Bolo de fubá (unid),Padaria,3,18.00,54.00,Cartão de débito
+118,01/07/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de débito
+119,01/07/2026,Manteiga artesanal (pote) ,Laticínios,1,19.90,19.90,Pix
+120,01/07/2026,Cachaça artesanal (garrafa),Bebidas,2,69.90,139.80,Pix
+121,01/07/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+122,01/07/2026,Queijo minas frescal (kg),Laticínios,1,42.00,"R$ 42,00",Dinheiro
+123,02/07/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Pix
+124,02/07/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,Pix
+125,02/07/2026,Manteiga artesanal (pote),Laticínios,1,19.90,19.90,Cartão de crédito
+126,03/07/2026,Cocada (unid),Doces,2,3.50,7.00,Pix
+127,03/07/2026,cachaça artesanal (garrafa),Bebidas,1,69.90,69.90,Pix
+128,03/07/2026,Doce de leite (pote),Doces,2,18.50,37.00,Pix
+129,03/07/2026,Doce de leite (pote),Doces,2,18.50,37.00,Pix
+130,03/07/2026,Cachaça artesanal (garrafa),Bebidas,4,69.90,279.60,Cartão de crédito
+131,03/07/2026,Café torrado (500g),Bebidas,2,29.90,59.80,Cartão de crédito
+132,03/07/2026,Bolo de fubá (unid),Padaria,5,18.00,90.00,Cartão de crédito
+133,03/07/2026,Pimenta biquinho em conserva (pote),Mercearia,1,13.90,13.90,Dinheiro
+134,04/07/2026,Bananada (unid),Doces,2,6.50,13.00,
+135,04/07/2026,Licor de jabuticaba (garrafa),Bebidas,1,54.90,54.90,Cartão de crédito
+136,04/07/2026,Café torrado (500g),Bebidas,4,29.90,119.60,Cartão de débito
+137,04/07/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,Dinheiro
+138,05/07/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Pix
+139,05/07/2026,Bolo de fubá (unid),Padaria,5,18.00,90.00,Cartão de débito
+140,05/07/2026,Café torrado (500g),Bebidas,4,29.90,119.60,Pix
+141,05/07/2026,Queijo minas curado (kg),Laticínios,2,58.90,117.80,Cartão de crédito
+142,06/07/2026,Licor de jabuticaba (garrafa),Bebidas,1,54.90,54.90,Dinheiro
+143,06/07/2026,Broa de fubá (unid),Padaria,2,4.50,9.00,Pix
+144,06/07/2026,Broa de fubá (unid),Padaria,5,4.50,22.50,Cartão de débito
+145,06/07/2026,Cocada (unid),Doces,2,3.50,7.00,Cartão de crédito
+146,06/07/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Cartão de crédito
+147,07/07/2026,Requeijão cremoso (pote),Laticínios,2,15.90,31.80,Cartão de crédito
+148,07/07/2026,pao de queijo (kg),Padaria,2,32.90,65.80,Cartão de débito
+149,07/07/2026,Broa de fubá (unid),Padaria,4,4.50,18.00,Cartão de crédito
+150,08-07-26,Manteiga artesanal (pote),Laticínios,3,19.90,59.70,Cartão de crédito
+151,08/07/2026,Cachaça artesanal (garrafa),Bebidas,2,69.90,139.80,Cartão de débito
+152,10/07/2026,Cachaça artesanal (garrafa),Bebidas,1,69.90,69.90,Dinheiro
+153,10/07/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de crédito
+154,10/07/2026,Café torrado (500g),Bebidas,2,29.90,59.80,Pix
+155,10/07/2026,Café torrado (500g),Bebidas,3,29.90,89.70,Dinheiro
+156,10/07/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,Pix
+157,10/07/2026,Broa de fubá (unid),Padaria,5,4.50,22.50,Cartão de crédito
+158,10/07/2026,Cocada (unid),Doces,1,3.50,3.50,Cartão de débito
+159,11/07/2026,Manteiga artesanal (pote),Laticínios,1,19.90,19.90,Pix
+160,11/07/2026,Café torrado (500g),Bebidas,2,29.90,59.80,Cartão de débito
+161,11/07/2026,Cocada (unid),Doces,1,3.50,3.50,Pix
+299,14/08/2026,Biscoito de polvilho (pacote),Padaria,2,12.50,25.00,Cartão de débito
+162,11/07/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de crédito
+163,11/07/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Pix
+164,11/07/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de crédito
+165,11/07/2026,Doce de leite (pote),Doces,3,18.50,55.50,Dinheiro
+166,11/07/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,Cartão de débito
+167,11/07/2026,Doce de abóbora (pote),Doces,3,14.00,42.00,Cartão de débito
+168,11/07/2026,Bolo de fubá (unid),Padaria,1,18.00,,Pix
+169,11/07/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,Pix
+170,11/07/2026,Bananada (unid),Doces,1,6.50,6.50,Pix
+171,11/07/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Pix
+172,11/07/2026,Broa de fubá (unid),Padaria,4,4.50,18.00,Cartão de débito
+173,11/07/2026,Bolo de fubá (unid),Padaria,1,18.00,18.00,Pix
+174,12/07/2026,Café torrado (500g),Bebidas,3,29.90,89.70,Pix
+175,13/07/2026,Café torrado (500g),Bebidas,3,29.90,,Cartão de débito
+176,13/07/2026,Requeijão cremoso (pote),Laticínios,2,15.90,31.80,Cartão de crédito
+177,13/07/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Pix
+178,14-07-26,Pão de queijo (kg),Padaria,2,32.90,65.80,Pix
+179,15/07/2026,bolo de fubá (unid),Padaria,2,18.00,36.00,Pix
+180,15/07/2026,Broa de fubá (unid),Padaria,2,4.50,9.00,Pix
+181,15/07/2026,Cocada (unid),Doces,4,3.50,14.00,Cartão de crédito
+182,16/07/2026,Broa de fubá (unid),Padaria,2,4.50,9.00,Cartão de crédito
+183,17/07/2026,Requeijão cremoso (pote),Laticínios,2,15.90,31.80,Cartão de débito
+184,17/07/2026,Cachaça artesanal (garrafa),Bebidas,1,69.90,69.90,Cartão de débito
+185,2026-07-17,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Dinheiro
+186,17/07/2026,Doce de leite (pote),Doces,1,18.50,18.50,Cartão de crédito
+187,17/07/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+188,17/07/2026,Café torrado (500g),Bebidas,5,29.90,149.50,Pix
+781,27/11/2026,Doce de leite (pote),Doces,2,18.50,37.00,Cartão de crédito
+189,17/07/2026,Bolo de fubá (unid),Padaria,1,18.00,18.00,Pix
+190,18/07/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Dinheiro
+191,18/07/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Cartão de débito
+192,18/07/2026,Doce de leite (pote),Doces,2,18.50,37.00,Dinheiro
+193,18/07/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+194,18/07/2026,Bolo de fubá (unid),Padaria,5,18.00,90.00,Cartão de crédito
+195,18/07/2026,Cocada (unid),Doces,2,3.50,7.00,Pix
+196,18/07/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Cartão de débito
+197,18/07/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Pix
+198,18/07/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+199,18/07/2026,Requeijão cremoso (pote),Laticínios,4,15.90,63.60,Pix
+200,18/07/2026,Bolo de fubá (unid),Padaria,2,18.00,36.00,Pix
+201,19/07/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+202,19/07/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Cartão de crédito
+203,19/07/2026,Pão de queijo (kg),Padaria,3,32.90,98.70,Pix
+204,19/07/2026,Doce de leite (pote),Doces,4,18.50,"R$ 74,00",Pix
+205,19/07/2026,Pimenta biquinho em conserva (pote),Mercearia,1,13.90,13.90,Pix
+206,19/07/2026,Bananada (unid),Doces,3,6.50,19.50,Cartão de débito
+207,19/07/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Pix
+208,20/07/2026,Bolo de fubá (unid),Padaria,2,18.00,36.00,Cartão de débito
+209,20/07/2026,DOCE DE LEITE (POTE) ,Doces,2,18.50,37.00,Pix
+210,20/07/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Cartão de débito
+211,21/07/2026,Biscoito de polvilho (pacote),Padaria,2,12.50,25.00,Cartão de débito
+212,21/07/2026,Pimenta biquinho em conserva (pote),Mercearia,2,13.90,27.80,Pix
+213,21/07/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de débito
+214,21/07/2026,Biscoito de polvilho (pacote),Padaria,2,12.50,25.00,Cartão de débito
+215,23/07/2026,Doce de leite (pote),Doces,4,18.50,74.00,Dinheiro
+216,24/07/2026,Licor de jabuticaba (garrafa),Bebidas,2,54.90,109.80,Cartão de crédito
+217,24/07/2026,Bolo de fubá (unid),Padaria,1,18.00,18.00,Dinheiro
+218,2026-07-24,Pão de queijo (kg),Padaria,1,32.90,32.90,Dinheiro
+219,24/07/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Cartão de crédito
+220,24/07/2026,Cachaça artesanal (garrafa),Bebidas,2,69.90,139.80,Dinheiro
+221,24/07/2026,Café torrado (500g),Bebidas,2,29.90,59.80,Pix
+222,24/07/2026,Doce de leite (pote),Doces,1,18.50,18.50,Pix
+223,25/07/2026,Queijo minas curado (kg),Laticínios,3,58.90,176.70,Cartão de crédito
+224,25/07/2026,Cocada (unid),Doces,1,3.50,3.50,Pix
+225,25/07/2026,Café torrado (500g),Bebidas,2,29.90,59.80,Cartão de crédito
+226,25/07/2026,Café torrado (500g),Bebidas,2,29.90,59.80,Pix
+227,26/07/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Cartão de crédito
+228,26/07/2026,Geleia de pimenta (pote),Mercearia,1,16.50,16.50,Cartão de débito
+229,26/07/2026,Bananada (unid),Doces,1,6.50,6.50,Cartão de débito
+230,27/07/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Cartão de débito
+231,27/07/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Pix
+232,28/07/2026,Queijo minas curado (kg),Laticínios,3,58.90,176.70,Cartão de débito
+233,28/07/2026,Cocada (unid),Doces,2,3.50,7.00,Cartão de crédito
+234,2026-07-28,Pão de queijo (kg),Padaria,1,32.90,32.90,Dinheiro
+235,28/07/2026,Pão de queijo (kg) ,Padaria,3,32.90,98.70,Cartão de crédito
+236,28/07/2026,Doce de leite (pote),Doces,1,18.50,18.50,Pix
+237,28/07/2026,pão de queijo (kg),Padaria,3,32.90,98.70,Pix
+238,28/07/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de crédito
+239,29/07/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de crédito
+240,29/07/2026,Café torrado (500g),Bebidas,1,29.90,,Dinheiro
+241,30/07/2026,Pimenta biquinho em conserva (pote),Mercearia,2,13.90,27.80,
+242,30-07-26,Café torrado (500g),Bebidas,4,29.90,119.60,Pix
+243,30/07/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+244,30/07/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Pix
+245,30/07/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+246,30/07/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+247,30/07/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,Cartão de débito
+248,30/07/2026,Doce de leite (pote),Doces,2,18.50,37.00,Pix
+249,31/07/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,Pix
+250,2026-07-31,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Pix
+251,31/07/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Cartão de débito
+252,31/07/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Dinheiro
+253,31/07/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de débito
+254,31/07/2026,Requeijão cremoso (pote),Laticínios,1,15.90,15.90,Cartão de débito
+255,31/07/2026,Café torrado (500g),Bebidas,2,29.90,59.80,Dinheiro
+256,01/08/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Cartão de débito
+257,01/08/2026,Broa de fubá (unid),Padaria,2,4.50,9.00,Pix
+258,01/08/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de crédito
+259,01/08/2026,Doce de leite (pote),Doces,1,18.50,18.50,Cartão de crédito
+260,01/08/2026,Cachaça artesanal (garrafa),Bebidas,1,69.90,69.90,Pix
+261,01/08/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Dinheiro
+262,01/08/2026,Licor de jabuticaba (garrafa),Bebidas,1,54.90,54.90,Pix
+263,02/08/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Pix
+264,02/08/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Pix
+265,02/08/2026,Doce de leite (pote),Doces,1,18.50,18.50,Cartão de crédito
+266,03/08/2026,Café torrado (500g),Bebidas,3,29.90,89.70,Dinheiro
+267,03/08/2026,Bolo de fubá (unid),Padaria,2,18.00,36.00,Cartão de débito
+268,03/08/2026,Pão de queijo (kg),Padaria,1,32.90,,Cartão de crédito
+269,04/08/2026,Cachaça artesanal (garrafa),Bebidas,1,69.90,69.90,Pix
+270,04/08/2026,Café torrado (500g),Bebidas,2,29.90,"R$ 59,80",Dinheiro
+271,04/08/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,
+272,04/08/2026,Café torrado (500g),Bebidas,2,29.90,59.80,Cartão de crédito
+273,2026-08-05,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de débito
+274,05/08/2026,Cachaça artesanal (garrafa),Bebidas,2,69.90,139.80,Pix
+275,05/08/2026,Bolo de fubá (unid),Padaria,1,18.00,18.00,Pix
+276,05/08/2026,Biscoito de polvilho (pacote),Padaria,3,12.50,37.50,Cartão de crédito
+277,2026-08-06,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Pix
+278,07/08/2026,Cachaça artesanal (garrafa),Bebidas,1,69.90,69.90,Cartão de débito
+279,07/08/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Cartão de crédito
+280,07/08/2026,Café torrado (500g),Bebidas,2,29.90,59.80,Cartão de crédito
+281,07/08/2026,Broa de fubá (unid),Padaria,2,4.50,9.00,Cartão de crédito
+282,07/08/2026,pão de queijo (kg),Padaria,2,32.90,65.80,Dinheiro
+283,08/08/2026,Requeijão cremoso (pote),Laticínios,1,15.90,15.90,Pix
+284,08/08/2026,Doce de abóbora (pote),Doces,2,14.00,28.00,Pix
+285,10/08/2026,Bolo de fubá (unid),Padaria,1,18.00,18.00,Dinheiro
+286,10/08/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+287,10/08/2026,Bolo de fubá (unid),Padaria,1,18.00,18.00,Pix
+288,11/08/2026,Requeijão cremoso (pote),Laticínios,3,15.90,47.70,Cartão de crédito
+289,11/08/2026,Biscoito de polvilho (pacote),Padaria,2,12.50,25.00,Cartão de crédito
+290,11/08/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Dinheiro
+291,12/08/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Pix
+292,12/08/2026,Doce de leite (pote),Doces,3,18.50,55.50,Pix
+293,12/08/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,Pix
+294,13/08/2026,Doce de leite (pote),Doces,3,18.50,55.50,Dinheiro
+295,14/08/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Cartão de crédito
+296,14/08/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de crédito
+297,14/08/2026,Licor de jabuticaba (garrafa),Bebidas,1,54.90,54.90,Cartão de crédito
+298,14/08/2026,Bolo de fubá (unid),Padaria,1,18.00,18.00,Cartão de crédito
+299,14/08/2026,Biscoito de polvilho (pacote),Padaria,2,12.50,25.00,Cartão de débito
+300,14/08/2026,Doce de leite (pote),Doces,1,18.50,18.50,Pix
+301,15/08/2026,Doce de leite (pote),Doces,2,18.50,37.00,Cartão de crédito
+302,15/08/2026,Doce de leite (pote),Doces,1,18.50,18.50,Dinheiro
+303,15/08/2026,Doce de abóbora (pote),Doces,2,14.00,28.00,Pix
+304,15/08/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de crédito
+305,16/08/2026,Manteiga artesanal (pote),Laticínios,2,19.90,39.80,Pix
+306,16/08/2026,Cachaça artesanal (garrafa),Bebidas,3,69.90,209.70,Pix
+307,17/08/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Dinheiro
+308,17/08/2026,Goiabada cascão (unid),Doces,3,9.90,29.70,Dinheiro
+309,17/08/2026,Biscoito de polvilho (pacote),Padaria,2,12.50,25.00,Pix
+310,17/08/2026,Biscoito de polvilho (pacote),Padaria,2,12.50,25.00,Pix
+311,18/08/2026,Bananada (unid),Doces,2,6.50,13.00,Cartão de débito
+312,18/08/2026,Bolo de fubá (unid),Padaria,1,18.00,18.00,Pix
+313,18/08/2026,Requeijão cremoso (pote),Laticínios,1,15.90,15.90,Cartão de crédito
+314,18/08/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Pix
+315,19/08/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Cartão de crédito
+316,19/08/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Pix
+317,19/08/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Dinheiro
+318,19/08/2026,Café torrado (500g),Bebidas,3,29.90,89.70,Pix
+319,20/08/2026,Requeijão cremoso (pote),Laticínios,3,15.90,47.70,Dinheiro
+320,20/08/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Pix
+321,20/08/2026,Biscoito de polvilho (pacote),Padaria,2,12.50,25.00,Cartão de crédito
+322,20/08/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+323,20/08/2026,PÃO DE QUEIJO (KG) ,Padaria,1,32.90,32.90,Pix
+324,20/08/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Dinheiro
+325,21/08/2026,Biscoito de polvilho (pacote),Padaria,3,12.50,37.50,Pix
+326,22/08/2026,Biscoito de polvilho (pacote),Padaria,3,12.50,37.50,Pix
+327,22/08/2026,Doce de leite (pote),Doces,2,18.50,37.00,Cartão de crédito
+328,22/08/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Dinheiro
+329,22/08/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Cartão de crédito
+330,22/08/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Cartão de crédito
+331,23/08/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Pix
+332,24/08/2026,Doce de leite (pote),Doces,1,18.50,18.50,Pix
+333,26/08/2026,BANANADA (UNID) ,Doces,1,6.50,6.50,Pix
+334,26/08/2026,Queijo minas curado (kg),Laticínios,2,58.90,117.80,Cartão de débito
+335,26/08/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Pix
+336,26/08/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Pix
+337,27/08/2026,Fubá mimoso (kg),Mercearia,1,7.90,7.90,Pix
+338,27/08/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Pix
+339,27/08/2026,Goiabada cascão (unid),Doces,1,9.90,9.90,Cartão de débito
+340,27/08/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Cartão de crédito
+341,27/08/2026,Bananada (unid),Doces,1,6.50,6.50,Dinheiro
+342,27/08/2026,Doce de leite (pote),Doces,5,18.50,92.50,Pix
+343,27/08/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Cartão de débito
+344,28/08/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Cartão de crédito
+345,28/08/2026,Doce de leite (pote),Doces,3,18.50,55.50,Cartão de débito
+346,28/08/2026,Manteiga artesanal (pote),Laticínios,4,19.90,79.60,Cartão de crédito
+347,28/08/2026,Café trrado (500g),Bebidas,3,29.90,89.70,Dinheiro
+348,29/08/2026,Queijo minas curado (kg),Laticínios,3,58.90,176.70,Pix
+349,29/08/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Dinheiro
+350,29/08/2026,Café torrado (500g),Bebidas,2,29.90,59.80,Dinheiro
+351,29/08/2026,Licor de jabuticaba (garrafa),Bebidas,1,54.90,54.90,Pix
+352,29/08/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de crédito
+353,29/08/2026,Cachaça artesanal (garrafa),Bebidas,1,69.90,69.90,Cartão de crédito
+354,29/08/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de crédito
+355,29/08/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de débito
+356,30/08/2026,Café torrado (500g),Bebidas,2,29.90,59.80,Cartão de débito
+357,31/08/2026,Licor de jabuticaba (garrafa),Bebidas,3,54.90,164.70,Cartão de crédito
+358,31/08/2026,Manteiga artesanal (pote),Laticínios,3,19.90,59.70,Cartão de débito
+359,01/09/2026,Bolo de fubá (unid),Padaria,2,18.00,36.00,Pix
+360,01/09/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+361,01/09/2026,Doce de leite (pote),Doces,1,18.50,18.50,Pix
+362,01/09/2026,Doce de leite (pote),Doces,1,18.50,18.50,Pix
+363,01/09/2026,Pimenta biquinho em conserva (pote),Mercearia,1,13.90,13.90,Pix
+364,01/09/2026,Licor de jabuticaba (garrafa),Bebidas,1,54.90,54.90,Cartão de crédito
+365,02/09/2026,Broa de fubá (unid),Padaria,2,4.50,"R$ 9,00",Pix
+366,02/09/2026,Doce de leite (pote),Doces,5,18.50,92.50,Cartão de crédito
+367,02/09/2026,Cocada (unid),Doces,1,3.50,3.50,Cartão de crédito
+368,02/09/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de débito
+369,02/09/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de crédito
+370,03/09/2026,Bolo de fubá (unid),Padaria,3,18.00,54.00,Pix
+371,03/09/2026,Requeijão cremoso (pote),Laticínios,5,15.90,79.50,Cartão de débito
+372,03/09/2026,Broa de fubá (unid),Padaria,2,4.50,9.00,Pix
+373,2026-09-03,Biscoito de polvilho (pacote),Padaria,2,12.50,25.00,Pix
+374,03/09/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Pix
+375,03/09/2026,Doce de leite (pote),Doces,2,18.50,37.00,Cartão de crédito
+376,03/09/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,
+377,04/09/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Dinheiro
+378,04/09/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Pix
+379,04/09/2026,Broa de fubá (unid),Padaria,2,4.50,9.00,Pix
+380,05/09/2026,Goiabada cascão (unid),Doces,3,9.90,29.70,Cartão de crédito
+381,05/09/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de crédito
+490,26/09/2026,Biscoito de polvilho (pacote),Padaria,2,12.50,25.00,Cartão de débito
+382,05/09/2026,Bolo de fubá (unid),Padaria,3,18.00,54.00,Cartão de crédito
+383,05/09/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+384,05/09/2026,Cachaça artesanal (garrafa),Bebidas,2,69.90,139.80,Cartão de crédito
+385,05/09/2026,Pão de queijo (kg),Padaria,3,32.90,98.70,Cartão de crédito
+386,06/09/2026,Doce de leite (pote),Doces,1,18.50,18.50,Pix
+387,06/09/2026,Geleia de pimenta (pote),Mercearia,1,16.50,16.50,Cartão de crédito
+388,06/09/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Pix
+389,06/09/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Cartão de crédito
+390,07/09/2026,Cocada (unid),Doces,4,3.50,14.00,Pix
+391,07/09/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Cartão de crédito
+392,07/09/2026,Fubá mimoso (kg),Mercearia,1,7.90,7.90,Pix
+393,07/09/2026,Bolo de fubá (unid),Padaria,1,18.00,18.00,Pix
+394,07/09/2026,Geleia de pimenta (pote),Mercearia,4,16.50,66.00,Pix
+395,08/09/2026,Cachaça artesanal (garrafa),Bebidas,2,69.90,139.80,Pix
+396,08/09/2026,Geleia de pimenta (pote),Mercearia,3,16.50,49.50,Pix
+397,08/09/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,
+398,08/09/2026,Bananada (unid),Doces,3,6.50,19.50,Cartão de crédito
+399,08/09/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de crédito
+400,08/09/2026,Requeijão cremoso (pote),Laticínios,1,15.90,15.90,Cartão de crédito
+401,08/09/2026,Fubá mimoso (kg),Mercearia,2,7.90,15.80,Pix
+402,09/09/2026,Doce de leite (pote),Doces,2,18.50,37.00,Dinheiro
+403,09/09/2026,Queijo minas frescal (kg),Laticínios,,42.00,42.00,Cartão de crédito
+404,09/09/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Dinheiro
+405,09/09/2026,Bolo de fubá (unid),Padaria,2,18.00,36.00,Dinheiro
+406,09/09/2026,Cocada (unid),Doces,2,3.50,7.00,Cartão de crédito
+407,09/09/2026,Goiabada cascão (unid),Doces,2,9.90,19.80,Cartão de crédito
+408,09/09/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de crédito
+409,09/09/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de débito
+410,10/09/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,Cartão de crédito
+411,10/09/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de crédito
+412,10/09/2026,Licor de jabuticaba (garrafa),Bebidas,1,54.90,54.90,Pix
+413,10/09/2026,Cachaça artesanal (garrafa),Bebidas,1,69.90,69.90,Pix
+414,10/09/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+415,10/09/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Cartão de crédito
+416,10/09/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de crédito
+417,11/09/2026,Requeijão cremoso (pote),Laticínios,2,15.90,31.80,Dinheiro
+418,11/09/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de crédito
+419,11/09/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Dinheiro
+420,2026-09-12,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Pix
+421,12/09/2026,Doce de leite (pote),Doces,2,18.50,37.00,Dinheiro
+422,12/09/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Dinheiro
+423,12/09/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Cartão de débito
+424,12/09/2026,Pimenta biquinho em conserva (pote),Mercearia,1,13.90,13.90,Pix
+425,13/09/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+426,13/09/2026,Doce de leite (pote),Doces,2,18.50,37.00,Cartão de crédito
+427,13/09/2026,Requeijão cremoso (pote),Laticínios,3,15.90,47.70,Cartão de crédito
+428,13/09/2026,Bolo de fubá (unid),Padaria,1,18.00,"R$ 18,00",Dinheiro
+429,13/09/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Pix
+430,14/09/2026,Bananada (unid),Doces,,6.50,6.50,Dinheiro
+431,14/09/2026,Licor de jabuticaba (garrafa),Bebidas,3,54.90,164.70,Cartão de débito
+432,14/09/2026,Requeijão cremoso (pote),Laticínios,1,15.90,"R$ 15,90",Pix
+433,14/09/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Cartão de débito
+434,15/09/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+435,15/09/2026,Doce de abóbora (pote),Doces,1,14.00,14.00,Cartão de crédito
+436,15/09/2026,Bolo de fubá (unid),Padaria,4,18.00,72.00,Cartão de débito
+437,16/09/2026,Cachaça artesanal (garrafa),Bebidas,4,69.90,279.60,Cartão de débito
+438,16/09/2026,Biscoito de polvilho (pacote),Padaria,2,12.50,25.00,Cartão de débito
+439,17/09/2026,Requeijão cremoso (pote),Laticínios,3,15.90,47.70,Dinheiro
+440,17/09/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de crédito
+441,17/09/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de débito
+442,17/09/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Cartão de débito
+443,17/09/2026,Licor de jabuticaba (garrafa),Bebidas,1,54.90,54.90,Pix
+444,17/09/2026,Doce de leite (pote),Doces,1,18.50,18.50,Pix
+445,17/09/2026,Goiabada cascão (unid),Doces,1,9.90,9.90,Cartão de débito
+446,17/09/2026,Goiabada cascão (unid),Doces,2,9.90,19.80,Pix
+447,17/09/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Cartão de crédito
+448,17/09/2026,Doce de abóbora (pote),Doces,2,14.00,28.00,Pix
+449,18/09/2026,Café torrado (500g),Bebidas,2,29.90,59.80,Dinheiro
+450,18/09/2026,Manteiga artesanal (pote),Laticínios,1,19.90,19.90,Dinheiro
+451,18/09/2026,Doce de leite (pote),Doces,1,18.50,18.50,Cartão de crédito
+452,18/09/2026,Pão de queijo (kg),Padaria,3,32.90,98.70,Pix
+453,18/09/2026,Manteiga artesanal (pote),Laticínios,3,19.90,59.70,Pix
+454,19/09/2026,Doce de leite (pote),Doces,1,18.50,18.50,Pix
+455,19/09/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Cartão de crédito
+456,19/09/2026,Pão de queijo (kg),Padaria,3,32.90,98.70,Cartão de crédito
+457,19/09/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Pix
+458,19/09/2026,Café torrado (500g),Bebidas,4,29.90,119.60,Cartão de crédito
+459,19/09/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Cartão de débito
+460,20/09/2026,Requeijão cremoso (pote),Laticínios,2,15.90,31.80,Pix
+461,20/09/2026,Licor de jabuticaba (garrafa),Bebidas,1,54.90,54.90,Pix
+462,20/09/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Pix
+463,21/09/2026,Doce de leite (pote),Doces,1,18.50,18.50,Pix
+464,21/09/2026,Cachaça artesanal (garrafa),Bebidas,1,69.90,69.90,Cartão de débito
+465,22/09/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Cartão de débito
+466,22/09/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Dinheiro
+467,22/09/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Pix
+468,22/09/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,Cartão de crédito
+469,22/09/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,Cartão de crédito
+470,23/09/2026,Bolo de fubá (unid),Padaria,1,18.00,18.00,Cartão de crédito
+471,23/09/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Dinheiro
+472,23/09/2026,Cocada (unid),Doces,1,3.50,3.50,Cartão de crédito
+473,23/09/2026,Cocada (unid),Doces,3,3.50,10.50,Cartão de crédito
+474,23/09/2026,Licor de jabuticaba (garrafa),Bebidas,2,54.90,109.80,Cartão de crédito
+475,24/09/2026,Bananada (unid),Doces,1,6.50,6.50,Cartão de crédito
+476,24/09/2026,Doce de leite (pote),Doces,2,18.50,37.00,Cartão de crédito
+477,2026-09-24,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+478,24/09/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Pix
+479,25/09/2026,Requeijão cremoso (pote),Laticínios,3,15.90,47.70,Pix
+480,25/09/2026,Cocada (unid),Doces,1,3.50,3.50,Cartão de crédito
+481,25/09/2026,Doce de leite (pote),Doces,,18.50,18.50,Cartão de débito
+482,25/09/2026,Goiabada cascão (unid),Doces,1,9.90,9.90,Pix
+483,25/09/2026,Broa de fubá (unid),Padaria,3,4.50,13.50,Cartão de débito
+484,26/09/2026,Goiabada cascão (unid),Doces,3,9.90,29.70,Cartão de crédito
+485,26/09/2026,Goiabada cascão (unid),Doces,2,9.90,19.80,Cartão de débito
+486,26/09/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Pix
+487,26-09-26,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+488,26/09/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Pix
+489,26/09/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,Pix
+490,26/09/2026,Biscoito de polvilho (pacote),Padaria,2,12.50,25.00,Cartão de débito
+491,26/09/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,
+492,26/09/2026,Goiabada cascão (unid),Doces,2,9.90,19.80,Cartão de crédito
+493,28/09/2026,Broa de fubá (unid),Padaria,2,4.50,9.00,Pix
+494,28/09/2026,Fubá mimoso (kg),Mercearia,1,7.90,7.90,Pix
+495,28/09/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Cartão de crédito
+496,28/09/2026,Requeijão cremoso (pote),Laticínios,1,15.90,15.90,Cartão de débito
+497,29/09/2026,Goiabada cascão (unid),Doces,3,9.90,"R$ 29,70",Dinheiro
+498,29/09/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Dinheiro
+118,01/07/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de débito
+499,30/09/2026,Pão de queijo (kg),Padaria,3,32.90,98.70,Cartão de débito
+500,30/09/2026,Manteiga artesanal (pote),Laticínios,2,19.90,39.80,Pix
+501,01/10/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,Cartão de crédito
+502,01/10/2026,pao de queijo (kg),Padaria,3,32.90,98.70,Cartão de crédito
+503,01/10/2026,Doce de leite (pote),Doces,1,18.50,18.50,Pix
+504,01/10/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Dinheiro
+505,01/10/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de crédito
+506,01/10/2026,Café torrado (500g),Bebidas,5,29.90,149.50,Pix
+507,2026-10-02,Bolo de fubá (unid),Padaria,1,18.00,18.00,Cartão de crédito
+508,02/10/2026,DOCE DE LEITE (POTE) ,Doces,2,18.50,37.00,Cartão de crédito
+509,02/10/2026,Goiabada cascão (unid),Doces,4,9.90,39.60,Cartão de crédito
+510,02/10/2026,Requeijão cremoso (pote),Laticínios,1,15.90,15.90,Pix
+511,03-10-26,Café torrado (500g),Bebidas,3,29.90,89.70,Pix
+512,03/10/2026,queijo minas frescal (kg),Laticínios,2,42.00,84.00,Cartão de crédito
+513,2026-10-03,Goiabada cascão (unid),Doces,1,9.90,9.90,Cartão de crédito
+514,03/10/2026,Doce de leite (pote),Doces,4,18.50,74.00,Pix
+515,03/10/2026,Cocada (unid),Doces,1,3.50,3.50,Pix
+516,03/10/2026,Bolo de fubá (unid),Padaria,2,18.00,36.00,Pix
+517,03/10/2026,Goiabada cascão (unid),Doces,2,9.90,19.80,Cartão de débito
+518,03/10/2026,Bananada (unid),Doces,1,6.50,6.50,Cartão de crédito
+519,03/10/2026,Goiabada cascão (unid),Doces,1,9.90,9.90,Dinheiro
+520,03/10/2026,Bananada (unid),Doces,1,6.50,6.50,Pix
+521,03/10/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Cartão de crédito
+522,03/10/2026,Cachaça artesanal (garrafa),Bebidas,1,69.90,69.90,Cartão de crédito
+523,04/10/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Pix
+524,04/10/2026,Goiabada cascão (unid),Doces,4,9.90,39.60,Pix
+525,04/10/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+526,05/10/2026,Goiabada cascão (unid),Doces,2,9.90,19.80,Cartão de crédito
+527,05/10/2026,Goiabada cascão (unid),Doces,1,9.90,9.90,Cartão de crédito
+528,05/10/2026,Goiabada cascão (unid),Doces,5,9.90,49.50,Cartão de crédito
+529,05/10/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de débito
+530,06/10/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Cartão de débito
+531,06/10/2026,Licor de jabuticaba (garrafa),Bebidas,2,54.90,109.80,Pix
+532,07/10/2026,Doce de leite (pote),Doces,2,18.50,,Cartão de crédito
+533,07/10/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de débito
+534,07/10/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+535,2026-10-07,Licor de jabuticaba (garrafa),Bebidas,1,54.90,54.90,Cartão de crédito
+536,07/10/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Pix
+537,07/10/2026,Doce de leite (pote),Doces,1,18.50,18.50,Cartão de crédito
+538,07/10/2026,Requeijão cremoso (pote),Laticínios,4,15.90,63.60,Cartão de crédito
+539,08/10/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de crédito
+540,08/10/2026,Bananada (unid),Doces,1,6.50,6.50,Pix
+541,09/10/2026,Doce de leite (pote),Doces,1,18.50,18.50,Cartão de crédito
+542,09/10/2026,Bolo de fubá (unid),Padaria,4,18.00,72.00,Cartão de crédito
+543,09/10/2026,Doce de leite (pote),Doces,3,18.50,55.50,Dinheiro
+544,09/10/2026,Requeijão cremoso (pote),Laticínios,,15.90,31.80,Dinheiro
+545,09/10/2026,Requeijão cremoso (pote),Laticínios,2,15.90,31.80,Cartão de débito
+546,09/10/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de crédito
+547,09/10/2026,pao de queijo (kg),Padaria,1,32.90,32.90,Pix
+548,09/10/2026,Bananada (unid),Doces,1,6.50,6.50,Cartão de débito
+549,09/10/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Cartão de débito
+550,09/10/2026,Biscoito de polvilho (pacote),Padaria,3,12.50,37.50,Cartão de crédito
+551,09/10/2026,Licor de jabuticaba (garrafa),Bebidas,4,54.90,219.60,Pix
+552,09/10/2026,Doce de leite (pote),Doces,3,18.50,55.50,Dinheiro
+553,09/10/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Dinheiro
+554,10/10/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de crédito
+555,10/10/2026,Requeijão cremoso (pote),Laticínios,4,15.90,63.60,Cartão de crédito
+556,10/10/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Pix
+557,10/10/2026,Doce de leite (pote),Doces,1,18.50,18.50,Cartão de crédito
+558,10/10/2026,Doce de leite (pote),Doces,3,18.50,55.50,Dinheiro
+559,10/10/2026,Cachaça artesanal (garrafa),Bebidas,2,69.90,139.80,Cartão de crédito
+560,12/10/2026,Pão de queijo (kg),Padaria,3,32.90,98.70,Cartão de crédito
+561,12/10/2026,Doce de leite (pote),Doces,2,18.50,37.00,Cartão de crédito
+562,12/10/2026,Queijo minas curado (kg),Laticínios,3,58.90,176.70,Pix
+563,12/10/2026,Queijo minas frescal (kg),Laticínios,1,42.00,"R$ 42,00",Cartão de crédito
+564,12/10/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de crédito
+565,13/10/2026,Requeijão cremoso (pote),Laticínios,3,15.90,47.70,Cartão de débito
+566,13/10/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Cartão de crédito
+567,13/10/2026,Cachaça artesanal (garrafa),Bebidas,2,69.90,139.80,Cartão de débito
+568,14/10/2026,Doce de abóbora (pote),Doces,4,14.00,56.00,Pix
+569,14/10/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Dinheiro
+570,14/10/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Pix
+571,14/10/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,Dinheiro
+572,14/10/2026,Doce de leite (pote),Doces,1,18.50,18.50,Pix
+573,15/10/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Pix
+574,15/10/2026,Requeijão cremoso (pote),Laticínios,3,15.90,47.70,Cartão de crédito
+575,15/10/2026,Doce de leite (pote),Doces,2,18.50,37.00,Cartão de débito
+576,15/10/2026,Queijo minas frescal (kg),Laticínios,3,42.00,126.00,Pix
+577,15/10/2026,Goiabada cascão (unid),Doces,1,9.90,9.90,Pix
+578,15/10/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Pix
+579,16/10/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,Pix
+580,16/10/2026,Requeijão cremoso (pote),Laticínios,2,15.90,31.80,Pix
+581,16/10/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de débito
+582,16/10/2026,Doce de leite (pote),Doces,3,18.50,55.50,Dinheiro
+583,16/10/2026,Cocda (unid),Doces,4,3.50,14.00,Pix
+584,17/10/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de crédito
+585,17/10/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de crédito
+586,17/10/2026,Pão de queijo (kg),Padaria,3,32.90,98.70,Pix
+587,17/10/2026,Doce de leite (pote),Doces,2,18.50,37.00,Pix
+588,17/10/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Dinheiro
+589,17/10/2026,Café torrado (500g),Bebidas,2,29.90,59.80,Pix
+590,18/10/2026,Broa de fubá (unid),Padaria,3,4.50,"R$ 13,50",Pix
+591,18/10/2026,Cachaça artesanal (garrafa),Bebidas,2,69.90,139.80,Cartão de crédito
+592,18/10/2026,goiabada cascão (unid),Doces,3,9.90,29.70,Pix
+593,19/10/2026,Bolo de fubá (unid),Padaria,3,18.00,54.00,Pix
+594,19/10/2026,Licor de jabuticaba (garrafa),Bebidas,1,54.90,54.90,Pix
+595,19/10/2026,Doce de leite (pote),Doces,1,18.50,18.50,Cartão de débito
+596,19/10/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Pix
+597,19/10/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Pix
+598,20/10/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Cartão de crédito
+599,20-10-26,Goiabada cascão (unid),Doces,1,9.90,9.90,Cartão de crédito
+600,20/10/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Pix
+601,20/10/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de débito
+602,21/10/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,Pix
+603,22/10/2026,Geleia de pimenta (pote),Mercearia,1,16.50,16.50,Cartão de crédito
+604,22/10/2026,Bananada (unid),Doces,1,6.50,6.50,Cartão de crédito
+605,22/10/2026,Requeijão cremoso (pote),Laticínios,1,15.90,15.90,Dinheiro
+606,22/10/2026,Queijo minas curado (kg),Laticínios,2,58.90,117.80,Pix
+607,2026-10-22,Pão de queijo (kg),Padaria,2,32.90,65.80,Cartão de crédito
+608,22/10/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Cartão de débito
+609,23/10/2026,Goiabada cascão (unid),Doces,3,9.90,29.70,Pix
+610,23/10/2026,Broa de fubá (unid),Padaria,3,4.50,13.50,Pix
+611,23/10/2026,Goiabada cascão (unid),Doces,2,9.90,19.80,Cartão de crédito
+612,24/10/2026,Goiabada cascão (unid),Doces,2,9.90,19.80,Pix
+613,24/10/2026,Doce de abóbora (pote),Doces,3,14.00,42.00,Pix
+614,24/10/2026,Doce de leite (pote),Doces,2,18.50,37.00,Pix
+615,24/10/2026,Fubá mimoso (kg),Mercearia,1,7.90,7.90,Pix
+616,24/10/2026,Doce de leite (pote),Doces,5,18.50,92.50,Pix
+617,24/10/2026,Pimenta biquinho em conserva (pote),Mercearia,3,13.90,41.70,Pix
+618,24/10/2026,Doce de abóbora (pote),Doces,1,14.00,14.00,Cartão de crédito
+619,24/10/2026,Requeijão cremoso (pote),Laticínios,1,15.90,15.90,Dinheiro
+620,24/10/2026,doce de leite (pote),Doces,3,18.50,55.50,Cartão de débito
+621,24/10/2026,Doce de abóbora (pote),Doces,2,14.00,28.00,Cartão de débito
+622,24/10/2026,Bananada (unid),Doces,2,6.50,13.00,Cartão de débito
+623,24/10/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Cartão de débito
+624,25/10/2026,Biscoito de polvilho (pacote),Padaria,2,12.50,25.00,Pix
+324,20/08/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Dinheiro
+625,25/10/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Cartão de crédito
+626,25/10/2026,Bananada (unid),Doces,3,6.50,19.50,Cartão de crédito
+627,26/10/2026,manteiga artesanal (pote),Laticínios,1,19.90,19.90,Cartão de crédito
+628,26/10/2026,Bolo de fubá (unid),Padaria,1,18.00,18.00,Pix
+629,26/10/2026,Queijo minas curado (kg),Laticínios,1,58.90,,Cartão de débito
+630,26/10/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Cartão de débito
+631,27/10/2026,Goiabada cascão (unid),Doces,4,9.90,39.60,Cartão de débito
+632,27-10-26,Café torrado (500g),Bebidas,3,29.90,89.70,Cartão de crédito
+633,27/10/2026,Bolo de fubá (unid),Padaria,1,18.00,18.00,Cartão de crédito
+634,2026-10-27,Goiabada cascão (unid),Doces,1,9.90,9.90,Pix
+198,18/07/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+635,27/10/2026,queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de débito
+636,28/10/2026,Bolo de fubá (unid),Padaria,1,18.00,18.00,Cartão de crédito
+637,28/10/2026,Cocada (unid),Doces,2,3.50,7.00,Dinheiro
+638,28/10/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Cartão de crédito
+639,28/10/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Cartão de crédito
+640,28/10/2026,Pão de queijo (kg),Padaria,,32.90,32.90,Pix
+641,29/10/2026,Cachaça artesanal (garrafa),Bebidas,2,69.90,139.80,Pix
+642,29/10/2026,Doce de abóbora (pote),Doces,2,14.00,28.00,Pix
+643,29/10/2026,Café torrado (500g),Bebidas,,29.90,89.70,Cartão de débito
+644,29/10/2026,Bolo de fubá (unid),Padaria,2,18.00,36.00,Pix
+645,29/10/2026,Doce de leite (pote),Doces,1,18.50,18.50,Cartão de débito
+646,29/10/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Pix
+647,29/10/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+648,29/10/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Cartão de crédito
+649,31/10/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Pix
+650,31/10/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Cartão de crédito
+651,31/10/2026,Bolo de fubá (unid),Padaria,1,18.00,18.00,Pix
+652,31/10/2026,Requeijão cremoso (pote),Laticínios,2,15.90,31.80,Pix
+653,31/10/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,Pix
+654,31/10/2026,Goiabada cascão (unid),Doces,2,9.90,19.80,Pix
+655,31/10/2026,Pimenta biquinho em conserva (pote),Mercearia,,13.90,13.90,Cartão de débito
+656,31/10/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de crédito
+657,01/11/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Pix
+658,01/11/2026,Geleia de pimenta (pote),Mercearia,1,16.50,16.50,Cartão de crédito
+659,01/11/2026,Requeijão cremoso (pote),Laticínios,3,15.90,"R$ 47,70",Cartão de débito
+660,01/11/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de débito
+661,02/11/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+662,02/11/2026,Cocada (unid),Doces,3,3.50,10.50,Cartão de débito
+663,02/11/2026,Bolo de fubá (unid),Padaria,3,18.00,54.00,Pix
+664,02/11/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Pix
+665,02/11/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+666,02/11/2026,Fubá mimoso (kg),Mercearia,1,7.90,7.90,Cartão de crédito
+667,02/11/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Pix
+668,02/11/2026,Doce de leite (pote),Doces,1,18.50,18.50,Cartão de crédito
+669,03/11/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Pix
+670,03/11/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Dinheiro
+671,03/11/2026,Biscoito de polvilho (pacote),Padaria,3,12.50,37.50,
+672,03/11/2026,Licor de jabuticaba (garrafa),Bebidas,1,54.90,54.90,Pix
+673,04/11/2026,Goiabada cascão (unid),Doces,1,9.90,9.90,Cartão de crédito
+674,04/11/2026,Requeijão cremoso (pote),Laticínios,2,15.90,31.80,Cartão de crédito
+675,05/11/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Pix
+676,05/11/2026,Café torrado (500g),Bebidas,1,29.90,,Pix
+677,06/11/2026,Cachaça artesanal (garrafa),Bebidas,4,69.90,279.60,Pix
+678,06/11/2026,Cachaça artesanal (garrafa),Bebidas,3,69.90,209.70,Pix
+679,06/11/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Cartão de crédito
+680,06/11/2026,Pão de queijo (kg),Padaria,2,32.90,"R$ 65,80",Pix
+681,07/11/2026,Licor de jabuticaba (garrafa),Bebidas,1,54.90,54.90,Pix
+682,07/11/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,Cartão de débito
+683,07/11/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Cartão de crédito
+684,08/11/2026,Queijo minas curado (kg),Laticínios,3,58.90,176.70,Pix
+685,08/11/2026,Doce de abóbora (pote),Doces,1,14.00,14.00,Pix
+686,08/11/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Cartão de crédito
+687,08/11/2026,Bolo de fubá (unid),Padaria,2,18.00,36.00,Pix
+688,08/11/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Cartão de débito
+689,09/11/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Pix
+690,09/11/2026,Café torrado (500g),Bebidas,2,29.90,59.80,Cartão de crédito
+691,10/11/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Cartão de crédito
+692,2026-11-10,Doce de leite (pote),Doces,1,18.50,18.50,Cartão de débito
+693,10/11/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Pix
+694,10/11/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de crédito
+695,10/11/2026,Fubá mimoso (kg),Mercearia,1,7.90,7.90,Dinheiro
+696,10/11/2026,Goiabada cascão (unid),Doces,1,9.90,9.90,Pix
+697,11/11/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Dinheiro
+698,12/11/2026,Cocada (unid),Doces,1,3.50,3.50,Pix
+699,12/11/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Pix
+700,12/11/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de crédito
+701,12/11/2026,Broa de fubá (unid),Padaria,2,4.50,9.00,Cartão de crédito
+702,12/11/2026,Doce de leite (pote),Doces,2,18.50,37.00,Pix
+703,13/11/2026,Requeijão cremoso (pote),Laticínios,1,15.90,15.90,Pix
+704,13/11/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Pix
+705,13/11/2026,Requeijão cremoso (pote),Laticínios,3,15.90,47.70,Pix
+706,13/11/2026,Pão de queijo (kg),Padaria,1,32.90,,Cartão de débito
+707,13/11/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de crédito
+708,14/11/2026,Bananada (unid),Doces,1,6.50,6.50,Cartão de crédito
+709,14/11/2026,cafe torrado (500g),Bebidas,1,29.90,29.90,Dinheiro
+710,14/11/2026,Biscoito de polvilho (pacote),Padaria,3,12.50,"R$ 37,50",Cartão de débito
+711,14/11/2026,Goiabada cascão (unid),Doces,1,9.90,9.90,Cartão de crédito
+712,14/11/2026,Broa de fubá (unid),Padaria,2,4.50,9.00,Pix
+713,14/11/2026,Requeijão cremoso (pote),Laticínios,3,15.90,47.70,Cartão de débito
+714,14/11/2026,Biscoito de polvilho (pacote),Padaria,2,12.50,25.00,Cartão de crédito
+715,14/11/2026,Broa de fubá (unid),Padaria,2,4.50,9.00,Pix
+716,14/11/2026,Biscoito de polvilho (pacote),Padaria,3,12.50,37.50,Cartão de débito
+717,15/11/2026,Goiabada cascão (unid),Doces,1,9.90,9.90,Cartão de crédito
+554,10/10/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de crédito
+718,15/11/2026,Café torrado (500g),Bebidas,2,29.90,59.80,Cartão de crédito
+719,15/11/2026,Requeijão cremoso (pote),Laticínios,2,15.90,31.80,Dinheiro
+720,16/11/2026,Biscoito de polvilho (pacote),Padaria,3,12.50,37.50,Cartão de crédito
+721,16/11/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Pix
+722,17/11/2026,Doce de leite (pote),Doces,1,18.50,18.50,Dinheiro
+723,17/11/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de crédito
+724,17/11/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Pix
+725,17/11/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Pix
+726,2026-11-17,Broa de fubá (unid),Padaria,1,4.50,4.50,Pix
+727,17/11/2026,Cachaça artesanal (garrafa),Bebidas,1,69.90,69.90,Cartão de débito
+728,18/11/2026,Cachaça artesanal (garrafa),Bebidas,3,69.90,209.70,Cartão de crédito
+729,18/11/2026,Manteiga artesanal (pote),Laticínios,2,19.90,39.80,Cartão de crédito
+730,18/11/2026,Goiabada cascão (unid),Doces,1,9.90,9.90,Dinheiro
+731,18/11/2026,Bananada (unid),Doces,1,6.50,6.50,Dinheiro
+732,19/11/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+429,13/09/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Pix
+733,19/11/2026,Doce de leite (pote),Doces,3,18.50,55.50,Cartão de crédito
+734,19/11/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,Pix
+735,19/11/2026,Cocada (unid),Doces,1,3.50,3.50,Cartão de crédito
+736,19/11/2026,Cachaça artesanal (garrafa),Bebidas,1,69.90,69.90,Cartão de crédito
+737,20/11/2026,Goiabada cascão (unid),Doces,4,9.90,39.60,Cartão de débito
+738,21/11/2026,Goiabada cascão (unid),Doces,3,9.90,29.70,Dinheiro
+739,21/11/2026,Café torrado (500g),Bebidas,3,29.90,89.70,Pix
+740,21/11/2026,Broa de fubá (unid),Padaria,5,4.50,22.50,Cartão de crédito
+741,21/11/2026,Broa de fubá (unid),Padaria,3,4.50,13.50,Cartão de crédito
+742,21/11/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Cartão de débito
+743,21/11/2026,Requeijão cremoso (pote),Laticínios,1,15.90,15.90,Cartão de crédito
+744,21/11/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Dinheiro
+745,21/11/2026,Manteiga artesanal (pote),Laticínios,1,19.90,19.90,Pix
+746,21/11/2026,Queijo minas frescal (kg),Laticínios,2,42.00,84.00,Pix
+747,21/11/2026,Requeijão cremoso (pote),Laticínios,2,15.90,31.80,Pix
+748,21/11/2026,Licor de jabuticaba (garrafa),Bebidas,2,54.90,109.80,Pix
+749,21/11/2026,Queijo minas curado (kg),Laticínios,2,58.90,117.80,Pix
+750,22/11/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Dinheiro
+751,22/11/2026,Bolo de fubá (unid),Padaria,1,18.00,18.00,Cartão de crédito
+752,22/11/2026,Bananada (unid),Doces,1,6.50,6.50,Dinheiro
+753,22/11/2026,Doce de leite (pote),Doces,1,18.50,18.50,Cartão de crédito
+754,22/11/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Cartão de crédito
+755,23/11/2026,Bolo de fubá (unid),Padaria,1,18.00,18.00,Cartão de débito
+756,23/11/2026,Bolo de fubá (unid),Padaria,4,18.00,72.00,Dinheiro
+757,23-11-26,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de débito
+758,23/11/2026,Geleia de pimenta (pote),Mercearia,1,16.50,16.50,Pix
+759,24/11/2026,Cachaça artesanal (garrafa),Bebidas,2,69.90,139.80,Pix
+760,24/11/2026,Requeijão cremoso (pote),Laticínios,1,15.90,15.90,Pix
+761,24/11/2026,Goiabada cascão (unid),Doces,2,9.90,19.80,Pix
+762,24/11/2026,Broa de fubá (unid),Padaria,1,4.50,4.50,Pix
+763,24/11/2026,Bolo de fubá (unid),Padaria,2,18.00,36.00,Pix
+764,25/11/2026,Pão de queijo (kg),Padaria,2,32.90,65.80,Pix
+765,25/11/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Cartão de crédito
+766,25/11/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Pix
+767,25/11/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de crédito
+768,25/11/2026,Doce de leite (pote),Doces,1,18.50,18.50,Cartão de débito
+769,25/11/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de débito
+770,26/11/2026,Queijo minas curado (kg),Laticínios,2,58.90,117.80,Cartão de crédito
+771,26/11/2026,Doce de leite (pote),Doces,,18.50,55.50,Cartão de crédito
+772,26/11/2026,Requeijão cremoso (pote),Laticínios,3,15.90,47.70,Pix
+773,26/11/2026,Cachaça artesanal (garrafa),Bebidas,2,69.90,139.80,Cartão de crédito
+774,27/11/2026,Goiabada cascão (unid),Doces,1,9.90,9.90,Cartão de crédito
+775,27/11/2026,Geleia de pimenta (pote),Mercearia,2,16.50,33.00,Cartão de débito
+776,27/11/2026,Fubá mimoso (kg),Mercearia,1,7.90,7.90,Cartão de crédito
+777,2026-11-27,Cocada (unid),Doces,1,3.50,3.50,Pix
+778,27/11/2026,Queijo minas curado (kg),Laticínios,1,58.90,58.90,Cartão de crédito
+779,27/11/2026,Doce de leite (pote),Doces,2,18.50,37.00,Pix
+780,27/11/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Cartão de crédito
+781,27/11/2026,Doce de leite (pote),Doces,2,18.50,37.00,Cartão de crédito
+782,28/11/2026,Queijo minas frescal (kg),Laticínios,1,42.00,42.00,Dinheiro
+783,28/11/2026,Goiabada cascão (unid),Doces,1,9.90,9.90,Pix
+784,28/11/2026,Biscoito de polvilho (pacote),Padaria,1,12.50,12.50,Pix
+785,28/11/2026,Pão de queijo (kg),Padaria,1,32.90,32.90,Pix
+786,28/11/2026,Manteiga artesanal (pote),Laticínios,3,19.90,59.70,Cartão de crédito
+787,28/11/2026,Café torrado (500g),Bebidas,1,29.90,29.90,Cartão de crédito
+788,28/11/2026,Doce de leite (pote),Doces,1,18.50,18.50,Pix
+789,30/11/2026,Goiabada cascão (unid),Doces,4,9.90,39.60,Pix
+790,30/11/2026,Licor de jabuticaba (garrafa),Bebidas,1,54.90,54.90,Dinheiro
+791,30/11/2026,Requeijão cremoso (pote),Laticínios,2,15.90,31.80,Dinheiro
+792,30/11/2026,Biscoito de polvilho (pacote),Padaria,3,12.50,37.50,Cartão de débito
