@@ -239,6 +239,7 @@ h1, h2, h3 {
   font-style: italic;
 }
 
+
 /* Espaço reservado para imagem ou GIF */
 .placeholder-imagem {
   margin-top: 16px;
@@ -286,8 +287,14 @@ h1, h2, h3 {
   .grade {
     grid-template-columns: repeat(2, 1fr); /* 2 colunas */
   }
+  .secao ol {
+    padding-left: 30px;
+  }
+  .secao p{
+    padding-bottom: 2%;
+  } 
 }
-
+  
 /* ==========================================================
    Desktop: telas a partir de 1024px
    ========================================================== */
@@ -317,4 +324,8 @@ h1, h2, h3 {
   .grade-3 {
     grid-template-columns: repeat(3, 1fr); /* 3 colunas (equipe) */
   }
+}
+
+@media (max-width: 600px) {
+  
 }
