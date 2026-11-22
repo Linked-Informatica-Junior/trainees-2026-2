@@ -41,4 +41,7 @@ Certas colunas da planilha possuem alguns dados incompletos ou inconsistentes, c
 - **Escrita inconsistente:** Os nomes de alguns itens na coluna "produto" possuem escrita diferente, com destaque a capitalização
 
 ## Informações do Dashboard
--a fazer
+- É um painel interativo que apresenta os dados da planilha de forma informativa
+- Informações relevantes são apresentadas por meio de gráficos e estatísticas
+- O objetivo é que o usuário consiga averiguar a situação do comércio com base nos dados apresentados
+- Filtros são utilizados para permitir uma analise mais profunda das categorias dos produtos
