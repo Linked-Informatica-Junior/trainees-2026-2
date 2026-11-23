@@ -58,6 +58,25 @@ form.addEventListener("submit", (evento) => {
     erroencontrado = true;
   }
 
+  const hoje = new Date().toLocaleDateString("en-CA");
+
+  if (data && data < hoje) {
+      const errodata = document.getElementById("erro-data");
+      errodata.innerText = "Preencha o campo com uma data válida!";
+      form.elements.data.focus();
+      erroencontrado = true;
+  }
+
+  const agora = new Date();
+  const horarioAtual =  `${String(agora.getHours()).padStart(2, "0")}:${String(agora.getMinutes()).padStart(2, "0")}`;
+
+  if(data === hoje && horario && horario<=horarioAtual) {
+    const errohorario = document.getElementById("erro-horario");
+    errohorario.innerText = "Preencha o campo com um horario válido!";
+    form.elements.horario.focus();
+    erroencontrado = true;
+  }
+
   if(erroencontrado){
     return;
   } 
