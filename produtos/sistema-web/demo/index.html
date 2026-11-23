@@ -13,6 +13,7 @@
   <form id="form-agendamento">
     <label for="nome">Nome</label>
     <input id="nome" name="nome" type="text">
+    <p id="erro-nome"></p>
 
     <label for="servico">Serviço</label>
     <select id="servico" name="servico">
@@ -21,12 +22,15 @@
       <option>Barba</option>
       <option>Corte + barba</option>
     </select>
+    <p id="erro-servico"></p>
 
     <label for="data">Data</label>
     <input id="data" name="data" type="date">
+    <p id="erro-data"></p>
 
     <label for="horario">Horário</label>
     <input id="horario" name="horario" type="time">
+    <p id="erro-horario"></p>
 
     <button type="submit">Agendar</button>
   </form>

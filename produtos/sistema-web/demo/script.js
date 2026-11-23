@@ -28,12 +28,40 @@ form.addEventListener("submit", (evento) => {
   const data = campos.get("data");
   const horario = campos.get("horario");
 
+  let erroencontrado = false;
+
   if (!nome) {
-    alert("Informe seu nome.");
+    const erronome = document.getElementById("erro-nome");
+    erronome.innerText = "Preencha o campo nome!";
     form.elements.nome.focus();
-    return;
+    erroencontrado = true;
   }
 
+  if (!servico) {
+    const erroservico = document.getElementById("erro-servico");
+    erroservico.innerText = "Preencha o campo serviço!";
+    form.elements.servico.focus();
+    erroencontrado = true;
+  }
+
+  if (!data) {
+    const errodata = document.getElementById("erro-data");
+    errodata.innerText = "Preencha o campo data!";
+    form.elements.data.focus();
+    erroencontrado = true;
+  }
+
+  if (!horario) {
+    const errohorario = document.getElementById("erro-horario");
+    errohorario.innerText = "Preencha o campo horario!";
+    form.elements.horario.focus();
+    erroencontrado = true;
+  }
+
+  if(erroencontrado){
+    return;
+  } 
+  
   agendamentos.push({ nome, servico, data, horario });
 
   agendamentos.sort((a, b) => {
