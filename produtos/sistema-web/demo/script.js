@@ -6,6 +6,10 @@ const erronome = document.getElementById("erro-nome");
 const erroservico = document.getElementById("erro-servico");
 const errodata = document.getElementById("erro-data");
 const errohorario = document.getElementById("erro-horario");
+const campoNome = document.getElementById("nome");
+const campoServico = document.getElementById("servico");
+const campoData = document.getElementById("data");
+const campoHorario = document.getElementById("horario");
 
 function mostrarAgendamentos() {
   lista.replaceChildren();
@@ -87,4 +91,20 @@ form.addEventListener("submit", (evento) => {
 
   mostrarAgendamentos();
   form.reset();
+});
+
+campoNome.addEventListener("input", () => {
+  erronome.innerText = "";
+});
+
+campoServico.addEventListener("change", () => {
+  erroservico.innerText = "";
+});
+
+campoData.addEventListener("input", () => {
+  errodata.innerText = "";
+});
+
+campoHorario.addEventListener("input", () => {
+  errohorario.innerText = "";
 });
