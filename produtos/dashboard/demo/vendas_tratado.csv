@@ -1,0 +1,793 @@
+id_venda,data,produto,categoria,quantidade,preco_unitario,valor_total,forma_pagamento
+1,2026-06-01,Fubá mimoso (kg),Mercearia,1,7.9,7.9,Pix
+2,2026-06-01,Goiabada cascão (unid),Doces,1,9.9,9.9,Pix
+3,2026-06-02,Doce de leite (pote),Doces,1,18.5,18.5,Dinheiro
+4,2026-06-02,Pão de queijo (kg),Padaria,2,32.9,65.8,Cartão de crédito
+5,2026-06-03,Doce de leite (pote),Doces,2,18.5,37.0,Cartão de crédito
+6,2026-06-03,Requeijão cremoso (pote),Laticínios,1,15.9,15.9,Pix
+7,2026-06-03,Manteiga artesanal (pote),Laticínios,2,19.9,39.8,Pix
+8,2026-06-03,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+9,2026-06-03,Goiabada cascão (unid),Doces,1,9.9,9.9,Pix
+10,2026-06-04,Doce de leite (pote),Doces,2,18.5,37.0,Pix
+11,2026-06-04,Bolo de fubá (unid),Padaria,2,18.0,36.0,Pix
+12,2026-06-04,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de débito
+13,2026-06-04,Pão de queijo (kg),Padaria,3,32.9,98.7,Cartão de débito
+14,2026-06-04,Cachaça artesanal (garrafa),Bebidas,3,69.9,209.7,Cartão de crédito
+15,2026-06-05,Cocada (unid),Doces,2,3.5,7.0,Pix
+16,2026-06-05,Requeijão cremoso (pote),Laticínios,1,15.9,15.9,Pix
+17,2026-06-05,Queijo minas frescal (kg),Laticínios,3,42.0,126.0,Cartão de crédito
+18,2026-06-05,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de crédito
+19,2026-06-05,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Cartão de crédito
+20,2026-06-05,Goiabada cascão (unid),Doces,1,9.9,9.9,Pix
+21,2026-06-05,Broa de fubá (unid),Padaria,1,4.5,4.5,Cartão de crédito
+22,2026-06-05,Cocada (unid),Doces,2,3.5,7.0,Pix
+23,2026-06-06,Manteiga artesanal (pote),Laticínios,5,19.9,99.5,Pix
+24,2026-06-06,Doce de abóbora (pote),Doces,2,14.0,28.0,Cartão de crédito
+25,2026-06-06,Broa de fubá (unid),Padaria,2,4.5,9.0,Dinheiro
+26,2026-06-06,Doce de leite (pote),Doces,2,18.5,37.0,Cartão de crédito
+27,2026-06-06,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de crédito
+28,2026-06-06,Bolo de fubá (unid),Padaria,1,18.0,18.0,Pix
+29,2026-06-06,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Pix
+30,2026-06-07,Goiabada cascão (unid),Doces,1,9.9,9.9,Cartão de crédito
+31,2026-06-07,Pão de queijo (kg),Padaria,2,32.9,65.8,Cartão de crédito
+32,2026-06-07,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+33,2026-06-07,Cachaça artesanal (garrafa),Bebidas,2,69.9,139.8,Cartão de débito
+34,2026-06-08,Broa de fubá (unid),Padaria,2,4.5,9.0,Cartão de crédito
+35,2026-06-08,Bolo de fubá (unid),Padaria,1,18.0,18.0,Pix
+36,2026-06-08,Doce de leite (pote),Doces,1,18.5,18.5,Pix
+37,2026-06-09,Cocada (unid),Doces,2,3.5,7.0,Cartão de débito
+38,2026-06-09,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Não informado
+39,2026-06-10,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Pix
+40,2026-06-11,Doce de leite (pote),Doces,2,18.5,37.0,Pix
+41,2026-06-11,Doce de leite (pote),Doces,1,18.5,18.5,Cartão de crédito
+42,2026-06-11,Fubá mimoso (kg),Mercearia,2,7.9,15.8,Pix
+43,2026-06-12,Licor de jabuticaba (garrafa),Bebidas,1,54.9,54.9,Cartão de crédito
+44,2026-06-13,Pão de queijo (kg),Padaria,2,32.9,65.8,Pix
+45,2026-06-13,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Cartão de crédito
+46,2026-06-13,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Cartão de crédito
+47,2026-06-13,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+48,2026-06-13,Doce de leite (pote),Doces,1,18.5,18.5,Pix
+49,2026-06-14,Queijo minas frescal (kg),Laticínios,3,42.0,126.0,Cartão de crédito
+50,2026-06-15,Manteiga artesanal (pote),Laticínios,3,19.9,59.7,Dinheiro
+51,2026-06-15,Bolo de fubá (unid),Padaria,2,18.0,36.0,Dinheiro
+52,2026-06-16,Requeijão cremoso (pote),Laticínios,3,15.9,47.7,Pix
+53,2026-06-16,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de crédito
+54,2026-06-16,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Dinheiro
+55,2026-06-17,Café torrado (500g),Bebidas,3,29.9,89.7,Cartão de crédito
+56,2026-06-17,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Cartão de débito
+57,2026-06-17,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+58,2026-06-17,Doce de leite (pote),Doces,2,18.5,37.0,Cartão de débito
+59,2026-06-17,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Pix
+60,2026-06-17,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+61,2026-06-18,Pão de queijo (kg),Padaria,2,32.9,65.8,Cartão de crédito
+62,2026-06-18,Pimenta biquinho em conserva (pote),Mercearia,2,13.9,27.8,Cartão de crédito
+63,2026-06-18,Bolo de fubá (unid),Padaria,3,18.0,54.0,Pix
+64,2026-06-18,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+65,2026-06-19,Goiabada cascão (unid),Doces,1,9.9,9.9,Pix
+66,2026-06-19,Café torrado (500g),Bebidas,3,29.9,89.7,Cartão de crédito
+67,2026-06-19,Requeijão cremoso (pote),Laticínios,2,15.9,31.8,Pix
+68,2026-06-19,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de crédito
+69,2026-06-19,Café torrado (500g),Bebidas,1,29.9,29.9,Dinheiro
+70,2026-06-19,Cachaça artesanal (garrafa),Bebidas,1,69.9,69.9,Dinheiro
+71,2026-06-20,Pão de queijo (kg),Padaria,2,32.9,65.8,Cartão de crédito
+72,2026-06-20,Pimenta biquinho em conserva (pote),Mercearia,1,13.9,13.9,Pix
+73,2026-06-20,Requeijão cremoso (pote),Laticínios,2,15.9,31.8,Dinheiro
+74,2026-06-20,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Pix
+75,2026-06-20,Bananada (unid),Doces,2,6.5,13.0,Cartão de crédito
+76,2026-06-20,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de débito
+77,2026-06-20,Doce de leite (pote),Doces,3,18.5,55.5,Pix
+78,2026-06-21,Café torrado (500g),Bebidas,3,29.9,89.7,Cartão de crédito
+79,2026-06-21,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Cartão de crédito
+80,2026-06-21,Goiabada cascão (unid),Doces,2,9.9,19.8,Cartão de crédito
+81,2026-06-22,Bolo de fubá (unid),Padaria,3,18.0,54.0,Cartão de débito
+82,2026-06-22,Bolo de fubá (unid),Padaria,2,18.0,36.0,Cartão de crédito
+83,2026-06-23,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Pix
+84,2026-06-23,Doce de leite (pote),Doces,2,18.5,37.0,Pix
+85,2026-06-23,Doce de abóbora (pote),Doces,3,14.0,42.0,Pix
+86,2026-06-23,Licor de jabuticaba (garrafa),Bebidas,2,54.9,109.8,Cartão de crédito
+87,2026-06-24,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Dinheiro
+88,2026-06-24,Bolo de fubá (unid),Padaria,3,18.0,54.0,Pix
+89,2026-06-24,Licor de jabuticaba (garrafa),Bebidas,2,54.9,109.8,Pix
+90,2026-06-24,Bolo de fubá (unid),Padaria,4,18.0,72.0,Cartão de crédito
+91,2026-06-24,Goiabada cascão (unid),Doces,1,9.9,9.9,Cartão de crédito
+92,2026-06-24,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Pix
+93,2026-06-24,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Cartão de crédito
+94,2026-06-24,Cocada (unid),Doces,2,3.5,7.0,Cartão de crédito
+95,2026-06-24,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Pix
+96,2026-06-25,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de crédito
+97,2026-06-25,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de crédito
+98,2026-06-25,Café torrado (500g),Bebidas,1,29.9,29.9,Dinheiro
+99,2026-06-25,Cachaça artesanal (garrafa),Bebidas,1,69.9,69.9,Pix
+100,2026-06-25,Broa de fubá (unid),Padaria,1,4.5,4.5,Cartão de débito
+101,2026-06-25,Bananada (unid),Doces,1,6.5,6.5,Pix
+102,2026-06-26,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de débito
+103,2026-06-26,Licor de jabuticaba (garrafa),Bebidas,4,54.9,219.6,Cartão de crédito
+104,2026-06-26,Pão de queijo (kg),Padaria,2,32.9,65.8,Cartão de crédito
+105,2026-06-27,Doce de leite (pote),Doces,1,18.5,18.5,Pix
+106,2026-06-27,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Dinheiro
+107,2026-06-27,Café torrado (500g),Bebidas,3,29.9,89.7,Pix
+108,2026-06-28,Doce de leite (pote),Doces,2,18.5,37.0,Pix
+109,2026-06-28,Biscoito de polvilho (pacote),Padaria,5,12.5,62.5,Cartão de crédito
+110,2026-06-29,Pão de queijo (kg),Padaria,2,32.9,65.8,Pix
+111,2026-06-30,Licor de jabuticaba (garrafa),Bebidas,2,54.9,109.8,Cartão de débito
+112,2026-06-30,Queijo minas curado (kg),Laticínios,3,58.9,176.7,Cartão de crédito
+113,2026-06-30,Biscoito de polvilho (pacote),Padaria,2,12.5,25.0,Dinheiro
+114,2026-06-30,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Pix
+115,2026-06-30,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Cartão de débito
+116,2026-06-30,Queijo minas curado (kg),Laticínios,2,58.9,117.8,Cartão de débito
+117,2026-06-30,Bolo de fubá (unid),Padaria,3,18.0,54.0,Cartão de débito
+118,2026-07-01,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de débito
+119,2026-07-01,Manteiga artesanal (pote),Laticínios,1,19.9,19.9,Pix
+120,2026-07-01,Cachaça artesanal (garrafa),Bebidas,2,69.9,139.8,Pix
+121,2026-07-01,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+122,2026-07-01,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Dinheiro
+123,2026-07-02,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Pix
+124,2026-07-02,Broa de fubá (unid),Padaria,1,4.5,4.5,Pix
+125,2026-07-02,Manteiga artesanal (pote),Laticínios,1,19.9,19.9,Cartão de crédito
+126,2026-07-03,Cocada (unid),Doces,2,3.5,7.0,Pix
+127,2026-07-03,Cachaça artesanal (garrafa),Bebidas,1,69.9,69.9,Pix
+128,2026-07-03,Doce de leite (pote),Doces,2,18.5,37.0,Pix
+129,2026-07-03,Doce de leite (pote),Doces,2,18.5,37.0,Pix
+130,2026-07-03,Cachaça artesanal (garrafa),Bebidas,4,69.9,279.6,Cartão de crédito
+131,2026-07-03,Café torrado (500g),Bebidas,2,29.9,59.8,Cartão de crédito
+132,2026-07-03,Bolo de fubá (unid),Padaria,5,18.0,90.0,Cartão de crédito
+133,2026-07-03,Pimenta biquinho em conserva (pote),Mercearia,1,13.9,13.9,Dinheiro
+134,2026-07-04,Bananada (unid),Doces,2,6.5,13.0,Não informado
+135,2026-07-04,Licor de jabuticaba (garrafa),Bebidas,1,54.9,54.9,Cartão de crédito
+136,2026-07-04,Café torrado (500g),Bebidas,4,29.9,119.6,Cartão de débito
+137,2026-07-04,Broa de fubá (unid),Padaria,1,4.5,4.5,Dinheiro
+138,2026-07-05,Café torrado (500g),Bebidas,1,29.9,29.9,Pix
+139,2026-07-05,Bolo de fubá (unid),Padaria,5,18.0,90.0,Cartão de débito
+140,2026-07-05,Café torrado (500g),Bebidas,4,29.9,119.6,Pix
+141,2026-07-05,Queijo minas curado (kg),Laticínios,2,58.9,117.8,Cartão de crédito
+142,2026-07-06,Licor de jabuticaba (garrafa),Bebidas,1,54.9,54.9,Dinheiro
+143,2026-07-06,Broa de fubá (unid),Padaria,2,4.5,9.0,Pix
+144,2026-07-06,Broa de fubá (unid),Padaria,5,4.5,22.5,Cartão de débito
+145,2026-07-06,Cocada (unid),Doces,2,3.5,7.0,Cartão de crédito
+146,2026-07-06,Pão de queijo (kg),Padaria,2,32.9,65.8,Cartão de crédito
+147,2026-07-07,Requeijão cremoso (pote),Laticínios,2,15.9,31.8,Cartão de crédito
+148,2026-07-07,Pão de queijo (kg),Padaria,2,32.9,65.8,Cartão de débito
+149,2026-07-07,Broa de fubá (unid),Padaria,4,4.5,18.0,Cartão de crédito
+150,2026-07-08,Manteiga artesanal (pote),Laticínios,3,19.9,59.7,Cartão de crédito
+151,2026-07-08,Cachaça artesanal (garrafa),Bebidas,2,69.9,139.8,Cartão de débito
+152,2026-07-10,Cachaça artesanal (garrafa),Bebidas,1,69.9,69.9,Dinheiro
+153,2026-07-10,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de crédito
+154,2026-07-10,Café torrado (500g),Bebidas,2,29.9,59.8,Pix
+155,2026-07-10,Café torrado (500g),Bebidas,3,29.9,89.7,Dinheiro
+156,2026-07-10,Broa de fubá (unid),Padaria,1,4.5,4.5,Pix
+157,2026-07-10,Broa de fubá (unid),Padaria,5,4.5,22.5,Cartão de crédito
+158,2026-07-10,Cocada (unid),Doces,1,3.5,3.5,Cartão de débito
+159,2026-07-11,Manteiga artesanal (pote),Laticínios,1,19.9,19.9,Pix
+160,2026-07-11,Café torrado (500g),Bebidas,2,29.9,59.8,Cartão de débito
+161,2026-07-11,Cocada (unid),Doces,1,3.5,3.5,Pix
+162,2026-07-11,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de crédito
+163,2026-07-11,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Pix
+164,2026-07-11,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de crédito
+165,2026-07-11,Doce de leite (pote),Doces,3,18.5,55.5,Dinheiro
+166,2026-07-11,Broa de fubá (unid),Padaria,1,4.5,4.5,Cartão de débito
+167,2026-07-11,Doce de abóbora (pote),Doces,3,14.0,42.0,Cartão de débito
+168,2026-07-11,Bolo de fubá (unid),Padaria,1,18.0,18.0,Pix
+169,2026-07-11,Broa de fubá (unid),Padaria,1,4.5,4.5,Pix
+170,2026-07-11,Bananada (unid),Doces,1,6.5,6.5,Pix
+171,2026-07-11,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Pix
+172,2026-07-11,Broa de fubá (unid),Padaria,4,4.5,18.0,Cartão de débito
+173,2026-07-11,Bolo de fubá (unid),Padaria,1,18.0,18.0,Pix
+174,2026-07-12,Café torrado (500g),Bebidas,3,29.9,89.7,Pix
+175,2026-07-13,Café torrado (500g),Bebidas,3,29.9,89.7,Cartão de débito
+176,2026-07-13,Requeijão cremoso (pote),Laticínios,2,15.9,31.8,Cartão de crédito
+177,2026-07-13,Pão de queijo (kg),Padaria,2,32.9,65.8,Pix
+178,2026-07-14,Pão de queijo (kg),Padaria,2,32.9,65.8,Pix
+179,2026-07-15,Bolo de fubá (unid),Padaria,2,18.0,36.0,Pix
+180,2026-07-15,Broa de fubá (unid),Padaria,2,4.5,9.0,Pix
+181,2026-07-15,Cocada (unid),Doces,4,3.5,14.0,Cartão de crédito
+182,2026-07-16,Broa de fubá (unid),Padaria,2,4.5,9.0,Cartão de crédito
+183,2026-07-17,Requeijão cremoso (pote),Laticínios,2,15.9,31.8,Cartão de débito
+184,2026-07-17,Cachaça artesanal (garrafa),Bebidas,1,69.9,69.9,Cartão de débito
+185,2026-07-17,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Dinheiro
+186,2026-07-17,Doce de leite (pote),Doces,1,18.5,18.5,Cartão de crédito
+187,2026-07-17,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+188,2026-07-17,Café torrado (500g),Bebidas,5,29.9,149.5,Pix
+189,2026-07-17,Bolo de fubá (unid),Padaria,1,18.0,18.0,Pix
+190,2026-07-18,Pão de queijo (kg),Padaria,1,32.9,32.9,Dinheiro
+191,2026-07-18,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Cartão de débito
+192,2026-07-18,Doce de leite (pote),Doces,2,18.5,37.0,Dinheiro
+193,2026-07-18,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+194,2026-07-18,Bolo de fubá (unid),Padaria,5,18.0,90.0,Cartão de crédito
+195,2026-07-18,Cocada (unid),Doces,2,3.5,7.0,Pix
+196,2026-07-18,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Cartão de débito
+197,2026-07-18,Café torrado (500g),Bebidas,1,29.9,29.9,Pix
+198,2026-07-18,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+199,2026-07-18,Requeijão cremoso (pote),Laticínios,4,15.9,63.6,Pix
+200,2026-07-18,Bolo de fubá (unid),Padaria,2,18.0,36.0,Pix
+201,2026-07-19,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+202,2026-07-19,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Cartão de crédito
+203,2026-07-19,Pão de queijo (kg),Padaria,3,32.9,98.7,Pix
+204,2026-07-19,Doce de leite (pote),Doces,4,18.5,74.0,Pix
+205,2026-07-19,Pimenta biquinho em conserva (pote),Mercearia,1,13.9,13.9,Pix
+206,2026-07-19,Bananada (unid),Doces,3,6.5,19.5,Cartão de débito
+207,2026-07-19,Café torrado (500g),Bebidas,1,29.9,29.9,Pix
+208,2026-07-20,Bolo de fubá (unid),Padaria,2,18.0,36.0,Cartão de débito
+209,2026-07-20,Doce de leite (pote),Doces,2,18.5,37.0,Pix
+210,2026-07-20,Café torrado (500g),Bebidas,1,29.9,29.9,Cartão de débito
+211,2026-07-21,Biscoito de polvilho (pacote),Padaria,2,12.5,25.0,Cartão de débito
+212,2026-07-21,Pimenta biquinho em conserva (pote),Mercearia,2,13.9,27.8,Pix
+213,2026-07-21,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de débito
+214,2026-07-21,Biscoito de polvilho (pacote),Padaria,2,12.5,25.0,Cartão de débito
+215,2026-07-23,Doce de leite (pote),Doces,4,18.5,74.0,Dinheiro
+216,2026-07-24,Licor de jabuticaba (garrafa),Bebidas,2,54.9,109.8,Cartão de crédito
+217,2026-07-24,Bolo de fubá (unid),Padaria,1,18.0,18.0,Dinheiro
+218,2026-07-24,Pão de queijo (kg),Padaria,1,32.9,32.9,Dinheiro
+219,2026-07-24,Café torrado (500g),Bebidas,1,29.9,29.9,Cartão de crédito
+220,2026-07-24,Cachaça artesanal (garrafa),Bebidas,2,69.9,139.8,Dinheiro
+221,2026-07-24,Café torrado (500g),Bebidas,2,29.9,59.8,Pix
+222,2026-07-24,Doce de leite (pote),Doces,1,18.5,18.5,Pix
+223,2026-07-25,Queijo minas curado (kg),Laticínios,3,58.9,176.7,Cartão de crédito
+224,2026-07-25,Cocada (unid),Doces,1,3.5,3.5,Pix
+225,2026-07-25,Café torrado (500g),Bebidas,2,29.9,59.8,Cartão de crédito
+226,2026-07-25,Café torrado (500g),Bebidas,2,29.9,59.8,Pix
+227,2026-07-26,Pão de queijo (kg),Padaria,2,32.9,65.8,Cartão de crédito
+228,2026-07-26,Geleia de pimenta (pote),Mercearia,1,16.5,16.5,Cartão de débito
+229,2026-07-26,Bananada (unid),Doces,1,6.5,6.5,Cartão de débito
+230,2026-07-27,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Cartão de débito
+231,2026-07-27,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Pix
+232,2026-07-28,Queijo minas curado (kg),Laticínios,3,58.9,176.7,Cartão de débito
+233,2026-07-28,Cocada (unid),Doces,2,3.5,7.0,Cartão de crédito
+234,2026-07-28,Pão de queijo (kg),Padaria,1,32.9,32.9,Dinheiro
+235,2026-07-28,Pão de queijo (kg),Padaria,3,32.9,98.7,Cartão de crédito
+236,2026-07-28,Doce de leite (pote),Doces,1,18.5,18.5,Pix
+237,2026-07-28,Pão de queijo (kg),Padaria,3,32.9,98.7,Pix
+238,2026-07-28,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de crédito
+239,2026-07-29,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de crédito
+240,2026-07-29,Café torrado (500g),Bebidas,1,29.9,29.9,Dinheiro
+241,2026-07-30,Pimenta biquinho em conserva (pote),Mercearia,2,13.9,27.8,Não informado
+242,2026-07-30,Café torrado (500g),Bebidas,4,29.9,119.6,Pix
+243,2026-07-30,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+244,2026-07-30,Café torrado (500g),Bebidas,1,29.9,29.9,Pix
+245,2026-07-30,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+246,2026-07-30,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+247,2026-07-30,Broa de fubá (unid),Padaria,1,4.5,4.5,Cartão de débito
+248,2026-07-30,Doce de leite (pote),Doces,2,18.5,37.0,Pix
+249,2026-07-31,Broa de fubá (unid),Padaria,1,4.5,4.5,Pix
+250,2026-07-31,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Pix
+251,2026-07-31,Pão de queijo (kg),Padaria,2,32.9,65.8,Cartão de débito
+252,2026-07-31,Pão de queijo (kg),Padaria,2,32.9,65.8,Dinheiro
+253,2026-07-31,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de débito
+254,2026-07-31,Requeijão cremoso (pote),Laticínios,1,15.9,15.9,Cartão de débito
+255,2026-07-31,Café torrado (500g),Bebidas,2,29.9,59.8,Dinheiro
+256,2026-08-01,Pão de queijo (kg),Padaria,2,32.9,65.8,Cartão de débito
+257,2026-08-01,Broa de fubá (unid),Padaria,2,4.5,9.0,Pix
+258,2026-08-01,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de crédito
+259,2026-08-01,Doce de leite (pote),Doces,1,18.5,18.5,Cartão de crédito
+260,2026-08-01,Cachaça artesanal (garrafa),Bebidas,1,69.9,69.9,Pix
+261,2026-08-01,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Dinheiro
+262,2026-08-01,Licor de jabuticaba (garrafa),Bebidas,1,54.9,54.9,Pix
+263,2026-08-02,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Pix
+264,2026-08-02,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Pix
+265,2026-08-02,Doce de leite (pote),Doces,1,18.5,18.5,Cartão de crédito
+266,2026-08-03,Café torrado (500g),Bebidas,3,29.9,89.7,Dinheiro
+267,2026-08-03,Bolo de fubá (unid),Padaria,2,18.0,36.0,Cartão de débito
+268,2026-08-03,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de crédito
+269,2026-08-04,Cachaça artesanal (garrafa),Bebidas,1,69.9,69.9,Pix
+270,2026-08-04,Café torrado (500g),Bebidas,2,29.9,59.8,Dinheiro
+271,2026-08-04,Pão de queijo (kg),Padaria,1,32.9,32.9,Não informado
+272,2026-08-04,Café torrado (500g),Bebidas,2,29.9,59.8,Cartão de crédito
+273,2026-08-05,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de débito
+274,2026-08-05,Cachaça artesanal (garrafa),Bebidas,2,69.9,139.8,Pix
+275,2026-08-05,Bolo de fubá (unid),Padaria,1,18.0,18.0,Pix
+276,2026-08-05,Biscoito de polvilho (pacote),Padaria,3,12.5,37.5,Cartão de crédito
+277,2026-08-06,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Pix
+278,2026-08-07,Cachaça artesanal (garrafa),Bebidas,1,69.9,69.9,Cartão de débito
+279,2026-08-07,Pão de queijo (kg),Padaria,2,32.9,65.8,Cartão de crédito
+280,2026-08-07,Café torrado (500g),Bebidas,2,29.9,59.8,Cartão de crédito
+281,2026-08-07,Broa de fubá (unid),Padaria,2,4.5,9.0,Cartão de crédito
+282,2026-08-07,Pão de queijo (kg),Padaria,2,32.9,65.8,Dinheiro
+283,2026-08-08,Requeijão cremoso (pote),Laticínios,1,15.9,15.9,Pix
+284,2026-08-08,Doce de abóbora (pote),Doces,2,14.0,28.0,Pix
+285,2026-08-10,Bolo de fubá (unid),Padaria,1,18.0,18.0,Dinheiro
+286,2026-08-10,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+287,2026-08-10,Bolo de fubá (unid),Padaria,1,18.0,18.0,Pix
+288,2026-08-11,Requeijão cremoso (pote),Laticínios,3,15.9,47.7,Cartão de crédito
+289,2026-08-11,Biscoito de polvilho (pacote),Padaria,2,12.5,25.0,Cartão de crédito
+290,2026-08-11,Pão de queijo (kg),Padaria,2,32.9,65.8,Dinheiro
+291,2026-08-12,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Pix
+292,2026-08-12,Doce de leite (pote),Doces,3,18.5,55.5,Pix
+293,2026-08-12,Broa de fubá (unid),Padaria,1,4.5,4.5,Pix
+294,2026-08-13,Doce de leite (pote),Doces,3,18.5,55.5,Dinheiro
+295,2026-08-14,Café torrado (500g),Bebidas,1,29.9,29.9,Cartão de crédito
+296,2026-08-14,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de crédito
+297,2026-08-14,Licor de jabuticaba (garrafa),Bebidas,1,54.9,54.9,Cartão de crédito
+298,2026-08-14,Bolo de fubá (unid),Padaria,1,18.0,18.0,Cartão de crédito
+299,2026-08-14,Biscoito de polvilho (pacote),Padaria,2,12.5,25.0,Cartão de débito
+300,2026-08-14,Doce de leite (pote),Doces,1,18.5,18.5,Pix
+301,2026-08-15,Doce de leite (pote),Doces,2,18.5,37.0,Cartão de crédito
+302,2026-08-15,Doce de leite (pote),Doces,1,18.5,18.5,Dinheiro
+303,2026-08-15,Doce de abóbora (pote),Doces,2,14.0,28.0,Pix
+304,2026-08-15,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de crédito
+305,2026-08-16,Manteiga artesanal (pote),Laticínios,2,19.9,39.8,Pix
+306,2026-08-16,Cachaça artesanal (garrafa),Bebidas,3,69.9,209.7,Pix
+307,2026-08-17,Pão de queijo (kg),Padaria,1,32.9,32.9,Dinheiro
+308,2026-08-17,Goiabada cascão (unid),Doces,3,9.9,29.7,Dinheiro
+309,2026-08-17,Biscoito de polvilho (pacote),Padaria,2,12.5,25.0,Pix
+310,2026-08-17,Biscoito de polvilho (pacote),Padaria,2,12.5,25.0,Pix
+311,2026-08-18,Bananada (unid),Doces,2,6.5,13.0,Cartão de débito
+312,2026-08-18,Bolo de fubá (unid),Padaria,1,18.0,18.0,Pix
+313,2026-08-18,Requeijão cremoso (pote),Laticínios,1,15.9,15.9,Cartão de crédito
+314,2026-08-18,Café torrado (500g),Bebidas,1,29.9,29.9,Pix
+315,2026-08-19,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Cartão de crédito
+316,2026-08-19,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Pix
+317,2026-08-19,Pão de queijo (kg),Padaria,1,32.9,32.9,Dinheiro
+318,2026-08-19,Café torrado (500g),Bebidas,3,29.9,89.7,Pix
+319,2026-08-20,Requeijão cremoso (pote),Laticínios,3,15.9,47.7,Dinheiro
+320,2026-08-20,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Pix
+321,2026-08-20,Biscoito de polvilho (pacote),Padaria,2,12.5,25.0,Cartão de crédito
+322,2026-08-20,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+323,2026-08-20,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+324,2026-08-20,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Dinheiro
+325,2026-08-21,Biscoito de polvilho (pacote),Padaria,3,12.5,37.5,Pix
+326,2026-08-22,Biscoito de polvilho (pacote),Padaria,3,12.5,37.5,Pix
+327,2026-08-22,Doce de leite (pote),Doces,2,18.5,37.0,Cartão de crédito
+328,2026-08-22,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Dinheiro
+329,2026-08-22,Pão de queijo (kg),Padaria,2,32.9,65.8,Cartão de crédito
+330,2026-08-22,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Cartão de crédito
+331,2026-08-23,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Pix
+332,2026-08-24,Doce de leite (pote),Doces,1,18.5,18.5,Pix
+333,2026-08-26,Bananada (unid),Doces,1,6.5,6.5,Pix
+334,2026-08-26,Queijo minas curado (kg),Laticínios,2,58.9,117.8,Cartão de débito
+335,2026-08-26,Café torrado (500g),Bebidas,1,29.9,29.9,Pix
+336,2026-08-26,Café torrado (500g),Bebidas,1,29.9,29.9,Pix
+337,2026-08-27,Fubá mimoso (kg),Mercearia,1,7.9,7.9,Pix
+338,2026-08-27,Café torrado (500g),Bebidas,1,29.9,29.9,Pix
+339,2026-08-27,Goiabada cascão (unid),Doces,1,9.9,9.9,Cartão de débito
+340,2026-08-27,Café torrado (500g),Bebidas,1,29.9,29.9,Cartão de crédito
+341,2026-08-27,Bananada (unid),Doces,1,6.5,6.5,Dinheiro
+342,2026-08-27,Doce de leite (pote),Doces,5,18.5,92.5,Pix
+343,2026-08-27,Café torrado (500g),Bebidas,1,29.9,29.9,Cartão de débito
+344,2026-08-28,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Cartão de crédito
+345,2026-08-28,Doce de leite (pote),Doces,3,18.5,55.5,Cartão de débito
+346,2026-08-28,Manteiga artesanal (pote),Laticínios,4,19.9,79.6,Cartão de crédito
+347,2026-08-28,Café torrado (500g),Bebidas,3,29.9,89.7,Dinheiro
+348,2026-08-29,Queijo minas curado (kg),Laticínios,3,58.9,176.7,Pix
+349,2026-08-29,Pão de queijo (kg),Padaria,1,32.9,32.9,Dinheiro
+350,2026-08-29,Café torrado (500g),Bebidas,2,29.9,59.8,Dinheiro
+351,2026-08-29,Licor de jabuticaba (garrafa),Bebidas,1,54.9,54.9,Pix
+352,2026-08-29,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de crédito
+353,2026-08-29,Cachaça artesanal (garrafa),Bebidas,1,69.9,69.9,Cartão de crédito
+354,2026-08-29,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de crédito
+355,2026-08-29,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de débito
+356,2026-08-30,Café torrado (500g),Bebidas,2,29.9,59.8,Cartão de débito
+357,2026-08-31,Licor de jabuticaba (garrafa),Bebidas,3,54.9,164.7,Cartão de crédito
+358,2026-08-31,Manteiga artesanal (pote),Laticínios,3,19.9,59.7,Cartão de débito
+359,2026-09-01,Bolo de fubá (unid),Padaria,2,18.0,36.0,Pix
+360,2026-09-01,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+361,2026-09-01,Doce de leite (pote),Doces,1,18.5,18.5,Pix
+362,2026-09-01,Doce de leite (pote),Doces,1,18.5,18.5,Pix
+363,2026-09-01,Pimenta biquinho em conserva (pote),Mercearia,1,13.9,13.9,Pix
+364,2026-09-01,Licor de jabuticaba (garrafa),Bebidas,1,54.9,54.9,Cartão de crédito
+365,2026-09-02,Broa de fubá (unid),Padaria,2,4.5,9.0,Pix
+366,2026-09-02,Doce de leite (pote),Doces,5,18.5,92.5,Cartão de crédito
+367,2026-09-02,Cocada (unid),Doces,1,3.5,3.5,Cartão de crédito
+368,2026-09-02,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de débito
+369,2026-09-02,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de crédito
+370,2026-09-03,Bolo de fubá (unid),Padaria,3,18.0,54.0,Pix
+371,2026-09-03,Requeijão cremoso (pote),Laticínios,5,15.9,79.5,Cartão de débito
+372,2026-09-03,Broa de fubá (unid),Padaria,2,4.5,9.0,Pix
+373,2026-09-03,Biscoito de polvilho (pacote),Padaria,2,12.5,25.0,Pix
+374,2026-09-03,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Pix
+375,2026-09-03,Doce de leite (pote),Doces,2,18.5,37.0,Cartão de crédito
+376,2026-09-03,Pão de queijo (kg),Padaria,1,32.9,32.9,Não informado
+377,2026-09-04,Pão de queijo (kg),Padaria,2,32.9,65.8,Dinheiro
+378,2026-09-04,Café torrado (500g),Bebidas,1,29.9,29.9,Pix
+379,2026-09-04,Broa de fubá (unid),Padaria,2,4.5,9.0,Pix
+380,2026-09-05,Goiabada cascão (unid),Doces,3,9.9,29.7,Cartão de crédito
+381,2026-09-05,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de crédito
+382,2026-09-05,Bolo de fubá (unid),Padaria,3,18.0,54.0,Cartão de crédito
+383,2026-09-05,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+384,2026-09-05,Cachaça artesanal (garrafa),Bebidas,2,69.9,139.8,Cartão de crédito
+385,2026-09-05,Pão de queijo (kg),Padaria,3,32.9,98.7,Cartão de crédito
+386,2026-09-06,Doce de leite (pote),Doces,1,18.5,18.5,Pix
+387,2026-09-06,Geleia de pimenta (pote),Mercearia,1,16.5,16.5,Cartão de crédito
+388,2026-09-06,Café torrado (500g),Bebidas,1,29.9,29.9,Pix
+389,2026-09-06,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Cartão de crédito
+390,2026-09-07,Cocada (unid),Doces,4,3.5,14.0,Pix
+391,2026-09-07,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Cartão de crédito
+392,2026-09-07,Fubá mimoso (kg),Mercearia,1,7.9,7.9,Pix
+393,2026-09-07,Bolo de fubá (unid),Padaria,1,18.0,18.0,Pix
+394,2026-09-07,Geleia de pimenta (pote),Mercearia,4,16.5,66.0,Pix
+395,2026-09-08,Cachaça artesanal (garrafa),Bebidas,2,69.9,139.8,Pix
+396,2026-09-08,Geleia de pimenta (pote),Mercearia,3,16.5,49.5,Pix
+397,2026-09-08,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Não informado
+398,2026-09-08,Bananada (unid),Doces,3,6.5,19.5,Cartão de crédito
+399,2026-09-08,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de crédito
+400,2026-09-08,Requeijão cremoso (pote),Laticínios,1,15.9,15.9,Cartão de crédito
+401,2026-09-08,Fubá mimoso (kg),Mercearia,2,7.9,15.8,Pix
+402,2026-09-09,Doce de leite (pote),Doces,2,18.5,37.0,Dinheiro
+403,2026-09-09,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de crédito
+404,2026-09-09,Pão de queijo (kg),Padaria,1,32.9,32.9,Dinheiro
+405,2026-09-09,Bolo de fubá (unid),Padaria,2,18.0,36.0,Dinheiro
+406,2026-09-09,Cocada (unid),Doces,2,3.5,7.0,Cartão de crédito
+407,2026-09-09,Goiabada cascão (unid),Doces,2,9.9,19.8,Cartão de crédito
+408,2026-09-09,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de crédito
+409,2026-09-09,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de débito
+410,2026-09-10,Broa de fubá (unid),Padaria,1,4.5,4.5,Cartão de crédito
+411,2026-09-10,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de crédito
+412,2026-09-10,Licor de jabuticaba (garrafa),Bebidas,1,54.9,54.9,Pix
+413,2026-09-10,Cachaça artesanal (garrafa),Bebidas,1,69.9,69.9,Pix
+414,2026-09-10,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+415,2026-09-10,Pão de queijo (kg),Padaria,2,32.9,65.8,Cartão de crédito
+416,2026-09-10,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de crédito
+417,2026-09-11,Requeijão cremoso (pote),Laticínios,2,15.9,31.8,Dinheiro
+418,2026-09-11,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de crédito
+419,2026-09-11,Pão de queijo (kg),Padaria,1,32.9,32.9,Dinheiro
+420,2026-09-12,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Pix
+421,2026-09-12,Doce de leite (pote),Doces,2,18.5,37.0,Dinheiro
+422,2026-09-12,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Dinheiro
+423,2026-09-12,Café torrado (500g),Bebidas,1,29.9,29.9,Cartão de débito
+424,2026-09-12,Pimenta biquinho em conserva (pote),Mercearia,1,13.9,13.9,Pix
+425,2026-09-13,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+426,2026-09-13,Doce de leite (pote),Doces,2,18.5,37.0,Cartão de crédito
+427,2026-09-13,Requeijão cremoso (pote),Laticínios,3,15.9,47.7,Cartão de crédito
+428,2026-09-13,Bolo de fubá (unid),Padaria,1,18.0,18.0,Dinheiro
+429,2026-09-13,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Pix
+430,2026-09-14,Bananada (unid),Doces,1,6.5,6.5,Dinheiro
+431,2026-09-14,Licor de jabuticaba (garrafa),Bebidas,3,54.9,164.7,Cartão de débito
+432,2026-09-14,Requeijão cremoso (pote),Laticínios,1,15.9,15.9,Pix
+433,2026-09-14,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Cartão de débito
+434,2026-09-15,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+435,2026-09-15,Doce de abóbora (pote),Doces,1,14.0,14.0,Cartão de crédito
+436,2026-09-15,Bolo de fubá (unid),Padaria,4,18.0,72.0,Cartão de débito
+437,2026-09-16,Cachaça artesanal (garrafa),Bebidas,4,69.9,279.6,Cartão de débito
+438,2026-09-16,Biscoito de polvilho (pacote),Padaria,2,12.5,25.0,Cartão de débito
+439,2026-09-17,Requeijão cremoso (pote),Laticínios,3,15.9,47.7,Dinheiro
+440,2026-09-17,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de crédito
+441,2026-09-17,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de débito
+442,2026-09-17,Café torrado (500g),Bebidas,1,29.9,29.9,Cartão de débito
+443,2026-09-17,Licor de jabuticaba (garrafa),Bebidas,1,54.9,54.9,Pix
+444,2026-09-17,Doce de leite (pote),Doces,1,18.5,18.5,Pix
+445,2026-09-17,Goiabada cascão (unid),Doces,1,9.9,9.9,Cartão de débito
+446,2026-09-17,Goiabada cascão (unid),Doces,2,9.9,19.8,Pix
+447,2026-09-17,Café torrado (500g),Bebidas,1,29.9,29.9,Cartão de crédito
+448,2026-09-17,Doce de abóbora (pote),Doces,2,14.0,28.0,Pix
+449,2026-09-18,Café torrado (500g),Bebidas,2,29.9,59.8,Dinheiro
+450,2026-09-18,Manteiga artesanal (pote),Laticínios,1,19.9,19.9,Dinheiro
+451,2026-09-18,Doce de leite (pote),Doces,1,18.5,18.5,Cartão de crédito
+452,2026-09-18,Pão de queijo (kg),Padaria,3,32.9,98.7,Pix
+453,2026-09-18,Manteiga artesanal (pote),Laticínios,3,19.9,59.7,Pix
+454,2026-09-19,Doce de leite (pote),Doces,1,18.5,18.5,Pix
+455,2026-09-19,Pão de queijo (kg),Padaria,2,32.9,65.8,Cartão de crédito
+456,2026-09-19,Pão de queijo (kg),Padaria,3,32.9,98.7,Cartão de crédito
+457,2026-09-19,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Pix
+458,2026-09-19,Café torrado (500g),Bebidas,4,29.9,119.6,Cartão de crédito
+459,2026-09-19,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Cartão de débito
+460,2026-09-20,Requeijão cremoso (pote),Laticínios,2,15.9,31.8,Pix
+461,2026-09-20,Licor de jabuticaba (garrafa),Bebidas,1,54.9,54.9,Pix
+462,2026-09-20,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Pix
+463,2026-09-21,Doce de leite (pote),Doces,1,18.5,18.5,Pix
+464,2026-09-21,Cachaça artesanal (garrafa),Bebidas,1,69.9,69.9,Cartão de débito
+465,2026-09-22,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Cartão de débito
+466,2026-09-22,Pão de queijo (kg),Padaria,1,32.9,32.9,Dinheiro
+467,2026-09-22,Pão de queijo (kg),Padaria,2,32.9,65.8,Pix
+468,2026-09-22,Broa de fubá (unid),Padaria,1,4.5,4.5,Cartão de crédito
+469,2026-09-22,Broa de fubá (unid),Padaria,1,4.5,4.5,Cartão de crédito
+470,2026-09-23,Bolo de fubá (unid),Padaria,1,18.0,18.0,Cartão de crédito
+471,2026-09-23,Café torrado (500g),Bebidas,1,29.9,29.9,Dinheiro
+472,2026-09-23,Cocada (unid),Doces,1,3.5,3.5,Cartão de crédito
+473,2026-09-23,Cocada (unid),Doces,3,3.5,10.5,Cartão de crédito
+474,2026-09-23,Licor de jabuticaba (garrafa),Bebidas,2,54.9,109.8,Cartão de crédito
+475,2026-09-24,Bananada (unid),Doces,1,6.5,6.5,Cartão de crédito
+476,2026-09-24,Doce de leite (pote),Doces,2,18.5,37.0,Cartão de crédito
+477,2026-09-24,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+478,2026-09-24,Café torrado (500g),Bebidas,1,29.9,29.9,Pix
+479,2026-09-25,Requeijão cremoso (pote),Laticínios,3,15.9,47.7,Pix
+480,2026-09-25,Cocada (unid),Doces,1,3.5,3.5,Cartão de crédito
+481,2026-09-25,Doce de leite (pote),Doces,1,18.5,18.5,Cartão de débito
+482,2026-09-25,Goiabada cascão (unid),Doces,1,9.9,9.9,Pix
+483,2026-09-25,Broa de fubá (unid),Padaria,3,4.5,13.5,Cartão de débito
+484,2026-09-26,Goiabada cascão (unid),Doces,3,9.9,29.7,Cartão de crédito
+485,2026-09-26,Goiabada cascão (unid),Doces,2,9.9,19.8,Cartão de débito
+486,2026-09-26,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Pix
+487,2026-09-26,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+488,2026-09-26,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Pix
+489,2026-09-26,Broa de fubá (unid),Padaria,1,4.5,4.5,Pix
+490,2026-09-26,Biscoito de polvilho (pacote),Padaria,2,12.5,25.0,Cartão de débito
+491,2026-09-26,Broa de fubá (unid),Padaria,1,4.5,4.5,Não informado
+492,2026-09-26,Goiabada cascão (unid),Doces,2,9.9,19.8,Cartão de crédito
+493,2026-09-28,Broa de fubá (unid),Padaria,2,4.5,9.0,Pix
+494,2026-09-28,Fubá mimoso (kg),Mercearia,1,7.9,7.9,Pix
+495,2026-09-28,Café torrado (500g),Bebidas,1,29.9,29.9,Cartão de crédito
+496,2026-09-28,Requeijão cremoso (pote),Laticínios,1,15.9,15.9,Cartão de débito
+497,2026-09-29,Goiabada cascão (unid),Doces,3,9.9,29.7,Dinheiro
+498,2026-09-29,Pão de queijo (kg),Padaria,1,32.9,32.9,Dinheiro
+499,2026-09-30,Pão de queijo (kg),Padaria,3,32.9,98.7,Cartão de débito
+500,2026-09-30,Manteiga artesanal (pote),Laticínios,2,19.9,39.8,Pix
+501,2026-10-01,Broa de fubá (unid),Padaria,1,4.5,4.5,Cartão de crédito
+502,2026-10-01,Pão de queijo (kg),Padaria,3,32.9,98.7,Cartão de crédito
+503,2026-10-01,Doce de leite (pote),Doces,1,18.5,18.5,Pix
+504,2026-10-01,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Dinheiro
+505,2026-10-01,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de crédito
+506,2026-10-01,Café torrado (500g),Bebidas,5,29.9,149.5,Pix
+507,2026-10-02,Bolo de fubá (unid),Padaria,1,18.0,18.0,Cartão de crédito
+508,2026-10-02,Doce de leite (pote),Doces,2,18.5,37.0,Cartão de crédito
+509,2026-10-02,Goiabada cascão (unid),Doces,4,9.9,39.6,Cartão de crédito
+510,2026-10-02,Requeijão cremoso (pote),Laticínios,1,15.9,15.9,Pix
+511,2026-10-03,Café torrado (500g),Bebidas,3,29.9,89.7,Pix
+512,2026-10-03,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Cartão de crédito
+513,2026-10-03,Goiabada cascão (unid),Doces,1,9.9,9.9,Cartão de crédito
+514,2026-10-03,Doce de leite (pote),Doces,4,18.5,74.0,Pix
+515,2026-10-03,Cocada (unid),Doces,1,3.5,3.5,Pix
+516,2026-10-03,Bolo de fubá (unid),Padaria,2,18.0,36.0,Pix
+517,2026-10-03,Goiabada cascão (unid),Doces,2,9.9,19.8,Cartão de débito
+518,2026-10-03,Bananada (unid),Doces,1,6.5,6.5,Cartão de crédito
+519,2026-10-03,Goiabada cascão (unid),Doces,1,9.9,9.9,Dinheiro
+520,2026-10-03,Bananada (unid),Doces,1,6.5,6.5,Pix
+521,2026-10-03,Café torrado (500g),Bebidas,1,29.9,29.9,Cartão de crédito
+522,2026-10-03,Cachaça artesanal (garrafa),Bebidas,1,69.9,69.9,Cartão de crédito
+523,2026-10-04,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Pix
+524,2026-10-04,Goiabada cascão (unid),Doces,4,9.9,39.6,Pix
+525,2026-10-04,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+526,2026-10-05,Goiabada cascão (unid),Doces,2,9.9,19.8,Cartão de crédito
+527,2026-10-05,Goiabada cascão (unid),Doces,1,9.9,9.9,Cartão de crédito
+528,2026-10-05,Goiabada cascão (unid),Doces,5,9.9,49.5,Cartão de crédito
+529,2026-10-05,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de débito
+530,2026-10-06,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Cartão de débito
+531,2026-10-06,Licor de jabuticaba (garrafa),Bebidas,2,54.9,109.8,Pix
+532,2026-10-07,Doce de leite (pote),Doces,2,18.5,37.0,Cartão de crédito
+533,2026-10-07,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de débito
+534,2026-10-07,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+535,2026-10-07,Licor de jabuticaba (garrafa),Bebidas,1,54.9,54.9,Cartão de crédito
+536,2026-10-07,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Pix
+537,2026-10-07,Doce de leite (pote),Doces,1,18.5,18.5,Cartão de crédito
+538,2026-10-07,Requeijão cremoso (pote),Laticínios,4,15.9,63.6,Cartão de crédito
+539,2026-10-08,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de crédito
+540,2026-10-08,Bananada (unid),Doces,1,6.5,6.5,Pix
+541,2026-10-09,Doce de leite (pote),Doces,1,18.5,18.5,Cartão de crédito
+542,2026-10-09,Bolo de fubá (unid),Padaria,4,18.0,72.0,Cartão de crédito
+543,2026-10-09,Doce de leite (pote),Doces,3,18.5,55.5,Dinheiro
+544,2026-10-09,Requeijão cremoso (pote),Laticínios,2,15.9,31.8,Dinheiro
+545,2026-10-09,Requeijão cremoso (pote),Laticínios,2,15.9,31.8,Cartão de débito
+546,2026-10-09,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de crédito
+547,2026-10-09,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+548,2026-10-09,Bananada (unid),Doces,1,6.5,6.5,Cartão de débito
+549,2026-10-09,Café torrado (500g),Bebidas,1,29.9,29.9,Cartão de débito
+550,2026-10-09,Biscoito de polvilho (pacote),Padaria,3,12.5,37.5,Cartão de crédito
+551,2026-10-09,Licor de jabuticaba (garrafa),Bebidas,4,54.9,219.6,Pix
+552,2026-10-09,Doce de leite (pote),Doces,3,18.5,55.5,Dinheiro
+553,2026-10-09,Café torrado (500g),Bebidas,1,29.9,29.9,Dinheiro
+554,2026-10-10,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de crédito
+555,2026-10-10,Requeijão cremoso (pote),Laticínios,4,15.9,63.6,Cartão de crédito
+556,2026-10-10,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Pix
+557,2026-10-10,Doce de leite (pote),Doces,1,18.5,18.5,Cartão de crédito
+558,2026-10-10,Doce de leite (pote),Doces,3,18.5,55.5,Dinheiro
+559,2026-10-10,Cachaça artesanal (garrafa),Bebidas,2,69.9,139.8,Cartão de crédito
+560,2026-10-12,Pão de queijo (kg),Padaria,3,32.9,98.7,Cartão de crédito
+561,2026-10-12,Doce de leite (pote),Doces,2,18.5,37.0,Cartão de crédito
+562,2026-10-12,Queijo minas curado (kg),Laticínios,3,58.9,176.7,Pix
+563,2026-10-12,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de crédito
+564,2026-10-12,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de crédito
+565,2026-10-13,Requeijão cremoso (pote),Laticínios,3,15.9,47.7,Cartão de débito
+566,2026-10-13,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Cartão de crédito
+567,2026-10-13,Cachaça artesanal (garrafa),Bebidas,2,69.9,139.8,Cartão de débito
+568,2026-10-14,Doce de abóbora (pote),Doces,4,14.0,56.0,Pix
+569,2026-10-14,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Dinheiro
+570,2026-10-14,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Pix
+571,2026-10-14,Broa de fubá (unid),Padaria,1,4.5,4.5,Dinheiro
+572,2026-10-14,Doce de leite (pote),Doces,1,18.5,18.5,Pix
+573,2026-10-15,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Pix
+574,2026-10-15,Requeijão cremoso (pote),Laticínios,3,15.9,47.7,Cartão de crédito
+575,2026-10-15,Doce de leite (pote),Doces,2,18.5,37.0,Cartão de débito
+576,2026-10-15,Queijo minas frescal (kg),Laticínios,3,42.0,126.0,Pix
+577,2026-10-15,Goiabada cascão (unid),Doces,1,9.9,9.9,Pix
+578,2026-10-15,Café torrado (500g),Bebidas,1,29.9,29.9,Pix
+579,2026-10-16,Broa de fubá (unid),Padaria,1,4.5,4.5,Pix
+580,2026-10-16,Requeijão cremoso (pote),Laticínios,2,15.9,31.8,Pix
+581,2026-10-16,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de débito
+582,2026-10-16,Doce de leite (pote),Doces,3,18.5,55.5,Dinheiro
+583,2026-10-16,Cocada (unid),Doces,4,3.5,14.0,Pix
+584,2026-10-17,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de crédito
+585,2026-10-17,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de crédito
+586,2026-10-17,Pão de queijo (kg),Padaria,3,32.9,98.7,Pix
+587,2026-10-17,Doce de leite (pote),Doces,2,18.5,37.0,Pix
+588,2026-10-17,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Dinheiro
+589,2026-10-17,Café torrado (500g),Bebidas,2,29.9,59.8,Pix
+590,2026-10-18,Broa de fubá (unid),Padaria,3,4.5,13.5,Pix
+591,2026-10-18,Cachaça artesanal (garrafa),Bebidas,2,69.9,139.8,Cartão de crédito
+592,2026-10-18,Goiabada cascão (unid),Doces,3,9.9,29.7,Pix
+593,2026-10-19,Bolo de fubá (unid),Padaria,3,18.0,54.0,Pix
+594,2026-10-19,Licor de jabuticaba (garrafa),Bebidas,1,54.9,54.9,Pix
+595,2026-10-19,Doce de leite (pote),Doces,1,18.5,18.5,Cartão de débito
+596,2026-10-19,Café torrado (500g),Bebidas,1,29.9,29.9,Pix
+597,2026-10-19,Café torrado (500g),Bebidas,1,29.9,29.9,Pix
+598,2026-10-20,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Cartão de crédito
+599,2026-10-20,Goiabada cascão (unid),Doces,1,9.9,9.9,Cartão de crédito
+600,2026-10-20,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Pix
+601,2026-10-20,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de débito
+602,2026-10-21,Broa de fubá (unid),Padaria,1,4.5,4.5,Pix
+603,2026-10-22,Geleia de pimenta (pote),Mercearia,1,16.5,16.5,Cartão de crédito
+604,2026-10-22,Bananada (unid),Doces,1,6.5,6.5,Cartão de crédito
+605,2026-10-22,Requeijão cremoso (pote),Laticínios,1,15.9,15.9,Dinheiro
+606,2026-10-22,Queijo minas curado (kg),Laticínios,2,58.9,117.8,Pix
+607,2026-10-22,Pão de queijo (kg),Padaria,2,32.9,65.8,Cartão de crédito
+608,2026-10-22,Pão de queijo (kg),Padaria,2,32.9,65.8,Cartão de débito
+609,2026-10-23,Goiabada cascão (unid),Doces,3,9.9,29.7,Pix
+610,2026-10-23,Broa de fubá (unid),Padaria,3,4.5,13.5,Pix
+611,2026-10-23,Goiabada cascão (unid),Doces,2,9.9,19.8,Cartão de crédito
+612,2026-10-24,Goiabada cascão (unid),Doces,2,9.9,19.8,Pix
+613,2026-10-24,Doce de abóbora (pote),Doces,3,14.0,42.0,Pix
+614,2026-10-24,Doce de leite (pote),Doces,2,18.5,37.0,Pix
+615,2026-10-24,Fubá mimoso (kg),Mercearia,1,7.9,7.9,Pix
+616,2026-10-24,Doce de leite (pote),Doces,5,18.5,92.5,Pix
+617,2026-10-24,Pimenta biquinho em conserva (pote),Mercearia,3,13.9,41.7,Pix
+618,2026-10-24,Doce de abóbora (pote),Doces,1,14.0,14.0,Cartão de crédito
+619,2026-10-24,Requeijão cremoso (pote),Laticínios,1,15.9,15.9,Dinheiro
+620,2026-10-24,Doce de leite (pote),Doces,3,18.5,55.5,Cartão de débito
+621,2026-10-24,Doce de abóbora (pote),Doces,2,14.0,28.0,Cartão de débito
+622,2026-10-24,Bananada (unid),Doces,2,6.5,13.0,Cartão de débito
+623,2026-10-24,Pão de queijo (kg),Padaria,2,32.9,65.8,Cartão de débito
+624,2026-10-25,Biscoito de polvilho (pacote),Padaria,2,12.5,25.0,Pix
+625,2026-10-25,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Cartão de crédito
+626,2026-10-25,Bananada (unid),Doces,3,6.5,19.5,Cartão de crédito
+627,2026-10-26,Manteiga artesanal (pote),Laticínios,1,19.9,19.9,Cartão de crédito
+628,2026-10-26,Bolo de fubá (unid),Padaria,1,18.0,18.0,Pix
+629,2026-10-26,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Cartão de débito
+630,2026-10-26,Café torrado (500g),Bebidas,1,29.9,29.9,Cartão de débito
+631,2026-10-27,Goiabada cascão (unid),Doces,4,9.9,39.6,Cartão de débito
+632,2026-10-27,Café torrado (500g),Bebidas,3,29.9,89.7,Cartão de crédito
+633,2026-10-27,Bolo de fubá (unid),Padaria,1,18.0,18.0,Cartão de crédito
+634,2026-10-27,Goiabada cascão (unid),Doces,1,9.9,9.9,Pix
+635,2026-10-27,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de débito
+636,2026-10-28,Bolo de fubá (unid),Padaria,1,18.0,18.0,Cartão de crédito
+637,2026-10-28,Cocada (unid),Doces,2,3.5,7.0,Dinheiro
+638,2026-10-28,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Cartão de crédito
+639,2026-10-28,Café torrado (500g),Bebidas,1,29.9,29.9,Cartão de crédito
+640,2026-10-28,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+641,2026-10-29,Cachaça artesanal (garrafa),Bebidas,2,69.9,139.8,Pix
+642,2026-10-29,Doce de abóbora (pote),Doces,2,14.0,28.0,Pix
+643,2026-10-29,Café torrado (500g),Bebidas,3,29.9,89.7,Cartão de débito
+644,2026-10-29,Bolo de fubá (unid),Padaria,2,18.0,36.0,Pix
+645,2026-10-29,Doce de leite (pote),Doces,1,18.5,18.5,Cartão de débito
+646,2026-10-29,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Pix
+647,2026-10-29,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+648,2026-10-29,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Cartão de crédito
+649,2026-10-31,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Pix
+650,2026-10-31,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Cartão de crédito
+651,2026-10-31,Bolo de fubá (unid),Padaria,1,18.0,18.0,Pix
+652,2026-10-31,Requeijão cremoso (pote),Laticínios,2,15.9,31.8,Pix
+653,2026-10-31,Broa de fubá (unid),Padaria,1,4.5,4.5,Pix
+654,2026-10-31,Goiabada cascão (unid),Doces,2,9.9,19.8,Pix
+655,2026-10-31,Pimenta biquinho em conserva (pote),Mercearia,1,13.9,13.9,Cartão de débito
+656,2026-10-31,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de crédito
+657,2026-11-01,Pão de queijo (kg),Padaria,2,32.9,65.8,Pix
+658,2026-11-01,Geleia de pimenta (pote),Mercearia,1,16.5,16.5,Cartão de crédito
+659,2026-11-01,Requeijão cremoso (pote),Laticínios,3,15.9,47.7,Cartão de débito
+660,2026-11-01,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de débito
+661,2026-11-02,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+662,2026-11-02,Cocada (unid),Doces,3,3.5,10.5,Cartão de débito
+663,2026-11-02,Bolo de fubá (unid),Padaria,3,18.0,54.0,Pix
+664,2026-11-02,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Pix
+665,2026-11-02,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+666,2026-11-02,Fubá mimoso (kg),Mercearia,1,7.9,7.9,Cartão de crédito
+667,2026-11-02,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Pix
+668,2026-11-02,Doce de leite (pote),Doces,1,18.5,18.5,Cartão de crédito
+669,2026-11-03,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Pix
+670,2026-11-03,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Dinheiro
+671,2026-11-03,Biscoito de polvilho (pacote),Padaria,3,12.5,37.5,Não informado
+672,2026-11-03,Licor de jabuticaba (garrafa),Bebidas,1,54.9,54.9,Pix
+673,2026-11-04,Goiabada cascão (unid),Doces,1,9.9,9.9,Cartão de crédito
+674,2026-11-04,Requeijão cremoso (pote),Laticínios,2,15.9,31.8,Cartão de crédito
+675,2026-11-05,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Pix
+676,2026-11-05,Café torrado (500g),Bebidas,1,29.9,29.9,Pix
+677,2026-11-06,Cachaça artesanal (garrafa),Bebidas,4,69.9,279.6,Pix
+678,2026-11-06,Cachaça artesanal (garrafa),Bebidas,3,69.9,209.7,Pix
+679,2026-11-06,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Cartão de crédito
+680,2026-11-06,Pão de queijo (kg),Padaria,2,32.9,65.8,Pix
+681,2026-11-07,Licor de jabuticaba (garrafa),Bebidas,1,54.9,54.9,Pix
+682,2026-11-07,Broa de fubá (unid),Padaria,1,4.5,4.5,Cartão de débito
+683,2026-11-07,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Cartão de crédito
+684,2026-11-08,Queijo minas curado (kg),Laticínios,3,58.9,176.7,Pix
+685,2026-11-08,Doce de abóbora (pote),Doces,1,14.0,14.0,Pix
+686,2026-11-08,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Cartão de crédito
+687,2026-11-08,Bolo de fubá (unid),Padaria,2,18.0,36.0,Pix
+688,2026-11-08,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Cartão de débito
+689,2026-11-09,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Pix
+690,2026-11-09,Café torrado (500g),Bebidas,2,29.9,59.8,Cartão de crédito
+691,2026-11-10,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Cartão de crédito
+692,2026-11-10,Doce de leite (pote),Doces,1,18.5,18.5,Cartão de débito
+693,2026-11-10,Café torrado (500g),Bebidas,1,29.9,29.9,Pix
+694,2026-11-10,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de crédito
+695,2026-11-10,Fubá mimoso (kg),Mercearia,1,7.9,7.9,Dinheiro
+696,2026-11-10,Goiabada cascão (unid),Doces,1,9.9,9.9,Pix
+697,2026-11-11,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Dinheiro
+698,2026-11-12,Cocada (unid),Doces,1,3.5,3.5,Pix
+699,2026-11-12,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Pix
+700,2026-11-12,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de crédito
+701,2026-11-12,Broa de fubá (unid),Padaria,2,4.5,9.0,Cartão de crédito
+702,2026-11-12,Doce de leite (pote),Doces,2,18.5,37.0,Pix
+703,2026-11-13,Requeijão cremoso (pote),Laticínios,1,15.9,15.9,Pix
+704,2026-11-13,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Pix
+705,2026-11-13,Requeijão cremoso (pote),Laticínios,3,15.9,47.7,Pix
+706,2026-11-13,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de débito
+707,2026-11-13,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de crédito
+708,2026-11-14,Bananada (unid),Doces,1,6.5,6.5,Cartão de crédito
+709,2026-11-14,Café torrado (500g),Bebidas,1,29.9,29.9,Dinheiro
+710,2026-11-14,Biscoito de polvilho (pacote),Padaria,3,12.5,37.5,Cartão de débito
+711,2026-11-14,Goiabada cascão (unid),Doces,1,9.9,9.9,Cartão de crédito
+712,2026-11-14,Broa de fubá (unid),Padaria,2,4.5,9.0,Pix
+713,2026-11-14,Requeijão cremoso (pote),Laticínios,3,15.9,47.7,Cartão de débito
+714,2026-11-14,Biscoito de polvilho (pacote),Padaria,2,12.5,25.0,Cartão de crédito
+715,2026-11-14,Broa de fubá (unid),Padaria,2,4.5,9.0,Pix
+716,2026-11-14,Biscoito de polvilho (pacote),Padaria,3,12.5,37.5,Cartão de débito
+717,2026-11-15,Goiabada cascão (unid),Doces,1,9.9,9.9,Cartão de crédito
+718,2026-11-15,Café torrado (500g),Bebidas,2,29.9,59.8,Cartão de crédito
+719,2026-11-15,Requeijão cremoso (pote),Laticínios,2,15.9,31.8,Dinheiro
+720,2026-11-16,Biscoito de polvilho (pacote),Padaria,3,12.5,37.5,Cartão de crédito
+721,2026-11-16,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Pix
+722,2026-11-17,Doce de leite (pote),Doces,1,18.5,18.5,Dinheiro
+723,2026-11-17,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de crédito
+724,2026-11-17,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Pix
+725,2026-11-17,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Pix
+726,2026-11-17,Broa de fubá (unid),Padaria,1,4.5,4.5,Pix
+727,2026-11-17,Cachaça artesanal (garrafa),Bebidas,1,69.9,69.9,Cartão de débito
+728,2026-11-18,Cachaça artesanal (garrafa),Bebidas,3,69.9,209.7,Cartão de crédito
+729,2026-11-18,Manteiga artesanal (pote),Laticínios,2,19.9,39.8,Cartão de crédito
+730,2026-11-18,Goiabada cascão (unid),Doces,1,9.9,9.9,Dinheiro
+731,2026-11-18,Bananada (unid),Doces,1,6.5,6.5,Dinheiro
+732,2026-11-19,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+733,2026-11-19,Doce de leite (pote),Doces,3,18.5,55.5,Cartão de crédito
+734,2026-11-19,Broa de fubá (unid),Padaria,1,4.5,4.5,Pix
+735,2026-11-19,Cocada (unid),Doces,1,3.5,3.5,Cartão de crédito
+736,2026-11-19,Cachaça artesanal (garrafa),Bebidas,1,69.9,69.9,Cartão de crédito
+737,2026-11-20,Goiabada cascão (unid),Doces,4,9.9,39.6,Cartão de débito
+738,2026-11-21,Goiabada cascão (unid),Doces,3,9.9,29.7,Dinheiro
+739,2026-11-21,Café torrado (500g),Bebidas,3,29.9,89.7,Pix
+740,2026-11-21,Broa de fubá (unid),Padaria,5,4.5,22.5,Cartão de crédito
+741,2026-11-21,Broa de fubá (unid),Padaria,3,4.5,13.5,Cartão de crédito
+742,2026-11-21,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Cartão de débito
+743,2026-11-21,Requeijão cremoso (pote),Laticínios,1,15.9,15.9,Cartão de crédito
+744,2026-11-21,Pão de queijo (kg),Padaria,1,32.9,32.9,Dinheiro
+745,2026-11-21,Manteiga artesanal (pote),Laticínios,1,19.9,19.9,Pix
+746,2026-11-21,Queijo minas frescal (kg),Laticínios,2,42.0,84.0,Pix
+747,2026-11-21,Requeijão cremoso (pote),Laticínios,2,15.9,31.8,Pix
+748,2026-11-21,Licor de jabuticaba (garrafa),Bebidas,2,54.9,109.8,Pix
+749,2026-11-21,Queijo minas curado (kg),Laticínios,2,58.9,117.8,Pix
+750,2026-11-22,Pão de queijo (kg),Padaria,2,32.9,65.8,Dinheiro
+751,2026-11-22,Bolo de fubá (unid),Padaria,1,18.0,18.0,Cartão de crédito
+752,2026-11-22,Bananada (unid),Doces,1,6.5,6.5,Dinheiro
+753,2026-11-22,Doce de leite (pote),Doces,1,18.5,18.5,Cartão de crédito
+754,2026-11-22,Café torrado (500g),Bebidas,1,29.9,29.9,Cartão de crédito
+755,2026-11-23,Bolo de fubá (unid),Padaria,1,18.0,18.0,Cartão de débito
+756,2026-11-23,Bolo de fubá (unid),Padaria,4,18.0,72.0,Dinheiro
+757,2026-11-23,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de débito
+758,2026-11-23,Geleia de pimenta (pote),Mercearia,1,16.5,16.5,Pix
+759,2026-11-24,Cachaça artesanal (garrafa),Bebidas,2,69.9,139.8,Pix
+760,2026-11-24,Requeijão cremoso (pote),Laticínios,1,15.9,15.9,Pix
+761,2026-11-24,Goiabada cascão (unid),Doces,2,9.9,19.8,Pix
+762,2026-11-24,Broa de fubá (unid),Padaria,1,4.5,4.5,Pix
+763,2026-11-24,Bolo de fubá (unid),Padaria,2,18.0,36.0,Pix
+764,2026-11-25,Pão de queijo (kg),Padaria,2,32.9,65.8,Pix
+765,2026-11-25,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Cartão de crédito
+766,2026-11-25,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Pix
+767,2026-11-25,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de crédito
+768,2026-11-25,Doce de leite (pote),Doces,1,18.5,18.5,Cartão de débito
+769,2026-11-25,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de débito
+770,2026-11-26,Queijo minas curado (kg),Laticínios,2,58.9,117.8,Cartão de crédito
+771,2026-11-26,Doce de leite (pote),Doces,3,18.5,55.5,Cartão de crédito
+772,2026-11-26,Requeijão cremoso (pote),Laticínios,3,15.9,47.7,Pix
+773,2026-11-26,Cachaça artesanal (garrafa),Bebidas,2,69.9,139.8,Cartão de crédito
+774,2026-11-27,Goiabada cascão (unid),Doces,1,9.9,9.9,Cartão de crédito
+775,2026-11-27,Geleia de pimenta (pote),Mercearia,2,16.5,33.0,Cartão de débito
+776,2026-11-27,Fubá mimoso (kg),Mercearia,1,7.9,7.9,Cartão de crédito
+777,2026-11-27,Cocada (unid),Doces,1,3.5,3.5,Pix
+778,2026-11-27,Queijo minas curado (kg),Laticínios,1,58.9,58.9,Cartão de crédito
+779,2026-11-27,Doce de leite (pote),Doces,2,18.5,37.0,Pix
+780,2026-11-27,Pão de queijo (kg),Padaria,1,32.9,32.9,Cartão de crédito
+781,2026-11-27,Doce de leite (pote),Doces,2,18.5,37.0,Cartão de crédito
+782,2026-11-28,Queijo minas frescal (kg),Laticínios,1,42.0,42.0,Dinheiro
+783,2026-11-28,Goiabada cascão (unid),Doces,1,9.9,9.9,Pix
+784,2026-11-28,Biscoito de polvilho (pacote),Padaria,1,12.5,12.5,Pix
+785,2026-11-28,Pão de queijo (kg),Padaria,1,32.9,32.9,Pix
+786,2026-11-28,Manteiga artesanal (pote),Laticínios,3,19.9,59.7,Cartão de crédito
+787,2026-11-28,Café torrado (500g),Bebidas,1,29.9,29.9,Cartão de crédito
+788,2026-11-28,Doce de leite (pote),Doces,1,18.5,18.5,Pix
+789,2026-11-30,Goiabada cascão (unid),Doces,4,9.9,39.6,Pix
+790,2026-11-30,Licor de jabuticaba (garrafa),Bebidas,1,54.9,54.9,Dinheiro
+791,2026-11-30,Requeijão cremoso (pote),Laticínios,2,15.9,31.8,Dinheiro
+792,2026-11-30,Biscoito de polvilho (pacote),Padaria,3,12.5,37.5,Cartão de débito

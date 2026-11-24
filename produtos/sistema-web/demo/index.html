@@ -7,9 +7,63 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  
+  <header>
+    <h1>Barbearia Navalha</h1>
+    <p>Agendamentos · São João del-Rei</p>
+  </header>
+  
+  <section>
+  <h2>Novo agendamento</h2>
+    
+  <p id="aviso-horario" role="alert" hidden></p>
 
-  <!-- TODO: construa a página aqui, seguindo o layout do Figma (veja design/README.md na raiz) -->
+    <p id="mensagem-erro"></p>
+
+    <form id="form-agendamento">
+
+      <label for="nome">Nome</label>
+      <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+      <p id="erro-nome"></p>
+
+      <label for="servico">Serviço</label>
+      <select id="servico" name="servico" required>
+        <option value="" disabled selected>Selecione um serviço</option>
+        <option value="Corte">Corte</option>
+        <option value="Barba">Barba</option>
+        <option value="Pintura de cabelo">Pintura de cabelo</option>
+        <option value="Corte e barba">Corte e barba</option>
+        <option value="Corte e pintura de cabelo">Corte e pintura de cabelo</option>
+        <option value="Barba e pintura de cabelo">Barba e pintura de cabelo</option>
+        <option value="Barba, corte e pintura de cabelo">Barba, corte e pintura de cabelo</option>
+      </select>
+      <p id="erro-servico"></p>
+
+      <label for="data">Data</label>
+      <input type="date" id="data" name="data" required>
+      <p id="erro-data"></p>
+
+      <label for="horario">Horário</label>
+      <input type="time" id="horario" name="horario" required>
+      <p id="erro-horario"></p>
+
+      <button type="submit">Agendar</button>
+
+    </form>
+
+  </section>
+
+  <section>
+
+    <h2>Agendamentos</h2>
+
+    <ul id="lista-agendamentos"></ul>
+
+    <p id="lista-vazia">Nenhum agendamento ainda.</p>
+    
+  </section>
 
   <script src="script.js"></script>
+
 </body>
 </html>
