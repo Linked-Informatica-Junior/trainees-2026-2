@@ -37,28 +37,29 @@ form.addEventListener("submit", (evento) => {
   const horario = campos.get("horario");
 
   let erroencontrado = false;
+  let primeiroCampoInvalido = null;
 
   if (!nome) {
     erronome.innerText = "Preencha o campo nome!";
-    form.elements.nome.focus();
+    primeiroCampoInvalido ??= campoNome;
     erroencontrado = true;
   }
 
   if (!servico) {
     erroservico.innerText = "Preencha o campo serviço!";
-    form.elements.servico.focus();
+    primeiroCampoInvalido ??= campoServico;
     erroencontrado = true;
   }
 
   if (!data) {
     errodata.innerText = "Preencha o campo data!";
-    form.elements.data.focus();
+    primeiroCampoInvalido ??= campoData;
     erroencontrado = true;
   }
 
   if (!horario) {
     errohorario.innerText = "Preencha o campo horario!";
-    form.elements.horario.focus();
+    primeiroCampoInvalido ??= campoHorario;
     erroencontrado = true;
   }
 
@@ -66,7 +67,7 @@ form.addEventListener("submit", (evento) => {
 
   if (data && data < hoje) {
       errodata.innerText = "Preencha o campo com uma data válida!";
-      form.elements.data.focus();
+      primeiroCampoInvalido ??= campoData;
       erroencontrado = true;
   }
 
@@ -75,11 +76,12 @@ form.addEventListener("submit", (evento) => {
 
   if(data === hoje && horario && horario<=horarioAtual) {
     errohorario.innerText = "Preencha o campo com um horario válido!";
-    form.elements.horario.focus();
+    primeiroCampoInvalido ??= campoHorario;
     erroencontrado = true;
   }
 
   if(erroencontrado){
+    primeiroCampoInvalido.focus();
     return;
   } 
   
