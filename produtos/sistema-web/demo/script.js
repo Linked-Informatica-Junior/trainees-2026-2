@@ -2,6 +2,10 @@ const form = document.querySelector("#form-agendamento");
 const lista = document.querySelector("#lista-agendamentos");
 const mensagemVazia = document.querySelector("#lista-vazia");
 const agendamentos = [];
+const erronome = document.getElementById("erro-nome");
+const erroservico = document.getElementById("erro-servico");
+const errodata = document.getElementById("erro-data");
+const errohorario = document.getElementById("erro-horario");
 
 function mostrarAgendamentos() {
   lista.replaceChildren();
@@ -31,28 +35,24 @@ form.addEventListener("submit", (evento) => {
   let erroencontrado = false;
 
   if (!nome) {
-    const erronome = document.getElementById("erro-nome");
     erronome.innerText = "Preencha o campo nome!";
     form.elements.nome.focus();
     erroencontrado = true;
   }
 
   if (!servico) {
-    const erroservico = document.getElementById("erro-servico");
     erroservico.innerText = "Preencha o campo serviço!";
     form.elements.servico.focus();
     erroencontrado = true;
   }
 
   if (!data) {
-    const errodata = document.getElementById("erro-data");
     errodata.innerText = "Preencha o campo data!";
     form.elements.data.focus();
     erroencontrado = true;
   }
 
   if (!horario) {
-    const errohorario = document.getElementById("erro-horario");
     errohorario.innerText = "Preencha o campo horario!";
     form.elements.horario.focus();
     erroencontrado = true;
@@ -61,7 +61,6 @@ form.addEventListener("submit", (evento) => {
   const hoje = new Date().toLocaleDateString("en-CA");
 
   if (data && data < hoje) {
-      const errodata = document.getElementById("erro-data");
       errodata.innerText = "Preencha o campo com uma data válida!";
       form.elements.data.focus();
       erroencontrado = true;
@@ -71,7 +70,6 @@ form.addEventListener("submit", (evento) => {
   const horarioAtual =  `${String(agora.getHours()).padStart(2, "0")}:${String(agora.getMinutes()).padStart(2, "0")}`;
 
   if(data === hoje && horario && horario<=horarioAtual) {
-    const errohorario = document.getElementById("erro-horario");
     errohorario.innerText = "Preencha o campo com um horario válido!";
     form.elements.horario.focus();
     erroencontrado = true;
