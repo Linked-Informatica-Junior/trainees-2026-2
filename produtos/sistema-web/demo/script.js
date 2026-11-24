@@ -16,6 +16,22 @@ function mostrarAgendamentos() {
       `${dia}/${mes}/${ano} · ${agendamento.horario} — ` +
       `${agendamento.nome} · ${agendamento.servico}`;
 
+    
+
+    const botaoCancelar = document.createElement("button");
+    botaoCancelar.type = "button";
+    botaoCancelar.textContent = "Cancelar";
+
+    botaoCancelar.addEventListener("click", () => {
+      const indice = agendamentos.indexOf(agendamento);
+
+      if (indice >= 0) {
+        agendamentos.splice(indice, 1);
+        mostrarAgendamentos();
+      }
+    });
+
+    item.append(" ", botaoCancelar);
     lista.append(item);
   }
 }
