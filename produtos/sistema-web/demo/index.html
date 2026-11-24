@@ -7,9 +7,33 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <h1>Barbearia</h1>
 
-  <!-- TODO: construa a página aqui, seguindo o layout do Figma (veja design/README.md na raiz) -->
+  <h2>Novo agendamento</h2>
+  <form id="form-agendamento">
+    <label for="nome">Nome</label>
+    <input id="nome" name="nome" type="text" required>
 
+    <label for="servico">Serviço</label>
+    <select id="servico" name="servico" required>
+      <option value="">Escolha um serviço</option>
+      <option>Corte de cabelo</option>
+      <option>Barba</option>
+      <option>Corte + barba</option>
+    </select>
+
+    <label for="data">Data</label>
+    <input id="data" name="data" type="date" required>
+
+    <label for="horario">Horário</label>
+    <input id="horario" name="horario" type="time" required>
+
+    <button type="submit">Agendar</button>
+  </form>
+
+  <h2>Agendamentos</h2>
+  <p id="lista-vazia">Nenhum agendamento ainda</p>
+  <ul id="lista-agendamentos"></ul>
   <script src="script.js"></script>
 </body>
 </html>
