@@ -1,6 +1,7 @@
 const form = document.querySelector("#form-agendamento");
 const lista = document.querySelector("#lista-agendamentos");
 const mensagemVazia = document.querySelector("#lista-vazia");
+const avisoHorario = document.querySelector("#aviso-horario");
 const agendamentos = [];
 
 function mostrarAgendamentos() {
@@ -49,6 +50,19 @@ form.addEventListener("submit", (evento) => {
     form.elements.nome.focus();
     return;
   }
+
+  const horarioOcupado = agendamentos.some((agendamento) => {
+    return agendamento.data === data && agendamento.horario === horario;
+  });
+
+  if (horarioOcupado) {
+    avisoHorario.textContent = "Esse horário já está ocupado. Escolha outro.";
+    avisoHorario.hidden = false;
+    form.elements.horario.focus();
+    return;
+  }
+
+  avisoHorario.hidden = true;
 
   agendamentos.push({ nome, servico, data, horario });
 
