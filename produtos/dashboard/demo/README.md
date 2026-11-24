@@ -36,7 +36,7 @@ Os dados desta demo estão em `vendas.xlsx` (Excel e pandas) e `vendas.csv` (pan
 
 Certas colunas da planilha possuem alguns dados incompletos ou inconsistentes, comparando com outros dados do mesmo tipo. Os erros identificados são:
 
-- **Formato de data errado:** Algumas datas possuem o formato DD-MM-YYYY, DD-MM-YY, em vez de DD/MM/YYYY, que é a norma da planilha
+- **Formato de data errado:** Algumas datas possuem o formato DD/MM/AAAA, DD-MM-YY, em vez de AAAA-MM-DD, que é a norma da planilha
 - **Informações incompletas:** As colunas "quantidade", "valor_total" e "forma_pagamento" possuem elementos sem informação
 - **Escrita inconsistente:** Os nomes de alguns itens na coluna "produto" possuem escrita diferente, com destaque a capitalização
 
