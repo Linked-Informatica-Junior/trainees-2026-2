@@ -30,3 +30,23 @@ body {
     color: var(--cor-texto);
     min-height: 100vh;
 }
+
+/* Cabeçalho */
+
+header {
+    background-color: var(--cor-cabecalho);
+    padding: 28px 80px;
+}
+
+header h1 {
+    color: var(--cor-branco);
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+header p {
+    color: var(--cor-primaria);
+    font-size: 14px;
+    font-weight: 400;
+}
