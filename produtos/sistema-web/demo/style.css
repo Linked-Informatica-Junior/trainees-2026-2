@@ -1,0 +1,32 @@
+/* Importação da fonte */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Configurações gerais */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Variáveis de cores */
+
+:root {
+    --cor-fundo: #F5F5F4;
+    --cor-cabecalho: #1E2730;
+    --cor-primaria: #C9973E;
+    --cor-texto: #1F2933;
+    --cor-branco: #FFFFFF;
+    --cor-erro: #FF3333;
+    --cor-borda: #DADADA;
+    --cor-fundo-erro: #FDECE9;
+}
+
+/* Estilização geral da página */
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    min-height: 100vh;
+}
