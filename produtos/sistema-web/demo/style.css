@@ -13,13 +13,14 @@
 
 :root {
     --cor-fundo: #F5F5F4;
-    --cor-cabecalho: #1E2730;
+    --cor-cabecalho: #1F2933;
     --cor-primaria: #C9973E;
     --cor-texto: #1F2933;
     --cor-branco: #FFFFFF;
     --cor-erro: #D64545;
-    --cor-borda: #DADADA;
+    --cor-borda: #E3E3DF;
     --cor-fundo-erro: #FDECE9;
+    --cor-primaria-hover: #C8963E;
 }
 
 /* Estilização geral da página */
@@ -110,4 +111,34 @@ main {
 
 #form-agendamento p:empty {
     display: none;
+}
+
+/* Botões */
+
+#form-agendamento button {
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto);
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    width: 100%;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+#form-agendamento button:hover {
+    background-color: var(--cor-primaria-hover);
+}   
+
+#form-agendamento button:active {
+    transform: scale(0.98);
+}
+
+#form-agendamento button:focus-visible {
+    outline: 2px solid var(--cor-cabecalho);
+    outline-offset: 3px;
 }
