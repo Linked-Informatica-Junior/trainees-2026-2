@@ -63,9 +63,10 @@ main {
     align-items: start;
 }
 
-/* Formulário */
+/* Painéis e formulário */
 
-.formulario {
+.formulario,
+.agendamentos {
     background-color: var(--cor-branco);
     padding: 24px;
     border: 1px solid var(--cor-borda);
@@ -73,7 +74,8 @@ main {
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
 }
 
-.formulario h2 {
+.formulario h2,
+.agendamentos h2 {
     font-size: 20px;
     font-weight: 600;
     margin-bottom: 24px;
@@ -142,3 +144,22 @@ main {
     outline: 2px solid var(--cor-cabecalho);
     outline-offset: 3px;
 }
+
+/* Lista de agendamentos */
+
+#lista-agendamentos {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#lista-agendamentos li {
+    background-color: var(--cor-branco);
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    padding: 16px;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+}   
