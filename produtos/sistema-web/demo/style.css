@@ -231,6 +231,23 @@ main {
     outline-offset: 3px;
 }
 
+/* Aviso de horário ocupado e erro geral */
+
+#aviso-horario {    
+    background-color: var(--cor-fundo-erro);
+    color: var(--cor-erro);
+    border: 1px solid var(--cor-erro);
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    line-height: 1.4;
+}
+
+#mensagem-erro:empty {
+    display: none;
+}
 
 /* Responsividade */
 
