@@ -9,109 +9,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <!-- Está 2 pastas abaixo da raiz, por isso o "../../" -->
   <link rel="stylesheet" href="../../css/style.css">
-  <style>
-    /* ===== Tela da demo (seção Demo) =====
-       Uma "janela de navegador" com a landing page de verdade dentro (iframe).
-       A pessoa rola e clica na demo sem sair desta página. */
-    .demo-tela {
-      margin-top: 24px;
-    }
-
-    /* Botões Computador / Celular: só aparecem do tablet para cima.
-       No celular a tela já é pequena, então a demo aparece direto na versão mobile. */
-    .demo-tela__opcoes {
-      display: none;
-      gap: 8px;
-      justify-content: center;
-      margin-bottom: 16px;
-    }
-
-    .demo-tela__opcao {
-      padding: 8px 18px;
-      font: inherit;
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--vermelho);
-      background: var(--branco);
-      border: 1px solid var(--vermelho);
-      border-radius: 999px;
-      cursor: pointer;
-    }
-
-    .demo-tela__opcao[aria-pressed="true"] {
-      color: var(--branco);
-      background: var(--vermelho);
-    }
-
-    /* A "janela" que envolve o iframe */
-    .demo-tela__janela {
-      width: 100%;
-      margin: 0 auto;
-      overflow: hidden;
-      background: var(--branco);
-      border: 1px solid #DDD;
-      border-radius: var(--raio);
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
-      transition: width 0.4s ease;
-    }
-
-    /* Barra de cima, imitando um navegador */
-    .demo-tela__barra {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      padding: 10px 14px;
-      background: var(--fundo-suave);
-      border-bottom: 1px solid #DDD;
-    }
-
-    .demo-tela__bolinha {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: #D9B8BC;
-    }
-
-    .demo-tela__endereco {
-      flex: 1;
-      margin-left: 8px;
-      padding: 4px 12px;
-      overflow: hidden;
-      font-size: 12px;
-      color: var(--texto-suave);
-      white-space: nowrap;
-      text-overflow: ellipsis;
-      background: var(--branco);
-      border-radius: 999px;
-    }
-
-    .demo-tela__janela iframe {
-      display: block;
-      width: 100%;
-      height: 560px;
-      border: 0;
-    }
-
-    @media (min-width: 768px) {
-      .demo-tela__opcoes {
-        display: flex;
-      }
-
-      .demo-tela__janela iframe {
-        height: 620px;
-      }
-
-      /* Modo celular: a janela fica do tamanho de um celular (375px) */
-      .demo-tela__janela.modo-celular {
-        width: 375px;
-        border-radius: 28px;
-      }
-
-      .demo-tela__janela.modo-celular iframe {
-        height: 667px;
-      }
-    }
-  </style>
 </head>
 <body>
 
@@ -201,27 +98,12 @@
       <section class="secao">
         <h2>Demo</h2>
         <p>Esta é a landing page da Padaria Grão Dourado, um negócio fictício de São João del-Rei criado pelo Grupo 1. Em uma página só, ela apresenta a padaria, mostra os produtos com preço e traz depoimentos de clientes.</p>
-        <p>Role e clique na tela abaixo: é o site de verdade, funcionando. Troque entre computador e celular para ver o menu virar um botão, o carrossel trocar os depoimentos e o formulário abrir o WhatsApp com a mensagem já escrita.</p>
+        <p>Role e clique na tela abaixo: é o site de verdade, funcionando. No celular, o menu vira um botão; nos depoimentos, o carrossel troca as avaliações; e o formulário de contato abre o WhatsApp com a mensagem já escrita.</p>
         <!-- Link relativo para a pasta demo deste produto -->
         <a class="botao" href="demo/index.html">Abrir demo em tela cheia</a>
-
-        <!-- Tela interativa: a demo aparece aqui dentro (iframe) -->
-        <div class="demo-tela">
-          <div class="demo-tela__opcoes">
-            <button type="button" class="demo-tela__opcao" data-modo="computador" aria-pressed="true">Computador</button>
-            <button type="button" class="demo-tela__opcao" data-modo="celular" aria-pressed="false">Celular</button>
-          </div>
-
-          <div class="demo-tela__janela" id="demoJanela">
-            <div class="demo-tela__barra" aria-hidden="true">
-              <span class="demo-tela__bolinha"></span>
-              <span class="demo-tela__bolinha"></span>
-              <span class="demo-tela__bolinha"></span>
-              <span class="demo-tela__endereco">Padaria Grão Dourado</span>
-            </div>
-            <iframe src="demo/index.html" title="Demo da landing page da Padaria Grão Dourado" loading="lazy"></iframe>
-          </div>
-        </div>
+        <!-- A própria demo aparece aqui dentro (iframe), como no exemplo do cardápio.
+             Ela já é responsiva, então se adapta sozinha ao tamanho da tela. -->
+        <iframe class="demo-preview" src="demo/index.html" title="Demo da landing page da Padaria Grão Dourado"></iframe>
       </section>
     </div>
   </main>
@@ -231,21 +113,5 @@
   </footer>
 
   <script src="../../js/main.js"></script>
-  <script>
-    // Botões Computador / Celular da seção Demo:
-    // trocam o tamanho da janela onde a demo aparece.
-    const janelaDemo = document.getElementById('demoJanela');
-    const opcoesDemo = document.querySelectorAll('.demo-tela__opcao');
-
-    opcoesDemo.forEach((botao) => {
-      botao.addEventListener('click', () => {
-        const celular = botao.dataset.modo === 'celular';
-        janelaDemo.classList.toggle('modo-celular', celular);
-
-        // Marca qual botão está ativo
-        opcoesDemo.forEach((b) => b.setAttribute('aria-pressed', b === botao));
-      });
-    });
-  </script>
 </body>
 </html>
