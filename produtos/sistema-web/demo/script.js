@@ -12,6 +12,10 @@ const campoServico = document.getElementById("servico");
 const campoData = document.getElementById("data");
 const campoHorario = document.getElementById("horario");
 
+function salvarAgendamentos() {
+ localStorage.setItem("agendamentos", JSON.stringify(agendamentos));    
+}
+
 function mostrarAgendamentos() {
   lista.replaceChildren();
   mensagemVazia.hidden = agendamentos.length > 0;
@@ -35,6 +39,7 @@ function mostrarAgendamentos() {
 
       if (indice >= 0) {
         agendamentos.splice(indice, 1);
+        salvarAgendamentos();
         mostrarAgendamentos();
       }
     });
@@ -121,6 +126,7 @@ form.addEventListener("submit", (evento) => {
     return a.data.localeCompare(b.data) || a.horario.localeCompare(b.horario);
   });
 
+  salvarAgendamentos();
   mostrarAgendamentos();
   form.reset();
 });
