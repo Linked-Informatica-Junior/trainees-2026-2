@@ -2,7 +2,7 @@ const form = document.querySelector("#form-agendamento");
 const lista = document.querySelector("#lista-agendamentos");
 const mensagemVazia = document.querySelector("#lista-vazia");
 const avisoHorario = document.querySelector("#aviso-horario");
-const agendamentos = [];
+const agendamentos = JSON.parse(localStorage.getItem("agendamentos")) || [];
 const erronome = document.getElementById("erro-nome");
 const erroservico = document.getElementById("erro-servico");
 const errodata = document.getElementById("erro-data");
@@ -146,3 +146,5 @@ campoData.addEventListener("input", () => {
 campoHorario.addEventListener("input", () => {
   errohorario.innerText = "";
 });
+
+mostrarAgendamentos();
