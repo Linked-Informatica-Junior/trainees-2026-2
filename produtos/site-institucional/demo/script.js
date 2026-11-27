@@ -2,13 +2,12 @@ const menuBtn = document.getElementById("menuToggle");
 const navMenu = document.getElementById("navMenu");
 
 // Carrossel - Constantes e Variáveis
-const prevButton = document.getElementById('prev');
-const nextButton = document.getElementById('next');
-const items = document.querySelectorAll('.item');
-const list = document.querySelector('.list');
+const prevButton = document.getElementById("prev");
+const nextButton = document.getElementById("next");
+const items = document.querySelectorAll(".item");
+const list = document.querySelector(".list");
 //Bolinha do carrossel
 const dots = document.querySelectorAll(".dot");
-
 
 let active = 0;
 const total = items.length;
@@ -22,7 +21,7 @@ function reiniciarTimer() {
   }, 10000);
 }
 function update(direction) {
-  document.querySelector('.item.active1').classList.remove('active1');
+  document.querySelector(".item.active1").classList.remove("active1");
   //Responsável pela animação de ir para o próximo
   if (direction > 0) {
     active += 1;
@@ -35,12 +34,12 @@ function update(direction) {
     active -= 1;
 
     if (active < 0) {
-      active = total - 1
+      active = total - 1;
       //Truque para chegar no último item da lista
     }
   }
   //Adicionar a classe Active para poder aparecer o proximo ou anterior
-  items[active].classList.add('active1');
+  items[active].classList.add("active1");
   dots.forEach((dot) => {
     dot.classList.remove("active");
   });
@@ -49,31 +48,26 @@ function update(direction) {
   reiniciarTimer();
 }
 
-
-prevButton.addEventListener('click', () => {
+prevButton.addEventListener("click", () => {
   update(-1);
-})
+});
 
-nextButton.addEventListener('click', () => {
+nextButton.addEventListener("click", () => {
   update(1);
-})
+});
 dots.forEach((dot) => {
-
-  dot.addEventListener('click', () => {
-
-
+  dot.addEventListener("click", () => {
     const index = Number(dot.dataset.index);
 
-    document.querySelector('.item.active1').classList.remove('active1');
+    document.querySelector(".item.active1").classList.remove("active1");
     active = index;
-    items[active].classList.add('active1');
+    items[active].classList.add("active1");
     dots.forEach((d) => {
-      d.classList.remove('active');
+      d.classList.remove("active");
     });
-    dots[active].classList.add('active');
+    dots[active].classList.add("active");
     reiniciarTimer();
   });
-
 });
 
 reiniciarTimer();
@@ -158,9 +152,15 @@ form.addEventListener("submit", function (event) {
   }
 
   if (formularioValido) {
-    alert("Formulario enviado com sucesso!");
-    // IMPLEMENTAR A PARTE QUE VAI PARA O WHATSAPP
+    const numeroWhatsApp = "5531989551196";
 
+    const textoMensagem = `Olá! Meu nome é ${nome}.\nE-mail: ${email}\nTelefone: ${tel}\nMensagem: ${msg}`;
+
+    const mensagemCodificada = encodeURIComponent(textoMensagem);
+
+    const urlWhatsApp = `https://wa.me/${numeroWhatsApp}?text=${mensagemCodificada}`;
+
+    window.open(urlWhatsApp, "_blank");
     form.reset();
   }
 });
