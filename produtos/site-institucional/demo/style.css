@@ -1,0 +1,894 @@
+/*cores: texto marrom: #8A4B1F
+               marrom2:#5B4636
+               titulo: #2B1B10
+               fundo:  #FFF6E5
+               fonte: Inter
+
+/* Comandos Gerais */
+/* Evita que os elementos "extrapolem" */
+* {
+  box-sizing: border-box;
+}
+
+/* Definindo variáveis ao invés de chamar as cores todo momento */
+:root {
+  --marrom-escuro: #8a4b1f;
+  --marrom-claro: #5b4636;
+  --titulo: #2b1b10;
+  --branco: #ffffff;
+  --bege: #fff6e5;
+}
+
+/* Deixa a scrollagem mais suave */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  margin: 0;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.Container {
+  width: 100%;
+  min-width: 0;
+  height: auto;
+  padding: 48px 20px;
+}
+
+.header .cont {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 85%;
+    max-width: 1200px;
+    min-height: 80px;
+    margin: 0 auto;
+}
+
+/* Definindo os "fundos" de cada parte*/
+#home,
+#product,
+#contact {
+  background-color: var(--bege);
+  color: var(--titulo);
+}
+
+#about {
+  background-color: var(--branco);
+  color: var(--titulo);
+}
+
+#fdbks {
+  background-color: var(--marrom-escuro);
+  color: var(--branco);
+}
+
+/* Começando pelo método Mobile - First */
+/* Cabeçalho do Site */
+#headerMain {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+
+  padding: 20px;
+  background-color: var(--branco);
+  width: 100%;
+}
+
+.logo {
+  text-decoration: none;
+  color: var(--marrom-escuro);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* MENU MOBILE: PADRÃO */
+.navMenu {
+  justify-content: center;
+  gap: 10px 16px;
+  display: flex;
+  flex-wrap: wrap;
+
+  /*PROPRIEDADES PARA AJUSTAR O MENU HAMBÚRGUER*/
+  position: fixed;
+  top: 0;
+
+  right: -100%;
+  left: auto;
+
+  width: 75%;
+  height: 100vh;
+
+  flex-direction: column;
+  align-items: center;
+
+  background-color: var(--marrom-escuro);
+  transition: right 0.3s ease-in-out;
+  z-index: 99;
+}
+
+.navMenu a {
+  color: var(--bege);
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 600;
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.navMenu a:hover {
+  color: var(--marrom-claro);
+  transform: scale(1.05);
+}
+
+.navMenu a:focus-visible {
+  outline: 2px solid var(--marrom-escuro);
+  outline-offset: 5px;
+}
+
+/* MENU ABERTO */
+.navMenu.active {
+  right: 0;
+}
+
+/* BOTÃO HAMBÚRGUER - MOBILE */
+.menu-button {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  width: 40px;
+  height: 31px;
+  padding: 0;
+
+  background: transparent;
+  border: none;
+  cursor: pointer;
+
+  z-index: 1001;
+}
+
+.line {
+  width: 100%;
+  height: 4px;
+
+  background-color: black;
+  border-radius: 4px;
+
+  transition: all 0.3s ease-in-out;
+}
+
+/* ANIMAÇÃO: HAMBÚRGUER VIRA X */
+.menu-button.active .line:nth-child(1) {
+  transform: translateY(13px) rotate(45deg);
+}
+
+.menu-button.active .line:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-button.active .line:nth-child(3) {
+  transform: translateY(-13px) rotate(-45deg);
+}
+
+
+/* Sessão de Início */
+#home {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+}
+
+.letterSide {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px 24px;
+  z-index: 2;
+  min-width: 0;
+}
+
+.Sjdr {
+  color: var(--marrom-escuro);
+}
+
+.texto {
+  color: var(--marrom-claro);
+}
+
+.sepPrymary {
+  width: 100%;
+  max-width: 420px;
+  margin: 0;
+}
+
+.imgHome {
+  position: relative;
+  width: calc(100% - 48px);
+  height: 300px;
+  margin: 0 auto 40px;
+  flex: none;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.imgHome img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.fotoHome {
+  width: 90%;
+  height: 90%;
+  object-fit: cover;
+  object-position: center right;
+  display: block;
+}
+
+.Homebtns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  text-decoration: none;
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.primaryBtn {
+  background-color: var(--marrom-escuro);
+  color: var(--branco);
+}
+
+.secondaryBtn {
+  border: var(--marrom-escuro) 1px solid;
+  color: var(--marrom-escuro);
+}
+
+.primaryBtn:hover {
+  background-color: var(--marrom-claro);
+  transform: scale(1.05);
+}
+
+.secondaryBtn:hover {
+  background-color: var(--marrom-claro);
+  transform: scale(1.05);
+}
+
+/* Sessão de Serviços */
+#about {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+
+.imgAbt {
+  width: 100%;
+  max-width: 720px;
+  height: 240px;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.imgAbt img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.textServ {
+  width: 100%;
+  max-width: 720px;
+}
+
+.textServ h1 {
+  font-size: clamp(30px, 7vw, 40px);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 12px;
+  color: var(--titulo);
+}
+
+.textServ p {
+  font-size: 17px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Seção de Produtos */
+#product {
+  text-align: left;
+  color: var(--titulo);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.headerTime {
+  width: 100%;
+  max-width: 560px;
+}
+
+.headerTime h1 {
+  font-size: clamp(28px, 7vw, 36px);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 4px;
+  color: var(--titulo);
+}
+
+.cardTime {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+
+  width: 100%;
+  max-width: 560px;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--branco);
+  border: var(--marrom-claro) 1px solid;
+  box-shadow: 0 0 15px var(--marrom-claro);
+  border-radius: 12px;
+}
+
+.cardTime img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.descr {
+  width: 100%;
+  padding: 16px 20px;
+  background-color: var(--branco);
+  text-align: left;
+}
+
+.descr p {
+  margin: 0;
+  color: var(--marrom-claro);
+  font-size: 14px;
+}
+
+.descr p:first-child {
+  color: var(--titulo);
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+
+/* Seção de Feedbacks */
+#fdbks {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+
+  padding: 48px 24px;
+  background-color: var(--marrom-escuro);
+  color: var(--branco);
+}
+
+#fdbks .list {
+  width: 100%;
+  max-width: 560px;
+}
+
+#fdbks .list h1 {
+  font-size: clamp(26px, 6.5vw, 36px);
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.2;
+  margin: 0 0 24px;
+  color: var(--branco);
+}
+
+/* Só o card ativo fica visível (aceita .active1 ou .active pro JS futuro) */
+#fdbks .item {
+  display: none;
+  margin: 0 44px;
+}
+
+#fdbks .item.active1,
+#fdbks .item.active {
+  display: block;
+}
+
+#fdbks .content {
+  background-color: var(--branco);
+  color: var(--titulo);
+  padding: 24px 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+#fdbks .fdbkClient {
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0 0 16px;
+  color: var(--titulo);
+}
+
+#fdbks .description {
+  font-size: 13px;
+  font-weight: 700;
+  margin: 0;
+  color: var(--marrom-escuro);
+}
+
+#fdbks .arrows {
+  position: absolute;
+  top: 56%;
+  left: 50%;
+  width: calc(100% - 24px);
+  max-width: 560px;
+  transform: translate(-50%, -50%);
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+#fdbks .arrows-btn {
+  pointer-events: auto;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--branco);
+  color: var(--marrom-escuro);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+
+#fdbks .arrows-btn:hover {
+  transform: scale(1.08);
+  background-color: var(--bege);
+}
+
+/* Bolinhas indicadoras */
+#fdbks .indicators {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+#fdbks .dot {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.45);
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+#fdbks .dot.active {
+  background-color: #e6a72e;
+  transform: scale(1.15);
+}
+
+/* Seção de Contato */
+#contact {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 24px;
+}
+
+#contact>div {
+  width: 100%;
+  max-width: 560px;
+  color: var(--marrom-claro);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+#contact>div h1 {
+  font-size: clamp(28px, 7vw, 36px);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 12px;
+  color: var(--titulo);
+}
+
+#contact>div p {
+  margin: 0 0 4px;
+}
+
+.formContact {
+  width: 100%;
+  max-width: 560px;
+  padding: 24px 20px;
+  background-color: var(--branco);
+  border: 1px solid rgba(43, 27, 16, 0.12);
+  border-radius: 16px;
+}
+
+.formContact label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--titulo);
+}
+
+.boxForm {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.boxForm input,
+.boxForm textarea {
+  display: block;
+  width: 100%;
+  padding: 12px 14px;
+  background-color: var(--branco);
+  color: var(--titulo);
+  border: 1px solid rgba(91, 70, 54, 0.3);
+  border-radius: 10px;
+  font: inherit;
+  font-size: 14px;
+}
+
+.boxForm input {
+  min-height: 44px;
+}
+
+.boxForm textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.boxForm input::placeholder,
+.boxForm textarea::placeholder {
+  color: var(--marrom-claro);
+  opacity: 0.65;
+}
+
+.boxForm input:focus-visible,
+.boxForm textarea:focus-visible {
+  outline: 2px solid var(--marrom-escuro);
+  outline-offset: 2px;
+}
+
+.formContact .secondaryBtn {
+  width: 100%;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 10px;
+  background-color: #1fc75a;
+  color: var(--titulo);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.formContact .secondaryBtn:hover {
+  background-color: #19b04e;
+  transform: scale(1.02);
+}
+
+/* Rodapé do Site */
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 28px 16px;
+  text-align: center;
+  background-color: var(--titulo);
+  color: #e8d9c3;
+}
+
+footer p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Responsividade para Desktop */
+@media (min-width: 1024px) {
+  #headerMain {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px 6%;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .header .cont {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    max-width: none;
+    padding: 0 5%;
+    margin: 0 auto;
+  }
+
+  .menu-button {
+    display: none;
+  }
+
+  .navMenu {
+    position: static;
+    width: auto;
+    height: auto;
+
+    flex-direction: row;
+    gap: 32px;
+    flex-wrap: nowrap;
+
+    background-color: transparent;
+    transition: none;
+  }
+
+  .navMenu a {
+    font-size: 16px;
+  }
+
+  .navMenu.active {
+    left: auto;
+  }
+
+  /* Seção de Início*/
+  #home {
+    flex-direction: row;
+    align-items: center;
+    gap: 48px;
+    padding: 64px 6%;
+    min-height: 560px;
+  }
+
+  .letterSide {
+    flex: 1;
+    padding: 0;
+  }
+
+  .Sjdr {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin: 0 0 12px;
+  }
+
+  .sepPrymary {
+    max-width: 480px;
+  }
+
+  .sepPrymary h1 {
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin: 0 0 16px;
+  }
+
+  .sepPrymary .texto {
+    font-size: 17px;
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  .imgHome {
+    flex: 1;
+    width: auto;
+    height: 420px;
+    min-height: auto;
+    margin: 0;
+    border-radius: 15px;
+  }
+
+  .Homebtns {
+    flex-wrap: nowrap;
+    gap: 20px;
+  }
+
+  .primaryBtn,
+  .secondaryBtn {
+    font-size: 16px;
+    padding: 12px 20px;
+  }
+
+  /*Seção Sobre nós */
+  #about {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 56px;
+    padding: 80px 6%;
+    min-height: 520px;
+  }
+
+  .imgAbt {
+    flex: 1;
+    max-width: 560px;
+    height: 360px;
+    border-radius: 15px;
+  }
+
+  .textServ {
+    flex: 1;
+    max-width: 520px;
+  }
+
+  .textServ h1 {
+    font-size: 38px;
+  }
+
+  .textServ p {
+    font-size: 18px;
+    line-height: 1.6;
+  }
+
+  /*Seção de Produtos*/
+  #product {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    padding: 80px 6%;
+    min-height: auto;
+    align-items: stretch;
+  }
+
+  .headerTime {
+    grid-column: 1 / -1;
+    max-width: none;
+    margin-bottom: 8px;
+  }
+
+  .headerTime h1 {
+    font-size: 38px;
+  }
+
+  .cardTime {
+    flex-direction: column;
+    width: 100%;
+    max-width: none;
+    padding: 0;
+    gap: 0;
+  }
+
+  .cardTime img {
+    height: 190px;
+  }
+
+  /*Feedbacks */
+  #fdbks {
+    justify-content: center;
+    padding: 80px 6%;
+  }
+
+  #fdbks .list {
+    max-width: 960px;
+  }
+
+  #fdbks .list h1 {
+    font-size: 38px;
+    margin-bottom: 32px;
+  }
+
+  #fdbks .item {
+    margin: 0 64px;
+  }
+
+  #fdbks .content {
+    padding: 36px 40px;
+  }
+
+  #fdbks .fdbkClient {
+    font-size: 18px;
+    margin-bottom: 18px;
+  }
+
+  #fdbks .description {
+    font-size: 14px;
+  }
+
+  #fdbks .arrows {
+    top: 57%;
+    max-width: 960px;
+  }
+
+  #fdbks .arrows-btn {
+    width: 42px;
+    height: 42px;
+  }
+
+  /* Seção de Contato */
+  #contact {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 56px;
+    padding: 80px 6%;
+  }
+
+  #contact>div {
+    flex: 1;
+    max-width: 480px;
+    font-size: 16px;
+  }
+
+  #contact>div h1 {
+    font-size: 38px;
+    margin-bottom: 16px;
+  }
+
+  #contact>div p:first-of-type {
+    margin-bottom: 20px;
+  }
+
+  .formContact {
+    flex: 1;
+    max-width: 540px;
+    padding: 28px 32px;
+  }
+
+  /* Rodapé da Página */
+  footer {
+    justify-content: center;
+    align-items: center;
+    padding: 32px 6%;
+  }
+}
+
+/* Esse media extra serve  para evitar as animações excessivas para quem prefere movimento reduzido */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
