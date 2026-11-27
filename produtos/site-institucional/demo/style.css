@@ -44,13 +44,13 @@ img {
 }
 
 .header .cont {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 85%;
-    max-width: 1200px;
-    min-height: 80px;
-    margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 85%;
+  max-width: 1200px;
+  min-height: 80px;
+  margin: 0 auto;
 }
 
 /* Definindo os "fundos" de cada parte*/
@@ -184,7 +184,6 @@ img {
 .menu-button.active .line:nth-child(3) {
   transform: translateY(-13px) rotate(-45deg);
 }
-
 
 /* Sessão de Início */
 #home {
@@ -525,7 +524,7 @@ img {
   gap: 24px;
 }
 
-#contact>div {
+#contact > div {
   width: 100%;
   max-width: 560px;
   color: var(--marrom-claro);
@@ -533,7 +532,7 @@ img {
   line-height: 1.5;
 }
 
-#contact>div h1 {
+#contact > div h1 {
   font-size: clamp(28px, 7vw, 36px);
   font-weight: 700;
   line-height: 1.15;
@@ -541,7 +540,7 @@ img {
   color: var(--titulo);
 }
 
-#contact>div p {
+#contact > div p {
   margin: 0 0 4px;
 }
 
@@ -599,6 +598,17 @@ img {
 .boxForm textarea:focus-visible {
   outline: 2px solid var(--marrom-escuro);
   outline-offset: 2px;
+}
+
+.boxForm .input-error {
+  border-color: #d93025;
+}
+.error-msg {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #d93025;
 }
 
 .formContact .secondaryBtn {
@@ -857,18 +867,18 @@ footer p {
     padding: 80px 6%;
   }
 
-  #contact>div {
+  #contact > div {
     flex: 1;
     max-width: 480px;
     font-size: 16px;
   }
 
-  #contact>div h1 {
+  #contact > div h1 {
     font-size: 38px;
     margin-bottom: 16px;
   }
 
-  #contact>div p:first-of-type {
+  #contact > div p:first-of-type {
     margin-bottom: 20px;
   }
 
