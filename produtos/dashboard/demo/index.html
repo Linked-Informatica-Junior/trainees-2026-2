@@ -8,13 +8,92 @@
 </head>
 <body>
 
-  <!-- A demo do Grupo 3 é feita em PYTHON (código na pasta demo/, dados em vendas.csv).
-       TODO Grupo 3: mostre aqui o resultado: prints dos gráficos, o HTML exportado (ex.: Plotly)
-       e o link para o notebook no Colab. -->
-  <p>Grupo 3: o dashboard aparece aqui.</p>
+  <header class="topo">
+    <h1>Empório Sabor de Minas</h1>
+    <p>Dashboard de vendas de junho a novembro de 2026.</p>
+  </header>
 
-  <!-- Volta para a página do produto -->
-  <p><a href="../index.html">Voltar para a página do produto</a></p>
+  <main class="conteudo">
+
+    <!-- Números gerais da planilha tratada (vendas_tratado.csv) -->
+    <section class="resumo">
+      <div class="numero">
+        <span>Faturamento</span>
+        <strong>R$ 35.160,30</strong>
+      </div>
+      <div class="numero">
+        <span>Vendas</span>
+        <strong>792</strong>
+      </div>
+      <div class="numero">
+        <span>Ticket médio</span>
+        <strong>R$ 44,39</strong>
+      </div>
+    </section>
+
+    <section>
+      <h2>O que o dashboard mostra</h2>
+      <ul>
+        <li><strong>Ticket médio:</strong> quanto o cliente gasta, em média, em cada compra.</li>
+        <li><strong>Faturamento por mês:</strong> quanto a loja vendeu em cada mês.</li>
+        <li><strong>Top 10 produtos:</strong> os 10 produtos que mais faturaram no período.</li>
+        <li><strong>Filtro por produto:</strong> escolhendo um produto no menu, o gráfico por mês e o ticket médio passam a mostrar só ele, e ele fica destacado no top 10. "Todos" volta para o geral.</li>
+      </ul>
+    </section>
+
+    <!-- filtro_produto.html é gerado pelo filtro.py -->
+    <section>
+      <h2>Dashboard interativo</h2>
+      <p>Use o menu no topo do dashboard para escolher um produto.</p>
+      <iframe class="dashboard" src="filtro_produto.html" title="Dashboard de vendas com filtro por produto"></iframe>
+    </section>
+
+    <section>
+      <h2>Filtro funcionando</h2>
+      <img class="imagem" src="filtro_funcionando.gif" loading="lazy"
+           alt="Animação do dashboard trocando o filtro entre Todos, Pão de queijo, Cachaça, Queijo minas frescal e Doce de leite. O gráfico por mês e o ticket médio mudam a cada produto.">
+    </section>
+
+    <section>
+      <h2>Prints</h2>
+      <div class="prints">
+        <figure>
+          <img class="imagem" src="print_filtro_todos.png" loading="lazy"
+               alt="Dashboard com o filtro em Todos: ticket médio de R$ 44,39, faturamento por mês e top 10 produtos.">
+          <figcaption>Filtro em "Todos"</figcaption>
+        </figure>
+        <figure>
+          <img class="imagem" src="print_filtro_pao_de_queijo.png" loading="lazy"
+               alt="Dashboard filtrado por pão de queijo: ticket médio de R$ 47,65, faturamento do produto por mês e pão de queijo destacado no top 10.">
+          <figcaption>Filtro em "Pão de queijo"</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Código e arquivos</h2>
+      <ul>
+        <li>
+          Notebook com o tratamento dos dados e o gráfico de faturamento:
+          <a href="https://github.com/Linked-Informatica-Junior/trainees-2026-2/blob/main/produtos/dashboard/demo/dashboard_vendas.ipynb">ver no GitHub</a>
+          ou
+          <a href="https://colab.research.google.com/github/Linked-Informatica-Junior/trainees-2026-2/blob/main/produtos/dashboard/demo/dashboard_vendas.ipynb">abrir no Colab</a>
+        </li>
+        <li>
+          Código do filtro:
+          <a href="https://github.com/Linked-Informatica-Junior/trainees-2026-2/blob/main/produtos/dashboard/demo/filtro.py">filtro.py</a>
+        </li>
+        <li>
+          Gráfico de faturamento exportado do notebook:
+          <a href="grafico_faturamento_mensal.html">grafico_faturamento_mensal.html</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Volta para a página do produto -->
+    <p><a href="../index.html">Voltar para a página do produto</a></p>
+
+  </main>
 
 </body>
 </html>
