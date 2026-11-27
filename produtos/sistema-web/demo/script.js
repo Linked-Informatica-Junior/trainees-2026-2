@@ -2,7 +2,7 @@ const form = document.querySelector("#form-agendamento");
 const lista = document.querySelector("#lista-agendamentos");
 const mensagemVazia = document.querySelector("#lista-vazia");
 const avisoHorario = document.querySelector("#aviso-horario");
-const agendamentos = [];
+const agendamentos = JSON.parse(localStorage.getItem("agendamentos")) || [];
 const erronome = document.getElementById("erro-nome");
 const erroservico = document.getElementById("erro-servico");
 const errodata = document.getElementById("erro-data");
@@ -11,6 +11,10 @@ const campoNome = document.getElementById("nome");
 const campoServico = document.getElementById("servico");
 const campoData = document.getElementById("data");
 const campoHorario = document.getElementById("horario");
+
+function salvarAgendamentos() {
+ localStorage.setItem("agendamentos", JSON.stringify(agendamentos));    
+}
 
 function mostrarAgendamentos() {
   lista.replaceChildren();
@@ -35,6 +39,7 @@ function mostrarAgendamentos() {
 
       if (indice >= 0) {
         agendamentos.splice(indice, 1);
+        salvarAgendamentos();
         mostrarAgendamentos();
       }
     });
@@ -121,6 +126,7 @@ form.addEventListener("submit", (evento) => {
     return a.data.localeCompare(b.data) || a.horario.localeCompare(b.horario);
   });
 
+  salvarAgendamentos();
   mostrarAgendamentos();
   form.reset();
 });
@@ -140,3 +146,5 @@ campoData.addEventListener("input", () => {
 campoHorario.addEventListener("input", () => {
   errohorario.innerText = "";
 });
+
+mostrarAgendamentos();

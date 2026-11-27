@@ -1,203 +1,220 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Padaria Grão Dourado</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Padaria Grão Dourado</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
 </head>
 
 <body>
-    <header id="headerMain">
-        <a href="#home" class="logo">
-            Padaria Grão Dourado
-        </a>
+  <header class="header">
+    <div class="cont">
+      <a class="logo" href="index.html">Padaria Grão Dourado</a>
 
-        <nav class="navMenu">
-            <a href="#home">Início</a>
-            <a href="#about">Sobre</a>
-            <a href="#product">Produtos</a>
-            <a href="#fdbks">Depoimentos</a>
-            <a href="#contact">Contato</a>
-        </nav>
-    </header>
-    <main>
-        <section id="home" class="Container">
-            <div class="letterSide">
-                <p>SÃO JOÃO DEL REI</p>
-                <div class="sepPrymary">
-                    <h1>Pão quentinho, do jeito que você lembra</h1>
-                    <p>Fornadas novas durante todo o dia, bolos caseiros e café fresquinho.</p>
-                    <div class="Homebtns">
-                        <a href="#contact" class="primaryBtn">
-                            <span>Fale com a gente</span>
-                        </a>
+      <!-- Botão hambúrguer: aparece no celular -->
+      <button class="menu-button" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
 
-                    </div>
-                </div>
-            </div>
-            <div class="imgHome">
-                <img src="https://images.unsplash.com/photo-1573497620053-ea5300f94f21?auto=format&fit=crop&w=1200&q=80"
-                    alt="Psicoterapia">
-            </div>
+      <!-- Menu de navegação -->
+      <nav class="navMenu" id="navMenu">
+        <a href="#home">Início</a>
+        <a href="#about">Sobre</a>
+        <a href="#product">Produtos</a>
+        <a href="#fdbks">Depoimentos</a>
+        <a href="#contact">Contato</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section id="home" class="Container">
+      <div class="letterSide">
+        <p class="Sjdr">SÃO JOÃO DEL REI</p>
+        <div class="sepPrymary">
+          <h1>Pão quentinho, do jeito que você lembra</h1>
+          <p class="texto">
+            Fornadas novas durante todo o dia, bolos caseiros e café
+            fresquinho.
+          </p>
+          <div class="Homebtns">
+            <a href="#contact" class="primaryBtn">
+              <span>Fale com a gente</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="imgHome">
+        <img
+          src="https://blog.zanottirefrigeracao.com.br/wp-content/uploads/2021/04/diversidade-de-produtos-padaria_2.jpg"
+          alt="Padaria" />
+      </div>
+    </section>
 
-        </section>
+    <section id="about" class="Container">
+      <div class="imgAbt">
+        <img src="https://roldao.com.br/wp-content/uploads/2020/03/Dicas-de-marketing-para-padarias.jpg"
+          alt="sobre nós" />
+      </div>
+      <div class="textServ">
+        <h1>Sobre nós</h1>
+        <p class="texto">
+          Há mais de 20 anos assamos pães e bolos com receitas de família,
+          ingredientes frescos e muito carinho pela nossa cidade.
+        </p>
+      </div>
+    </section>
 
-        <section id="services" class="Container">
-            <div class="imgAbt">
-                <img src="https://images.unsplash.com/photo-1573497620053-ea5300f94f21?auto=format&fit=crop&w=1200&q=80"
-                    alt="Psicoterapia">
-            </div>
-            <div class="textServ">
-                <h1>Sobre nós</h1>
-                <p>
-                    Há mais de 20 anos assamos pães e bolos com receitas de família, ingredientes frescos e muito
-                    carinho pela nossa cidade.
-                </p>
-            </div>
-        </section>
+    <section id="product" class="Container">
+      <div class="headerTime">
+        <h1>Nossos produtos</h1>
+      </div>
+      <div class="cardTime">
+        <img
+          src="https://www.otempo.com.br/adobe/dynamicmedia/deliver/dm-aid--6b8ea51e-46dc-4e85-bcde-1ff21f952a6d/brasil-pao-frances-pao-de-sal-dieta-perder-peso-1712098526.jpg?preferwebp=true&quality=90&width=1920&height=1080"
+          alt="Pão francês" />
+        <div class="descr">
+          <p><strong>Pão francês</strong></p>
+          <p>R$ 0,90 a unidade</p>
+        </div>
+      </div>
 
-        <section id="time" class="Container flores-bg">
-            <div class="headerTime">
-                <h1>Nossos produtos</h1>
-            </div>
-            <div class="cardTime">
-                <img src="https://images.unsplash.com/photo-1573497620053-ea5300f94f21?auto=format&fit=crop&w=1200&q=80"
-                    alt="Psicoterapia">
-                <div class="descr">
-                    <p><strong>Pão francês</strong></p>
-                    <p>R$ 0,90 a unidade</p>
-                </div>
-            </div>
+      <div class="cardTime">
+        <img src="https://www.cozinhaaz.com/wp-content/uploads/2020/01/bolo-de-fuba-2.jpg" alt="Bolo de fubá" />
+        <div class="descr">
+          <p><strong>Bolo de fubá</strong></p>
+          <p>R$ 28,00 a unidade</p>
+        </div>
+      </div>
 
-            <div class="cardTime">
-                <img src="https://images.unsplash.com/photo-1573497620053-ea5300f94f21?auto=format&fit=crop&w=1200&q=80"
-                    alt="Psicoterapia">
-                <div class="descr">
-                    <p><strong>Bolo de fubá</strong></p>
-                    <p>R$ 28,00 a unidade</p>
-                </div>
-            </div>
+      <div class="cardTime">
+        <img src="https://tudodelicious.com/wp-content/uploads/2025/09/Sonho-de-Padaria-1024x1024.jpg"
+          alt="Sonho recheado" />
+        <div class="descr">
+          <p><strong>Sonho Recheado</strong></p>
+          <p>R$ 6,00 a unidade</p>
+        </div>
+      </div>
 
-            <div class="cardTime">
-                <img src="https://images.unsplash.com/photo-1573497620053-ea5300f94f21?auto=format&fit=crop&w=1200&q=80"
-                    alt="Psicoterapia">
-                <div class="descr">
-                    <p><strong>Sonho cecheado</strong></p>
-                    <p>R$ 6,00 a unidade</p>
-                </div>
-            </div>
+      <div class="cardTime">
+        <img src="https://meridiano.com.br/wp-content/uploads/2014/02/e242c57f9b75666e53553fc809b9443b-jpg.webp"
+          alt="Café" />
+        <div class="descr">
+          <p><strong>Café coado</strong></p>
+          <p>R$ 5,00 a unidade</p>
+        </div>
+      </div>
+    </section>
 
-            <div class="cardTime">
-                <img src="https://images.unsplash.com/photo-1573497620053-ea5300f94f21?auto=format&fit=crop&w=1200&q=80"
-                    alt="Psicoterapia">
-                <div class="descr">
-                    <p><strong>Café coado</strong></p>
-                    <p>R$ 5,00 a unidade</p>
-                </div>
-            </div>
-        </section>
+    <section id="fdbks" class="Container">
+      <h1>O que dizem nossos clientes</h1>
+      <div class="list">
 
-        <section id="fdbks" class="Container">
-            
-            <!-- A maioria das classes dessa seção ainda não estão definidas pois aqui é o carrossel -->
-            <div class="list">
-                <h1>O que dizem nossos clientes</h1>
-                <div class="item active1">
-                    <div class="content">
-                        <p class="fdbkClient">"O melhor pão de São João del-Rei! Passo todo dia de manhã e nunca me
-                            decepciono."</p>
-                        <p class="description">Maria Souza • cliente desde 2015</p>
-                    </div>
-                </div>
+        <div class="item active1">
+          <div class="content">
+            <p class="fdbkClient">
+              "O melhor pão de São João del-Rei! Passo todo dia de manhã e
+              nunca me decepciono."
+            </p>
+            <p class="description">Maria Souza • cliente desde 2015</p>
+          </div>
+        </div>
 
-                <div class="item">
-                    <div class="content">
-                        <p class="fdbkClient">"O melhor pão de São João del-Rei! Passo todo dia de manhã e nunca me
-                            decepciono."</p>
-                        <p class="description">Maria Souza • cliente desde 2015</p>
-                    </div>
-                </div>
+        <div class="item">
+          <div class="content">
+            <p class="fdbkClient">
+              "O bolo de fubá que compro desde os meus 20 anos serve a minha família inteira, super recomendo!!."
+            </p>
+            <p class="description">Jorge Amado • cliente desde 2019</p>
+          </div>
+        </div>
 
-                <div class="item">
-                    <div class="content">
-                        <p class="fdbkClient">"O melhor pão de São João del-Rei! Passo todo dia de manhã e nunca me
-                            decepciono."</p>
-                        <p class="description">Maria Souza • cliente desde 2015</p>
-                    </div>
+        <div class="item">
+          <div class="content">
+            <p class="fdbkClient">
+              "Esse café me lembra o café que minha avó fazia, me trás um gosto de infância danado."
+            </p>
+            <p class="description">Cleusa Aparecida • cliente desde 2017</p>
+          </div>
+        </div>
 
-                </div>
-            </div>
+        <div class="arrows">
+          <button class="arrows-btn" id="prev">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+              class="bi bi-chevron-compact-left" viewBox="0 0 16 16">
+              <path fill-rule="evenodd"
+                d="M9.224 1.553a.5.5 0 0 1 .223.67L6.56 8l2.888 5.776a.5.5 0 1 1-.894.448l-3-6a.5.5 0 0 1 0-.448l3-6a.5.5 0 0 1 .67-.223" />
+            </svg>
+          </button>
+          <button class="arrows-btn" id="next">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+              class="bi bi-chevron-compact-right" viewBox="0 0 16 16">
+              <path fill-rule="evenodd"
+                d="M6.776 1.553a.5.5 0 0 1 .671.223l3 6a.5.5 0 0 1 0 .448l-3 6a.5.5 0 1 1-.894-.448L9.44 8 6.553 2.224a.5.5 0 0 1 .223-.671" />
+            </svg>
+          </button>
+        </div>
 
-            <div class="arrows">
-                <button class="arrows-btn" id="prev">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
-                        class="bi bi-chevron-compact-left" viewBox="0 0 16 16">
-                        <path fill-rule="evenodd"
-                            d="M9.224 1.553a.5.5 0 0 1 .223.67L6.56 8l2.888 5.776a.5.5 0 1 1-.894.448l-3-6a.5.5 0 0 1 0-.448l3-6a.5.5 0 0 1 .67-.223" />
-                    </svg>
-                </button>
-                <button class="arrows-btn" id="next">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
-                        class="bi bi-chevron-compact-right" viewBox="0 0 16 16">
-                        <path fill-rule="evenodd"
-                            d="M6.776 1.553a.5.5 0 0 1 .671.223l3 6a.5.5 0 0 1 0 .448l-3 6a.5.5 0 1 1-.894-.448L9.44 8 6.553 2.224a.5.5 0 0 1 .223-.671" />
-                    </svg>
-                </button>
-            </div>
-            
-            <div class="indicators">
-                <button class="dot active" data-index="0"></button>
-                <button class="dot" data-index="1"></button>
-                <button class="dot" data-index="2"></button>
-            </div>
+      </div>
 
-        </section>
 
-        <section id="contact" class="Container flores-bg">
-            <div>
-                <h1>Fale com a gente</h1>
-                <p>Preencha o formulário e continuamos a conversa pelo WhatsApp.</p>
-                <p>Rua Exemplo 123 • Centro</p>
-                <p>São João del-Rei • MG</p>
-                Seg a Sáb, 6h ás 19h
-            </div>
 
-            <form action="#" class="formContact">
-                <label for="name">Nome</label>
-                <div class="boxForm">
-                    <input type="text" id="name" name="name" placeholder="Seu nome" required>
-                </div>
+      <div class="indicators">
+        <button class="dot active" data-index="0"></button>
+        <button class="dot" data-index="1"></button>
+        <button class="dot" data-index="2"></button>
+      </div>
+    </section>
 
-                <label for="email">Email</label>
-                <div class="boxForm">
-                    <input type="email" id="email" name="email" placeholder="voce@email.com" required>
-                </div>
+    <section id="contact" class="Container flores-bg">
+      <div>
+        <h1>Fale com a gente</h1>
+        <p>Preencha o formulário e continuamos a conversa pelo WhatsApp.</p>
+        <p>Rua Exemplo 123 • Centro</p>
+        <p>São João del-Rei • MG</p>
+        Seg a Sáb, 6h ás 19h
+      </div>
 
-                <label for="tel">Telefone</label>
-                <div class="boxForm">
-                    <input type="tel" id="tel" name="tel" placeholder="(32) 90000-0000" required>
-                </div>
+      <form action="#" class="formContact" novalidate>
+        <label for="name">Nome</label>
+        <div class="boxForm">
+          <input type="text" id="name" name="name" placeholder="Seu nome" required />
+          <span class="error-msg"></span>
+        </div>
 
-                <label for="msg">Mensagem</label>
-                <div class="boxForm">
-                    <textarea name="msg" id="msg" placeholder="Escreva sua mensagem..." rows="4"></textarea>
-                </div>
+        <label for="email">Email</label>
+        <div class="boxForm">
+          <input type="email" id="email" name="email" placeholder="voce@email.com" required />
+          <span class="error-msg"></span>
+        </div>
 
-                <button type="submit" class="secondaryBtn">
-                    <span>Enviar pelo WhatsApp</span>
-                </button>
-            </form>
-        </section>
-        <footer>
-            <p>&copy; Padaria Grão Dourado • São João del-Rei</p>
-        </footer>
-    </main>
-    <script src="scrypt.js"></script>
+        <label for="tel">Telefone</label>
+        <div class="boxForm">
+          <input type="tel" id="tel" name="tel" placeholder="(32) 90000-0000" required />
+          <span class="error-msg"></span>
+        </div>
+
+        <label for="msg">Mensagem</label>
+        <div class="boxForm">
+          <textarea name="msg" id="msg" placeholder="Escreva sua mensagem..." rows="4"></textarea>
+          <span class="error-msg"></span>
+        </div>
+
+        <button type="submit" class="secondaryBtn">
+          <span>Enviar pelo WhatsApp</span>
+        </button>
+      </form>
+    </section>
+    <footer>
+      <p>&copy; Padaria Grão Dourado • São João del-Rei</p>
+    </footer>
+  </main>
+  <script src="script.js"></script>
 </body>
 
 </html>
