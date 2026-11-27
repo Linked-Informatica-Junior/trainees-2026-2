@@ -853,8 +853,13 @@ footer p {
     max-width: none;
     padding: 0;
     gap: 0;
+    transition:
+      transform 0.3s ease;
   }
-
+  .cardTime:hover{
+    transform: scale(1.025);
+    cursor: pointer;
+  }
   .cardTime img {
     height: 190px;
   }
