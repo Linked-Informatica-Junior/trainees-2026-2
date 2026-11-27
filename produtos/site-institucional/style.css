@@ -1,0 +1,12 @@
+/* Ajustes de leitura só da página do Grupo 1 (Site institucional / Landing page).
+   O CSS geral (css/style.css) continua valendo; aqui só complementamos. */
+
+/* No computador, o texto ocupava a largura toda (umas 130 letras por linha),
+   o que cansa a leitura. Limitamos cada linha a cerca de 75 letras.
+   No celular e no tablet a tela já é menor que isso, então nada muda. */
+.topo-produto p,
+.secao p,
+.secao ul,
+.secao ol {
+  max-width: 75ch;
+}
