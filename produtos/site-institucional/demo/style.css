@@ -411,9 +411,13 @@ img {
 #fdbks .list {
   width: 100%;
   max-width: 560px;
+
+  position: relative;
+  overflow: hidden;
+  min-height: 280px;
 }
 
-#fdbks .list h1 {
+#fdbks>h1 {
   font-size: clamp(26px, 6.5vw, 36px);
   font-weight: 700;
   text-align: center;
@@ -422,15 +426,30 @@ img {
   color: var(--branco);
 }
 
-/* Só o card ativo fica visível (aceita .active1 ou .active pro JS futuro) */
+
 #fdbks .item {
-  display: none;
-  margin: 0 44px;
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  width: 100%;
+  padding: 20px 70px;
+
+  opacity: 0;
+  transform: translateX(100%);
+
+  transition:
+    transform 0.7s ease-in-out,
+    opacity 0.7s ease-in-out;
 }
 
-#fdbks .item.active1,
-#fdbks .item.active {
-  display: block;
+#fdbks .item.active1 {
+  opacity: 1;
+  transform: translateX(0);
 }
 
 #fdbks .content {
@@ -457,14 +476,20 @@ img {
 
 #fdbks .arrows {
   position: absolute;
-  top: 56%;
-  left: 50%;
-  width: calc(100% - 24px);
-  max-width: 560px;
-  transform: translate(-50%, -50%);
+
+  top: 50%;
+  left: 0;
+
+  width: 100%;
+
+  transform: translateY(-50%);
+
   display: flex;
   justify-content: space-between;
+  align-items: center;
+
   pointer-events: none;
+  padding: 0 8px;
 }
 
 #fdbks .arrows-btn {
@@ -490,30 +515,46 @@ img {
   background-color: var(--bege);
 }
 
-/* Bolinhas indicadoras */
+/* Bolinhas indicadoras - Carrossel */
 #fdbks .indicators {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
 }
 
 #fdbks .dot {
   width: 10px;
   height: 10px;
   padding: 0;
+
   border: none;
   border-radius: 50%;
+
   background-color: rgba(255, 255, 255, 0.45);
   cursor: pointer;
+
   transition:
-    background-color 0.2s ease,
-    transform 0.2s ease;
+    width 0.35s ease,
+    background-color 0.35s ease,
+    transform 0.35s ease;
 }
 
 #fdbks .dot.active {
+  width: 28px;
+  border-radius: 20px;
+
   background-color: #e6a72e;
+  transform: scale(1.05);
+}
+
+#fdbks .dot:hover {
+  background-color: var(--bege);
   transform: scale(1.15);
+}
+
+#fdbks .dot.active:hover {
+  background-color: #e6a72e;
 }
 
 /* Seção de Contato */
@@ -524,7 +565,7 @@ img {
   gap: 24px;
 }
 
-#contact > div {
+#contact>div {
   width: 100%;
   max-width: 560px;
   color: var(--marrom-claro);
@@ -532,7 +573,7 @@ img {
   line-height: 1.5;
 }
 
-#contact > div h1 {
+#contact>div h1 {
   font-size: clamp(28px, 7vw, 36px);
   font-weight: 700;
   line-height: 1.15;
@@ -540,7 +581,7 @@ img {
   color: var(--titulo);
 }
 
-#contact > div p {
+#contact>div p {
   margin: 0 0 4px;
 }
 
@@ -603,6 +644,7 @@ img {
 .boxForm .input-error {
   border-color: #d93025;
 }
+
 .error-msg {
   display: block;
   margin-top: 6px;
@@ -689,6 +731,7 @@ footer p {
 
   .navMenu a {
     font-size: 16px;
+    color: black;
   }
 
   .navMenu.active {
@@ -824,15 +867,12 @@ footer p {
 
   #fdbks .list {
     max-width: 960px;
+    min-height: 300px;
   }
 
-  #fdbks .list h1 {
+  #fdbks>h1 {
     font-size: 38px;
     margin-bottom: 32px;
-  }
-
-  #fdbks .item {
-    margin: 0 64px;
   }
 
   #fdbks .content {
@@ -867,18 +907,18 @@ footer p {
     padding: 80px 6%;
   }
 
-  #contact > div {
+  #contact>div {
     flex: 1;
     max-width: 480px;
     font-size: 16px;
   }
 
-  #contact > div h1 {
+  #contact>div h1 {
     font-size: 38px;
     margin-bottom: 16px;
   }
 
-  #contact > div p:first-of-type {
+  #contact>div p:first-of-type {
     margin-bottom: 20px;
   }
 
