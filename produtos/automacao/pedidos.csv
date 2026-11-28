@@ -1,0 +1,301 @@
+﻿id_pedido,data,cliente,produto,quantidade,valor_unitario
+1,03/11/2026,Oficina Mecânica Três Irmãos,Marmita vegetariana,4,21.00
+2,03/11/2026,Auto Peças Estrela,Marmita de frango grelhado,3,22.00
+3,03/11/2026,Clínica Vida Plena,Pudim de leite,6,9.00
+4,03/11/2026,Farmácia Central,Marmita fit de tilápia,1,28.00
+5,03/11/2026,Agência Mineira de Marketing,Marmita fit de tilápia,7,28.00
+6,03/11/2026,Construtora Pedra Alta,Marmita de frango grelhado,11,22.00
+7,03/11/2026,Construtora Pedra Alta,Marmita de strogonoff de frango,13,24.00
+8,03/11/2026,Clínica Vida Plena,Suco natural (300 ml),6,7.00
+9,03/11/2026,Colégio Novo Horizonte,Marmita de bife acebolado,5,25.00
+10,03/11/2026,Transportadora Rio das Mortes,Marmita de strogonoff de frango,9,24.00
+11,03/11/2026,Construtora Pedra Alta,Marmita fit de tilápia,13,28.00
+12,03/11/2026,Cartório do 2º Ofício,Marmita de bife acebolado,4,25.00
+13,03/11/2026,Auto Peças Estrela,Pudim de leite,2,9.00
+14,03/11/2026,Escritório Contábil Andrade,Marmita de feijoada,5,27.00
+15,03/11/2026,Escritório Contábil Andrade,Marmita fit de tilápia,8,28.00
+16,03/11/2026,Agência Mineira de Marketing,Marmita de frango grelhado,7,22.00
+17,03/11/2026,Advocacia Borges & Lima,Marmita de feijoada,4,27.00
+18,03/11/2026,Construtora Pedra Alta,Suco natural (300 ml),9,7.00
+19,03/11/2026,Imobiliária Vertentes,Marmita de bife acebolado,3,25.00
+20,03/11/2026,Construtora Pedra Alta,Refrigerante Lata,11,6.00
+21,03/11/2026,Clínica Vida Plena,Suco natural (300 ml),8,7.00
+22,03/11/2026,Colégio Novo Horizonte,Mousse de maracujá,4,8.00
+23,03/11/2026,Advocacia Borges & Lima,Marmita de bife acebolado,1,25.00
+24,03/11/2026,Escritório Contábil Andrade,Marmita de feijoada,5,27.00
+25,03/11/2026,Clínica Vida Plena,Marmita de frango grelhado,6,22.00
+26,03/11/2026,Colégio Novo Horizonte,Marmita de frango grelhado,-2,22.00
+27,03/11/2026,Colégio Novo Horizonte,Marmita de bife acebolado,10,25.00
+28,03/11/2026,Auto Peças Estrela,Marmita de bife acebolado,2,25.00
+29,03/11/2026,Construtora Pedra Alta,Suco natural (300 ml),11,7.00
+30,03/11/2026,Cartório do 2º Ofício,Marmita de bife acebolado,7,25.00
+31,03/11/2026,Cartório do 2º Ofício,Pudim de leite,5,9.00
+32,04/11/2026,Advocacia Borges & Lima,Refrigerante lata,2,6.00
+33,04/11/2026,Auto Peças Estrela,MARMITA DE STROGONOFF DE FRANGO,5,24.00
+34,04/11/2026,Farmácia Central,Refrigerante lata,4,6.00
+35,04/11/2026,,Marmita de frango grelhado,8,22.00
+36,04/11/2026,Escritório Contábil Andrade,Marmita de feijoada,7,27.00
+37,04/11/2026,Auto Peças Estrela,Marmita de frango grelhado,3,22.00
+38,04/11/2026,Escritório Contábil Andrade,Marmita de bife acebolado,10,25.00
+39,04/11/2026,Escritório Contábil Andrade,Marmita de frango grelhado,8,22.00
+40,04/11/2026,Auto Peças Estrela,Marmita de feijoada,2,27.00
+41,04/11/2026,Advocacia Borges & Lima,Marmita de feijoada,8,27.00
+42,04/11/2026,Escritório Contábil Andrade,Marmita de frango grelhado,11,22.00
+43,04/11/2026,Imobiliária Vertentes,refrigerante lata ,2,6.00
+44,04/11/2026,Escritório Contábil Andrade,Marmita de bife acebolado,6,25.00
+45,04/11/2026,Auto Peças Estrela,Marmita fit de tilápia,5,28.00
+46,04/11/2026,Clínica Odontológica Sorriso,Refrigerante lata,1,6.00
+47,04/11/2026,Agência Mineira de Marketing,Refrigerante lata,3,6.00
+48,04/11/2026,Escritório Contábil Andrade,MARMITA VEGETARIANA,11,21.00
+49,04/11/2026,Escritório Contábil Andrade,Marmita de frango grelhado,11,22.00
+50,04/11/2026,Construtora Pedra Alta,Marmita fit de tilápia,15,28.00
+51,04/11/2026,Clínica Vida Plena,Marmita de bife acebolado,5,25.00
+52,04/11/2026,Auto Peças Estrela,Marmita de frango grelhado,3,22.00
+53,04/11/2026,Cartório do 2º Ofício,Suco natural (300 ml),3,7.00
+54,04/11/2026,Escritório Contábil Andrade,refrigerante lata ,6,6.00
+55,04/11/2026,Clínica Vida Plena,Refrigerante lata,6,6.00
+56,04/11/2026,Móveis Tradição,Marmita de frango grelhado,5,22.00
+57,04/11/2026,Agência Mineira de Marketing,Suco natural (300 ml),4,7.00
+58,04/11/2026,Transportadora Rio das Mortes,Suco natural (300 ml),9,7.00
+59,04/11/2026,Advocacia Borges & Lima,suco natural (300 ml) ,4,7.00
+60,04/11/2026,Farmácia Central,Marmita De Bife Acebolado,2,25.00
+61,04/11/2026,Construtora Pedra Alta,Marmita de strogonoff de frango,15,24.00
+62,04/11/2026,Escritório Contábil Andrade,Marmita de bife acebolado,6,25.00
+63,04/11/2026,Agência Mineira de Marketing,Marmita de bife acebolado,6,25.00
+64,05/11/2026,Imobiliária Vertentes,Marmita de strogonoff de frango,5,24.00
+65,05/11/2026,Colégio Novo Horizonte,Suco natural (300 ml),5,7.00
+66,05/11/2026,Advocacia Borges & Lima,Refrigerante lata,4,6.00
+67,05/11/2026,Construtora Pedra Alta,Suco natural (300 ml),9,7.00
+68,semana passada,Clínica Vida Plena,Marmita vegetariana,9,21.00
+69,05/11/2026,Clínica Vida Plena,Marmita de strogonoff de frango,8,24.00
+70,05/11/2026,Escritório Contábil Andrade,Marmita de bife acebolado,10,25.00
+71,05/11/2026,Clínica Vida Plena,Refrigerante lata,6,6.00
+72,05/11/2026,Agência Mineira de Marketing,Marmita de frango grelhado,4,22.00
+73,05/11/2026,Escritório Contábil Andrade,Marmita de feijoada,11,27.00
+74,05/11/2026,Agência Mineira de Marketing,Refrigerante lata,3,6.00
+75,05/11/2026,Clínica Odontológica Sorriso,Marmita de feijoada,4,27.00
+76,05/11/2026,Cartório do 2º Ofício,Pudim de leite,3,9.00
+77,05/11/2026,Escritório Contábil Andrade,Suco natural (300 ml),7,7.00
+78,05/11/2026,Escritório Contábil Andrade,Marmita de strogonoff de frango,8,24.00
+79,05/11/2026,Escritório Contábil Andrade,Marmita de frango grelhado,6,22.00
+80,05/11/2026,Clínica Odontológica Sorriso,Marmita vegetariana,5,21.00
+81,05/11/2026,Transportadora Rio das Mortes,Suco natural (300 ml),7,7.00
+82,05/11/2026,Clínica Vida Plena,Marmita de bife acebolado,10,25.00
+83,05/11/2026,Agência Mineira de Marketing,marmita de feijoada ,2,27.00
+84,05/11/2026,Escritório Contábil Andrade,Marmita vegetariana,10,21.00
+85,05/11/2026,Clínica Vida Plena,Marmita de strogonoff de frango,7,24.00
+86,05/11/2026,Cartório do 2º Ofício,Mousse de maracujá,1,8.00
+87,05/11/2026,Advocacia Borges & Lima,Marmita vegetariana,6,21.00
+88,05/11/2026,Farmácia Central,marmita de frango grelhado ,1,22.00
+89,05/11/2026,Construtora Pedra Alta,Marmita fit de tilápia,13,28.00
+90,05/11/2026,Clínica Vida Plena,Marmita de feijoada,5,27.00
+91,05/11/2026,Construtora Pedra Alta,Marmita vegetariana,16,21.00
+92,05/11/2026,Clínica Odontológica Sorriso,Suco natural (300 ml),1,7.00
+93,05/11/2026,Oficina Mecânica Três Irmãos,Marmita de strogonoff de frango,2,24.00
+94,05/11/2026,Clínica Vida Plena,Marmita de feijoada,10,27.00
+95,31/11/2026,Construtora Pedra Alta,Marmita de strogonoff de frango,13,24.00
+96,05/11/2026,Transportadora Rio das Mortes,Marmita de strogonoff de frango,11,24.00
+97,05/11/2026,Farmácia Central,Marmita de frango grelhado,2,22.00
+98,06/11/2026,Advocacia Borges & Lima,Pudim De Leite,2,9.00
+99,06/11/2026,Construtora Pedra Alta,Marmita de bife acebolado,11,25.00
+100,06/11/2026,Clínica Odontológica Sorriso,Marmita de strogonoff de frango,3,24.00
+101,06/11/2026,Clínica Vida Plena,Marmita de strogonoff de frango,5,24.00
+102,06/11/2026,Cartório do 2º Ofício,Pudim de leite,5,9.00
+103,06/11/2026,Escritório Contábil Andrade,Suco natural (300 ml),3,7.00
+104,06/11/2026,Escritório Contábil Andrade,Marmita fit de tilápia,10,28.00
+105,06/11/2026,Transportadora Rio das Mortes,Marmita de bife acebolado,8,25.00
+106,06/11/2026,Transportadora Rio das Mortes,Pudim de leite,7,9.00
+107,06/11/2026,Auto Peças Estrela,Marmita de bife acebolado,4,25.00
+108,06/11/2026,Clínica Odontológica Sorriso,Marmita de strogonoff de frango,3,24.00
+109,06/11/2026,Farmácia Central,Marmita de bife acebolado,5,25.00
+110,06/11/2026,Construtora Pedra Alta,Marmita Fit De Tilápia,16,28.00
+111,06/11/2026,Agência Mineira de Marketing,Marmita de frango grelhado,5,22.00
+112,06/11/2026,Móveis Tradição,Marmita De Strogonoff De Frango,2,24.00
+113,06/11/2026,Imobiliária Vertentes,Marmita de feijoada,2,27.00
+114,06/11/2026,Imobiliária Vertentes,Marmita Fit De Tilápia,5,28.00
+115,06/11/2026,Construtora Pedra Alta,Marmita fit de tilápia,16,28.00
+116,06/11/2026,Advocacia Borges & Lima,Marmita de strogonoff de frango,8,24.00
+117,06/11/2026,Escritório Contábil Andrade,Marmita de strogonoff de frango,7,24.00
+118,06/11/2026,Escritório Contábil Andrade,Refrigerante lata,4,6.00
+119,06/11/2026,Colégio Novo Horizonte,Suco natural (300 ml),8,
+120,06/11/2026,Cartório do 2º Ofício,Suco natural (300 ml),2,7.00
+121,06/11/2026,Transportadora Rio das Mortes,MOUSSE DE MARACUJÁ,6,8.00
+122,06/11/2026,Construtora Pedra Alta,Marmita de strogonoff de frango,16,24.00
+123,06/11/2026,Construtora Pedra Alta,Suco natural (300 ml),9,7.00
+124,06/11/2026,Escritório Contábil Andrade,Marmita De Frango Grelhado,10,22.00
+125,06/11/2026,Construtora Pedra Alta,Marmita de feijoada,12,27.00
+126,06/11/2026,Auto Peças Estrela,Marmita fit de tilápia,6,28.00
+127,09/11/2026,Escritório Contábil Andrade,Marmita De Frango Grelhado,11,22.00
+128,09/11/2026,Advocacia Borges & Lima,Marmita de feijoada,5,27.00
+129,09/11/2026,Escritório Contábil Andrade,Marmita de bife acebolado,9,25.00
+130,09/11/2026,Escritório Contábil Andrade,Suco natural (300 ml),6,7.00
+131,09/11/2026,Escritório Contábil Andrade,Marmita vegetariana,6,21.00
+132,09/11/2026,Construtora Pedra Alta,Marmita de frango grelhado,16,22.00
+133,09/11/2026,Móveis Tradição,Marmita de strogonoff de frango,4,24.00
+134,09/11/2026,Colégio Novo Horizonte,Marmita de bife acebolado,7,25.00
+135,09/11/2026,Escritório Contábil Andrade,Marmita de frango grelhado,7,22.00
+136,09/11/2026,Clínica Vida Plena,REFRIGERANTE LATA,5,6.00
+137,09/11/2026,Clínica Vida Plena,Marmita de bife acebolado,5,25.00
+138,09/11/2026,Móveis Tradição,Marmita de strogonoff de frango,3,24.00
+139,09/11/2026,Construtora Pedra Alta,Marmita de strogonoff de frango,17,24.00
+140,09/11/2026,,Marmita de frango grelhado,3,22.00
+141,09/11/2026,Escritório Contábil Andrade,Marmita vegetariana,7,21.00
+142,09/11/2026,Clínica Vida Plena,Marmita de strogonoff de frango,9,24.00
+143,29/02/2026,Clínica Vida Plena,Marmita de frango grelhado,3,22.00
+144,09/11/2026,Escritório Contábil Andrade,Marmita de bife acebolado,5,25.00
+145,09/11/2026,Construtora Pedra Alta,Pudim de leite,8,9.00
+146,09/11/2026,Auto Peças Estrela,Refrigerante lata,3,6.00
+147,09/11/2026,Clínica Vida Plena,Marmita de strogonoff de frango,0,24.00
+148,09/11/2026,Auto Peças Estrela,Marmita de bife acebolado,2,25.00
+149,09/11/2026,Construtora Pedra Alta,Suco natural (300 ml),10,7.00
+150,09/11/2026,Escritório Contábil Andrade,Marmita de bife acebolado,8,25.00
+151,10/11/2026,Colégio Novo Horizonte,Marmita de strogonoff de frango,5,24.00
+152,10/11/2026,Transportadora Rio das Mortes,Marmita de strogonoff de frango,11,24.00
+153,10/11/2026,Cartório do 2º Ofício,Marmita De Frango Grelhado,3,22.00
+154,10/11/2026,Construtora Pedra Alta,Marmita fit de tilápia,16,28.00
+155,10/11/2026,Móveis Tradição,Marmita de strogonoff de frango,6,24.00
+156,10/11/2026,Imobiliária Vertentes,Marmita de frango grelhado,7,22.00
+157,10/11/2026,Construtora Pedra Alta,Marmita fit de tilápia,12,28.00
+158,10/11/2026,Advocacia Borges & Lima,Marmita de feijoada,5,27.00
+159,10/11/2026,Advocacia Borges & Lima,Marmita de frango grelhado,-1,22.00
+160,10/11/2026,Clínica Vida Plena,Marmita de frango grelhado,8,22.00
+161,10/11/2026,Advocacia Borges & Lima,Marmita fit de tilápia,6,28.00
+162,10/11/2026,Cartório do 2º Ofício,Pudim de leite,6,9.00
+163,10/11/2026,Escritório Contábil Andrade,Marmita de feijoada,6,
+164,30/02/2026,Advocacia Borges & Lima,Marmita de strogonoff de frango,6,24.00
+165,10/11/2026,Advocacia Borges & Lima,Pudim de leite,2,9.00
+166,10/11/2026,Clínica Vida Plena,Marmita de bife acebolado,4,25.00
+167,10/11/2026,Clínica Vida Plena,Marmita de strogonoff de frango,10,24.00
+168,10/11/2026,Móveis Tradição,Marmita de frango grelhado,4,22.00
+169,31/09/2026,Advocacia Borges & Lima,Marmita de bife acebolado,6,25.00
+170,10/11/2026,Construtora Pedra Alta,Marmita de strogonoff de frango,13,24.00
+171,10/11/2026,Escritório Contábil Andrade,Marmita de frango grelhado,7,22.00
+172,10/11/2026,Auto Peças Estrela,Pudim de leite,4,9.00
+173,11/11/2026,Escritório Contábil Andrade,Marmita de frango grelhado,7,22.00
+174,11/11/2026,Imobiliária Vertentes,Marmita de frango grelhado,0,22.00
+175,11/11/2026,Oficina Mecânica Três Irmãos,Marmita de frango grelhado,6,22.00
+176,11/11/2026,Clínica Vida Plena,Marmita de frango grelhado,7,22.00
+177,11/11/2026,Auto Peças Estrela,Marmita vegetariana,2,21.00
+178,11/11/2026,Escritório Contábil Andrade,Marmita de frango grelhado,8,22.00
+179,11/11/2026,Construtora Pedra Alta,Pudim de leite,12,9.00
+180,11/11/2026,Transportadora Rio das Mortes,Marmita de bife acebolado,9,25.00
+181,11/11/2026,Clínica Vida Plena,Refrigerante lata,6,6.00
+182,11/11/2026,Construtora Pedra Alta,Pudim de leite,11,
+183,11/11/2026,Clínica Vida Plena,Marmita de frango grelhado,7,22.00
+184,11/11/2026,Escritório Contábil Andrade,Marmita de frango grelhado,10,22.00
+185,11/11/2026,Construtora Pedra Alta,Marmita de strogonoff de frango,12,24.00
+186,11/11/2026,Clínica Odontológica Sorriso,Marmita vegetariana,7,21.00
+187,11/11/2026,Advocacia Borges & Lima,Marmita de strogonoff de frango,2,24.00
+188,a combinar,Escritório Contábil Andrade,Marmita de bife acebolado,10,25.00
+189,11/11/2026,Advocacia Borges & Lima,Marmita de strogonoff de frango,5,24.00
+190,11/11/2026,Móveis Tradição,Suco natural (300 ml),4,
+191,11/11/2026,Construtora Pedra Alta,marmita de frango grelhado ,15,22.00
+192,11/11/2026,Imobiliária Vertentes,Marmita de feijoada,2,27.00
+193,11/11/2026,Construtora Pedra Alta,suco natural (300 ml) ,10,7.00
+194,11/11/2026,Móveis Tradição,Pudim de leite,4,9.00
+195,11/11/2026,Imobiliária Vertentes,Marmita de frango grelhado,4,22.00
+196,11/11/2026,Oficina Mecânica Três Irmãos,Marmita de strogonoff de frango,3,24.00
+197,11/11/2026,Transportadora Rio das Mortes,Pudim de leite,6,
+198,11/11/2026,Escritório Contábil Andrade,Marmita de frango grelhado,7,22.00
+199,12/11/2026,Construtora Pedra Alta,Marmita de bife acebolado,15,25.00
+200,12/11/2026,Clínica Odontológica Sorriso,Marmita de frango grelhado,2,22.00
+201,12/11/2026,Escritório Contábil Andrade,MARMITA DE BIFE ACEBOLADO,4,25.00
+202,12/11/2026,Escritório Contábil Andrade,Marmita fit de tilápia,9,28.00
+203,12/11/2026,Colégio Novo Horizonte,Marmita de bife acebolado,8,25.00
+204,12/11/2026,Escritório Contábil Andrade,Marmita vegetariana,9,21.00
+205,12/11/2026,Clínica Odontológica Sorriso,Marmita vegetariana,4,21.00
+206,12/11/2026,Escritório Contábil Andrade,Marmita de frango grelhado,9,22.00
+207,12/11/2026,Transportadora Rio das Mortes,Suco natural (300 ml),9,7.00
+208,12/11/2026,Móveis Tradição,Marmita de bife acebolado,4,25.00
+209,12/11/2026,Escritório Contábil Andrade,Marmita de frango grelhado,3,22.00
+210,12/11/2026,Cartório do 2º Ofício,Marmita de frango grelhado,5,22.00
+211,12/11/2026,Clínica Vida Plena,Marmita fit de tilápia,6,28.00
+212,12/11/2026,Escritório Contábil Andrade,Marmita de feijoada,7,27.00
+213,ontem,Imobiliária Vertentes,Suco natural (300 ml),4,7.00
+214,12/11/2026,Transportadora Rio das Mortes,Marmita fit de tilápia,14,28.00
+215,12/11/2026,Agência Mineira de Marketing,Marmita vegetariana,2,21.00
+216,12/11/2026,Advocacia Borges & Lima,Marmita de bife acebolado,6,25.00
+217,12/11/2026,Escritório Contábil Andrade,Marmita de frango grelhado,8,22.00
+218,12/11/2026,,Marmita de strogonoff de frango,2,24.00
+219,12/11/2026,Transportadora Rio das Mortes,Marmita de frango grelhado,12,22.00
+220,12/11/2026,Escritório Contábil Andrade,Marmita de feijoada,6,27.00
+221,12/11/2026,Oficina Mecânica Três Irmãos,Marmita de strogonoff de frango,1,24.00
+222,12/11/2026,Escritório Contábil Andrade,Marmita de bife acebolado,9,25.00
+223,12/11/2026,Transportadora Rio das Mortes,Suco natural (300 ml),9,7.00
+224,12/11/2026,Colégio Novo Horizonte,Marmita de bife acebolado,11,25.00
+225,12/11/2026,Agência Mineira de Marketing,Marmita de bife acebolado,9,25.00
+226,12/11/2026,Farmácia Central,Marmita de strogonoff de frango,1,24.00
+227,12/11/2026,Oficina Mecânica Três Irmãos,Mousse de maracujá,3,8.00
+228,12/11/2026,Clínica Vida Plena,Marmita de frango grelhado,10,22.00
+229,12/11/2026,Advocacia Borges & Lima,Suco natural (300 ml),5,7.00
+230,12/11/2026,Clínica Vida Plena,Marmita de bife acebolado,7,25.00
+231,12/11/2026,Clínica Vida Plena,Marmita de strogonoff de frango,10,24.00
+232,12/11/2026,Transportadora Rio das Mortes,Marmita de strogonoff de frango,9,24.00
+233,12/11/2026,Auto Peças Estrela,Marmita de frango grelhado,4,22.00
+234,12/11/2026,Agência Mineira de Marketing,Pudim de leite,3,9.00
+235,12/11/2026,Escritório Contábil Andrade,Suco natural (300 ml),4,7.00
+236,12/11/2026,Construtora Pedra Alta,Marmita vegetariana,14,21.00
+237,12/11/2026,Transportadora Rio das Mortes,Marmita de bife acebolado,10,25.00
+238,12/11/2026,Móveis Tradição,Marmita fit de tilápia,1,28.00
+239,12/11/2026,Agência Mineira de Marketing,Marmita de frango grelhado,3,22.00
+240,12/11/2026,Advocacia Borges & Lima,Marmita de strogonoff de frango,7,24.00
+241,12/11/2026,Cartório do 2º Ofício,MARMITA DE FEIJOADA,5,27.00
+242,13/11/2026,Construtora Pedra Alta,Marmita fit de tilápia,11,28.00
+243,13/11/2026,Clínica Vida Plena,Marmita fit de tilápia,9,28.00
+244,13/11/2026,Clínica Odontológica Sorriso,Marmita fit de tilápia,2,28.00
+245,13/11/2026,Transportadora Rio das Mortes,Marmita fit de tilápia,8,28.00
+246,13/11/2026,Imobiliária Vertentes,Marmita de bife acebolado,2,25.00
+247,13/11/2026,Auto Peças Estrela,Marmita vegetariana,5,21.00
+248,13/11/2026,Construtora Pedra Alta,Marmita de strogonoff de frango,15,24.00
+249,13/11/2026,Construtora Pedra Alta,Refrigerante lata,9,6.00
+250,13/11/2026,Escritório Contábil Andrade,Refrigerante lata,7,6.00
+251,13/11/2026,Móveis Tradição,Marmita de frango grelhado,1,22.00
+252,13/11/2026,Transportadora Rio das Mortes,Mousse de maracuja,4,8.00
+253,13/11/2026,Clínica Vida Plena,Pudim de leite,4,9.00
+254,13/11/2026,Construtora Pedra Alta,Marmita vegetariana,17,21.00
+255,13/11/2026,,Marmita de bife acebolado,13,25.00
+256,13/11/2026,Escritório Contábil Andrade,Marmita de frango grelhado,7,22.00
+257,13/11/2026,Transportadora Rio das Mortes,Marmita de feijoada,7,27.00
+258,13/11/2026,Clínica Vida Plena,Marmita vegetariana,3,21.00
+259,13/11/2026,Clínica Vida Plena,Marmita de strogonoff de frango,6,24.00
+260,13/11/2026,Advocacia Borges & Lima,Marmita de strogonoff de frango,2,24.00
+261,32/11/2026,Cartório do 2º Ofício,Marmita de feijoada,1,27.00
+262,13/11/2026,Escritório Contábil Andrade,Marmita de bife acebolado,9,25.00
+263,13/11/2026,Construtora Pedra Alta,Marmita de frango grelhado,18,22.00
+264,13/11/2026,Colégio Novo Horizonte,Marmita de bife acebolado,9,25.00
+265,13/11/2026,Construtora Pedra Alta,Marmita de bife acebolado,13,25.00
+266,16/11/2026,Escritório Contábil Andrade,Marmita de bife acebolado,7,25.00
+267,16/11/2026,Auto Peças Estrela,Refrigerante lata,2,6.00
+268,16/11/2026,Auto Peças Estrela,Suco natural (300 ml),2,7.00
+269,16/11/2026,Advocacia Borges & Lima,Marmita de bife acebolado,4,25.00
+270,16/11/2026,Transportadora Rio das Mortes,Refrigerante lata,7,6.00
+271,16/11/2026,Clínica Odontológica Sorriso,Marmita de bife acebolado,2,25.00
+272,16/11/2026,Imobiliária Vertentes,Marmita de frango grelhado,4,22.00
+273,16/11/2026,Escritório Contábil Andrade,Suco natural (300 ml),6,7.00
+274,16/11/2026,Construtora Pedra Alta,marmita de feijoada ,15,27.00
+275,16/11/2026,Construtora Pedra Alta,Suco natural (300 ml),10,7.00
+276,16/11/2026,Advocacia Borges & Lima,Marmita de feijoada,8,27.00
+277,16/11/2026,Imobiliária Vertentes,marmita fit de tilápia ,3,28.00
+278,16/11/2026,Colégio Novo Horizonte,Marmita fit de tilápia,11,28.00
+279,16/11/2026,Escritório Contábil Andrade,Marmita de frango grelhado,8,22.00
+280,16/11/2026,Cartório do 2º Ofício,Marmita de strogonoff de frango,5,24.00
+281,16/11/2026,Construtora Pedra Alta,Marmita de strogonoff de frango,16,24.00
+282,16/11/2026,Agência Mineira de Marketing,marmita de bife acebolado ,3,25.00
+283,16/11/2026,Farmácia Central,Marmita De Frango Grelhado,3,22.00
+284,16/11/2026,Auto Peças Estrela,Marmita de feijoada,3,27.00
+285,16/11/2026,Clínica Vida Plena,Marmita de feijoada,5,27.00
+286,16/11/2026,Construtora Pedra Alta,Suco natural (300 ml),10,7.00
+287,16/11/2026,Construtora Pedra Alta,Marmita de strogonoff de frango,0,24.00
+288,16/11/2026,Advocacia Borges & Lima,Suco natural (300 ml),5,7.00
+289,16/11/2026,Construtora Pedra Alta,Suco natural (300 ml),7,7.00
+290,16/11/2026,Clínica Vida Plena,Suco natural (300 ml),5,7.00
+291,16/11/2026,Agência Mineira de Marketing,Suco natural (300 ml),3,7.00
+292,16/11/2026,Agência Mineira de Marketing,Suco natural (300 ml),2,7.00
+293,hoje,Agência Mineira de Marketing,Pudim de leite,3,9.00
+294,16/11/2026,,Marmita vegetariana,6,21.00
+295,16/11/2026,Móveis Tradição,Marmita de bife acebolado,2,25.00
+296,16/11/2026,Agência Mineira de Marketing,Marmita vegetariana,5,21.00
+297,16/11/2026,Construtora Pedra Alta,Marmita de strogonoff de frango,12,24.00
+298,16/11/2026,Advocacia Borges & Lima,Mousse de maracujá,3,8.00
+299,16/11/2026,Oficina Mecânica Três Irmãos,MARMITA FIT DE TILÁPIA,3,28.00
+300,16/11/2026,Transportadora Rio das Mortes,Refrigerante lata,7,6.00
