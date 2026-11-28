@@ -3,19 +3,160 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Automação · Demo</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Demo · Automação | Vitrine Linked</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Para produtos/automacao/demo/index.html, são três níveis até a raiz. -->
+  <link rel="stylesheet" href="../../../css/style.css">
+  <style>
+  .demo-grid {display: grid;grid-template-columns: repeat(2, minmax(0, 1fr));gap: 18px;margin-top: 18px;}
+  .demo-card,.demo-step {min-width: 0;padding: 22px;border: 1px solid #e2e7e3;border-radius: 14px;background: #fff;}
+  .demo-card h3 {margin-top: 12px;}
+  .demo-tag {display: inline-block;padding: 5px 10px;border-radius: 20px;background: #edf4ef;color: #285b46;font-size: .78rem;font-weight: 700;}
+  .demo-tag.manual {background: #f5eee7;color: #805b37;}
+  .demo-list {padding-left: 20px;}
+  .demo-list li {margin: 8px 0;}
+  .demo-time {margin-top: 18px;padding-top: 14px;border-top: 1px solid #e5e9e6;font-weight: 700;}
+  .demo-time small {display: block;font-weight: 400;opacity: .75;}
+  .demo-steps {display: grid;grid-template-columns: repeat(3, minmax(0, 1fr));gap: 14px;margin-top: 18px;}
+  .demo-step strong {display: block;margin-bottom: 7px;}
+  .demo-media-box {min-width: 0;padding: 14px;border: 1px dashed #b9c8bd;border-radius: 12px;background: #f7faf7;overflow: hidden;}
+  .demo-media {display: block;width: 100%;max-width: 100%;max-height: 520px;object-fit: contain;border-radius: 10px;}
+  .demo-placeholder {min-height: 150px;display: grid;place-items: center;padding: 22px;color: #5e6c62;text-align: center;}
+  .demo-links {display: flex;flex-wrap: wrap;gap: 12px;margin-top: 16px;}
+  .demo-stats {display: grid;grid-template-columns: repeat(3, minmax(0, 1fr));gap: 12px;margin-top: 22px;}
+  .demo-stat {padding: 16px;border-radius: 12px;background: #f0f5f1;text-align: center;}
+  .demo-stat strong {display: block;font-size: 1.35rem;}
+  .demo-stat span {font-size: .85rem;}
+  .demo-note {font-size: .9rem;opacity: .8;}
+  @media (max-width: 700px) {
+    .demo-grid,.demo-steps,.demo-stats {grid-template-columns: 1fr;}
+    .demo-links {flex-direction: column;}
+    .demo-links .botao {text-align: center;}
+    .demo-card {padding: 18px;}
+  }
+</style>
 </head>
 <body>
+  <header class="header">
+    <div class="container">
+      <a class="logo" href="../../../index.html">Vitrine Linked</a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav class="menu">
+        <a href="../../../index.html">Início</a>
+        <a href="../../../index.html#produtos">Produtos</a>
+        <a href="../../../equipe.html">Equipe</a>
+      </nav>
+    </div>
+  </header>
 
-  <!-- A demo do Grupo 4 é feita em PYTHON (script na pasta demo/, dados em pedidos.csv).
-       TODO Grupo 4: mostre aqui o resultado da automação: link para o notebook no Colab,
-       prints do antes e do depois, o GIF e o arquivo de resumo gerado
-       (os dados de entrada estão em pedidos.csv, nesta mesma pasta). -->
-  <p>Grupo 4: a demonstração da automação aparece aqui.</p>
+  <main>
+    <section class="topo-produto">
+      <div class="container">
+        <span class="etiqueta">Grupo 4 · Demonstração</span>
+        <h1>Automação de pedidos</h1>
+        <p>Veja como transformar uma planilha de pedidos em um relatório organizado usando Python.</p>
+      </div>
+    </section>
 
-  <!-- Volta para a página do produto -->
-  <p><a href="../index.html">Voltar para a página do produto</a></p>
+    <div class="container">
+      <section class="secao">
+        <h2>Sobre a demonstração</h2>
+        <p>Nesta demo, a Marmitaria Sabor Caseiro, negócio fictício que entrega marmitas para empresas de São João del-Rei, utiliza uma automação para organizar os pedidos registrados em uma planilha. O processamento é feito por um script em Python, com apoio da biblioteca pandas.</p>
+        
 
+
+      <section class="secao">
+        <h2>Antes e depois</h2>
+        <div class="demo-grid">
+          <article class="demo-card">
+            <span class="demo-tag manual">Antes · Processo manual</span>
+            <h3>Organização feita manualmente</h3>
+            <p>Uma pessoa precisa conferir os registros, calcular os valores e montar o relatório.</p>
+            <ul class="demo-list">
+              <li>Abrir e conferir a planilha de pedidos.</li>
+              <li>Somar quantidades e valores.</li>
+              <li>Agrupar pedidos por produto, cliente ou data.</li>
+              <li>Organizar os resultados em outro arquivo.</li>
+            </ul>
+            <div class="demo-time">40 a 60 minutos</div>
+          </article>
+          <article class="demo-card">
+            <span class="demo-tag">Depois · Processo automatizado</span>
+            <h3>Relatório gerado com Python</h3>
+            <p>O script executa as etapas repetitivas e gera um arquivo com os dados organizados.</p>
+            <ul class="demo-list">
+              <li>Ler a planilha com pandas.</li>
+              <li>Tratar e organizar os registros.</li>
+              <li>Calcular e consolidar as informações.</li>
+              <li>Exportar o relatório automaticamente.</li>
+            </ul>
+            <div class="demo-time">Execução automática</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="secao">
+        <h2>Como funciona</h2>
+        <p>O processo é dividido em três etapas simples:</p>
+        <div class="demo-steps">
+          <article class="demo-step"><strong>1. Entrada dos dados</strong><p>O Python lê o arquivo <code>pedidos.xlsx</code>, que contém os registros dos pedidos.</p></article>
+          <article class="demo-step"><strong>2. Processamento</strong><p>O pandas organiza os dados e realiza os cálculos definidos no script.</p></article>
+          <article class="demo-step"><strong>3. Geração do relatório</strong><p>O programa exporta um novo arquivo para consulta dos resultados.</p></article>
+        </div>
+      </section>
+
+      <section class="secao">
+        <h2>Execução da automação</h2>
+        <p>O vídeo mostra o notebook executando o código Python e concluindo a geração do relatório.</p>
+        <div class="demo-media-box">
+    <video
+        class="demo-media"
+        controls
+        autoplay
+        muted
+        loop
+        playsinline
+    >
+        <source src="assets/automacao.mp4" type="video/mp4">
+        Seu navegador não suporta a reprodução de vídeos.
+    </video>
+    </div>
+      </section>
+
+  <section class="secao">
+        <h2>Resultado gerado</h2>
+        <div class="demo-media-box">
+          <img class="demo-media" src="assets/relatorio1.png" alt="Relatório de pedidos gerado automaticamente" onerror="this.hidden=true;this.nextElementSibling.hidden=false;">
+          <div class="demo-placeholder" hidden></div>
+       <div class="demo-media-box">
+          <img class="demo-media" src="assets/relatorio2.png" alt="Relatório de pedidos gerado automaticamente" onerror="this.hidden=true;this.nextElementSibling.hidden=false;">
+         </div>
+         <div class="demo-media-box">
+          <img class="demo-media" src="assets/relatorio3.png" alt="Relatório de pedidos gerado automaticamente" onerror="this.hidden=true;this.nextElementSibling.hidden=false;">
+        </div>
+      </section>
+
+      <section class="secao">
+        <h2>Arquivos do projeto</h2>
+        <p>Acesse a planilha utilizada como entrada e o notebook com o código da automação.</p>
+        <div class="demo-links">
+          <a class="botao" href="pedidos.xlsx" download>Baixar pedidos.xlsx</a>
+          <a class="botao" href="pedidos.csv" download>Baixar pedidos.csv</a>
+          <a class="botao" href="https://colab.research.google.com/drive/1jKAcNVN-C348OfHa0TcoBmRhda0OURUQ?usp=sharing" target="_blank" rel="noopener noreferrer">Abrir notebook Python</a>
+        </div>
+      </section>
+
+      <section class="secao">
+        <h2>Voltar ao produto</h2>
+        <p>Retorne à página de apresentação da solução de automação.</p>
+        <a class="botao" href="../index.html">Voltar para Automação</a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">Linked · Empresa Júnior de Computação · UFSJ</footer>
+  <script src="../../../js/main.js"></script>
 </body>
 </html>
