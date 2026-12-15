@@ -157,11 +157,18 @@
           </p>
           <!-- Link relativo para a pasta demo deste produto -->
           <a class="botao" href="demo/">Abrir demo</a>
-          <img
-            src="demo/print_faturamento_mensal.png"
-            alt="Gráfico de barras com o faturamento do Empório Sabor de Minas de junho a novembro de 2026: julho e outubro são os maiores meses, perto de R$ 6.600, e agosto o menor, perto de R$ 4.700."
-            style="display: block; margin-top: 16px"
-          />
+          <!-- No celular usa uma versão mais estreita do print, com o texto legível -->
+          <picture>
+            <source
+              media="(max-width: 600px)"
+              srcset="demo/print_faturamento_mensal_celular.png"
+            />
+            <img
+              src="demo/print_faturamento_mensal.png"
+              alt="Gráfico de barras com o faturamento do Empório Sabor de Minas de junho a novembro de 2026: julho e outubro são os maiores meses, perto de R$ 6.600, e agosto o menor, perto de R$ 4.700."
+              style="display: block; margin-top: 16px"
+            />
+          </picture>
         </section>
       </div>
     </main>
